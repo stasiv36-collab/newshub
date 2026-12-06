@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stasiv36-collab.github.io/newshub/sitemap.xml
