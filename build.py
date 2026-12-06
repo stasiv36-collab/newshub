@@ -120,6 +120,8 @@ def fetch(url: str) -> str:
 EMOJI = re.compile(r'<i class="emoji"[^>]*>(?:<b>)?(.*?)(?:</b>)?</i>', re.S)
 TAG = re.compile(r"<[^>]+>")
 LEAD = re.compile(r"^[^\w\"'“‘(£$€]+")  # leading emoji and bullets
+DIGEST = re.compile(r"^top \d+ (stories|news)\b", re.I)
+CYRILLIC = re.compile(r"[Ѐ-ӿ]")
 FOLLOW = re.compile(r"^\W*(follow|join|subscribe)\b.*@\w+", re.I)
 
 
@@ -147,8 +149,10 @@ def parse_preview(page: str, username: str) -> list[dict]:
             continue
         headline = LEAD.sub("", lines[0]).strip(" *")
         body = lines[1:]
-        if len(headline) < 15 or "t.me/" in " ".join(lines):
-            continue  # polls, digests with channel lists, service posts
+        if len(headline) < 15 or "t.me/" in " ".join(lines) or DIGEST.match(headline):
+            continue  # polls, digests, service posts
+        if len(CYRILLIC.findall(headline)) > len(headline) // 3:
+            continue  # untranslated post in an English channel
         posts.append({
             "id": int(m.group(2)), "date": dt.group(1), "headline": headline[:300],
             "body": [b[:1200] for b in body[:12]],
@@ -179,9 +183,11 @@ def load() -> dict:
     if not DATA.exists():
         return {}
     archive = json.loads(DATA.read_text(encoding="utf-8"))
-    for posts in archive.values():
+    for user, posts in archive.items():
         for p in posts:
             p["headline"] = LEAD.sub("", p["headline"]).strip(" *")
+        archive[user] = [p for p in posts if not DIGEST.match(p["headline"])
+                         and len(CYRILLIC.findall(p["headline"])) <= len(p["headline"]) // 3]
     return archive
 
 
