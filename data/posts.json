@@ -1,6 +1,56 @@
 {
 "uspolitics_news": [
 {
+"id": 351,
+"date": "2026-12-08T02:06:03+00:00",
+"headline": "TPUSA plans a major expansion of its Phoenix headquarters.",
+"body": [
+"The organization’s late founder, Charlie Kirk, had envisioned the project, his widow said."
+]
+},
+{
+"id": 350,
+"date": "2026-12-08T01:21:25+00:00",
+"headline": "Melania Trump will promote her children’s education and technology coalition at the G20.",
+"body": [
+"The White House said she will advance the Fostering the Future Together coalition as it gains momentum among global leaders."
+]
+},
+{
+"id": 348,
+"date": "2026-12-08T00:49:50+00:00",
+"headline": "Trump unveils plans for a new Lincoln Memorial promenade",
+"body": [
+"President Donald Trump has revealed renderings of a proposed promenade at the Lincoln Memorial, the latest in a series of renovation projects in Washington, D.C."
+]
+},
+{
+"id": 347,
+"date": "2026-12-08T00:19:23+00:00",
+"headline": "31 foreign nationals charged in an alleged $730 million Obamacare fraud scheme.",
+"body": [
+"Vice President JD Vance and senior Justice Department officials announced the federal prosecutions on Monday. The defendants are accused of exploiting the Affordable Care Act marketplace in an extensive health insurance fraud scheme."
+]
+},
+{
+"id": 346,
+"date": "2026-12-07T23:19:07+00:00",
+"headline": "$300 million from TikTok’s settlement could fund major construction projects in Washington, D.C.",
+"body": [
+"A portion of TikTok’s legal settlement with the federal government is set to finance major capital projects in the U.S. capital, including a new White House ballroom and a proposed 250-foot triumphal arch.",
+"Officials describe the plan as an effort to renovate Washington without using taxpayer dollars."
+]
+},
+{
+"id": 345,
+"date": "2026-12-07T22:59:59+00:00",
+"headline": "State Department payment system reportedly hacked",
+"body": [
+"Sources say the U.S. State Department payment system that sends money worldwide was hacked two weeks ago.",
+"The reported breach came within days of breaches at the USDA’s farmer payment system and the Treasury Department’s FinCEN."
+]
+},
+{
 "id": 344,
 "date": "2026-12-07T22:34:13+00:00",
 "headline": "The Supreme Court heard arguments over parental notification for runaways experiencing gender dysphoria.",
@@ -2139,6 +2189,429 @@
 ],
 "cryptostock_news": [
 {
+"id": 767,
+"date": "2026-12-08T08:03:23+00:00",
+"headline": "Ionic Digital sells its remaining Bitcoin for $175 million",
+"body": [
+"Ionic Digital sold the Bitcoin at an average price of $58,446 per BTC.",
+"The company plans to use the net proceeds to accelerate data center development through 2027."
+]
+},
+{
+"id": 766,
+"date": "2026-12-08T07:52:56+00:00",
+"headline": "EnerSyn Global to acquire 20.44% of Hapi Metaverse",
+"body": [
+"EnerSyn Global will acquire the stake for $4.1 million."
+]
+},
+{
+"id": 765,
+"date": "2026-12-08T07:42:02+00:00",
+"headline": "A Bitcoin miner moved $879 million in BTC, then paused",
+"body": [
+"On-chain analysts said the miner transferred the bitcoin from legacy addresses to new ones to protect the holdings against quantum threats."
+]
+},
+{
+"id": 764,
+"date": "2026-12-08T07:32:20+00:00",
+"headline": "SOLV Energy launches a 10M-share offering",
+"body": []
+},
+{
+"id": 763,
+"date": "2026-12-08T07:22:00+00:00",
+"headline": "Wall Street is split on GE Vernova",
+"body": [
+"Redburn’s $590 target for GE Vernova (NYSE: GEV) clashes with the $1,145 consensus."
+]
+},
+{
+"id": 762,
+"date": "2026-12-08T07:05:50+00:00",
+"headline": "Alvotech stock jumps 19.3% on three FDA biosimilar approvals",
+"body": []
+},
+{
+"id": 761,
+"date": "2026-12-08T06:54:27+00:00",
+"headline": "SM Energy agrees to sell its South Texas assets for $2 billion.",
+"body": []
+},
+{
+"id": 760,
+"date": "2026-12-08T06:39:43+00:00",
+"headline": "Bank of America upgrades Roblox to “Buy”",
+"body": [
+"Bank of America upgraded Roblox (NYSE:RBLX) to “Buy”."
+]
+},
+{
+"id": 759,
+"date": "2026-12-08T06:27:30+00:00",
+"headline": "Musk says Bitcoin has “plenty of time” to address quantum threats",
+"body": [
+"Elon Musk said Bitcoin holders need not panic over cryptographic risks.",
+"BlackRock, Coinbase and Strategy are backing Bitcoin’s push to strengthen its security against quantum threats."
+]
+},
+{
+"id": 758,
+"date": "2026-12-08T06:17:38+00:00",
+"headline": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions.",
+"body": [
+"A future redemption could come due halfway through a move to quantum-resistant addresses, raising questions about whether Bitcoin ETFs could meet such redemptions during the upgrade."
+]
+},
+{
+"id": 757,
+"date": "2026-12-08T06:06:58+00:00",
+"headline": "Ares secures $13.4 billion for global infrastructure investments.",
+"body": [
+"According to Seeking Alpha, Ares (NYSE: ARES) raised the funds for investments worldwide."
+]
+},
+{
+"id": 756,
+"date": "2026-12-08T05:57:38+00:00",
+"headline": "Ovintiv has agreed to a $1.2 billion acquisition.",
+"body": [
+"The deal is for CSV Midstream."
+]
+},
+{
+"id": 755,
+"date": "2026-12-08T05:48:15+00:00",
+"headline": "23-hour-a-day Wall Street trading has begun.",
+"body": [
+"The new trading schedule has kicked off, according to the BBC."
+]
+},
+{
+"id": 754,
+"date": "2026-12-08T05:36:08+00:00",
+"headline": "Bitcoin developers detail a post-quantum security upgrade",
+"body": [
+"The proposal has received support from major industry players working on Bitcoin security.",
+"The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve offered as an option to make adoption easier."
+]
+},
+{
+"id": 753,
+"date": "2026-12-08T05:26:35+00:00",
+"headline": "Bitcoin developers propose two new signature schemes—and a cryptographic tripwire.",
+"body": [
+"The proposed upgrade would disable one of the schemes if its related elliptic curve were also broken."
+]
+},
+{
+"id": 752,
+"date": "2026-12-08T05:16:17+00:00",
+"headline": "Anthropic and Anthropic reportedly found a “serious” weakness in elliptic-curve cryptography.",
+"body": [
+"The NYT report said the flaw’s severity has not been determined. Some sources said it poses a practical threat."
+]
+},
+{
+"id": 751,
+"date": "2026-12-08T05:07:04+00:00",
+"headline": "Dana plans a $1.7B senior notes offering.",
+"body": [
+"The company says it will use the proceeds to fund an acquisition and refinance debt."
+]
+},
+{
+"id": 750,
+"date": "2026-12-08T04:57:48+00:00",
+"headline": "Eldorado Gold has begun shipping copper from Skouries to Bulgaria.",
+"body": []
+},
+{
+"id": 749,
+"date": "2026-12-08T04:48:29+00:00",
+"headline": "Dogecoin traders are down an estimated 41.2% on active coins",
+"body": [
+"Santiment’s December 7 data shows average one-year MVRV losses of 31.2% for Bitcoin, 34.6% for Ethereum, 39.7% for XRP and 41.2% for Dogecoin.",
+"The figures estimate unrealized returns on coins that moved within the past 365 days. They are not annual price changes or a record of every trader’s account. Coins transferred between wallets may also be counted at a new price without an actual sale.",
+"Bitcoin’s nearly 28% fall between the November 30 and December 5 daily closes helped push the readings lower. US spot Bitcoin ETFs recorded about $1.8 billion in net outflows in the week ending December 4.",
+"Losses can create an opportunity for new buyers, but holders waiting to recover their money may sell into a rally. A 39.7% loss requires a 65.8% gain to break even. At the reported average loss rates, a $1,000 position would be worth about $688 in Bitcoin, $603 in XRP and $588 in Dogecoin. Bitcoin would need to rise about 45.3% from that lower value to recover the original amount."
+]
+},
+{
+"id": 747,
+"date": "2026-12-08T04:38:41+00:00",
+"headline": "Bitfinex sees a risk of Bitcoin falling to $36,000–$40,000.",
+"body": [
+"Bitcoin was quoted near $47,000 on December 8, after rebounding from a low of $41,310 cited by Bitfinex. The exchange’s December 7 report said the downside range would mean a further drop of roughly 15% to 23% from Tuesday morning’s price.",
+"Bitfinex put Bitcoin’s realized price at $51,833 on December 7 and estimated long-term holders’ cost at around $47,800. It also cited a balanced price near $36,500. The report draws on related blockchain data, so these are not three independent forecasts.",
+"CoinGlass reported roughly 780,860 BTC in futures open interest at 00:28 on December 8. US spot Bitcoin ETFs lost $1.799 billion last week; Monday’s provisional $373.8 million inflow figure covered six of 12 funds."
+]
+},
+{
+"id": 746,
+"date": "2026-12-08T04:29:24+00:00",
+"headline": "A Starknet founder says an AI lab could take control of Satoshi’s Bitcoin.",
+"body": [
+"On December 6, Starknet co-founder Eli Ben-Sasson wrote on X that a leading AI company might derive Satoshi Nakamoto’s private keys by breaking the wallets’ cryptography, then move the BTC to an address it controls. The company could claim it was protecting the funds from attackers, he argued, adding: “It’s a huge PR win.”",
+"Cardano founder Charles Hoskinson rejected the idea, comparing it to taking someone’s TV to stop another person from stealing it. “No, a frontier lab won’t commit theft. Satoshi didn’t consent to his funds being taken,” he said.",
+"Ripple CTO Emeritus David Schwartz questioned whether the move would legally count as theft, saying it requires “an intent to permanently deprive the rightful owner of substantially all the benefit of ownership.” Trader Ben Whitman argued that taking someone’s keys would still be a crime. Ben-Sasson asked who the victim would be and why the act would not amount to saving property from bad actors.",
+"Gnosis co-founder Martin Koeppelmann noted that Satoshi’s holdings are spread across several wallets, each containing 50 BTC, and said addresses with larger balances could be targeted first. Gabriel Shapiro of MetaLeX Labs called the idea “pure vigilantism” and said he saw no public-relations benefit in taking the coins. Ben-Sasson also rejected burning them, calling that irreversible and “less fair.”",
+"The debate comes as Bitcoin developers work on protections against potential quantum threats. No publicly demonstrated attack has compromised Bitcoin’s security. Developers have prepared several post-quantum signature proposals, with drafts expected by the end of January 2027."
+]
+},
+{
+"id": 744,
+"date": "2026-12-08T04:19:59+00:00",
+"headline": "OKX founder Star Xu opposes giving Satoshi-linked bitcoin to miners.",
+"body": [
+"Xu says a future Bitcoin security upgrade should not be used to take coins away from their owners. Freezing vulnerable coins and transferring them to miners are separate policy choices.",
+"Arkham estimates that roughly 1.1 million BTC are linked to Satoshi Nakamoto, based on early mining patterns. The estimate is not proof that Nakamoto owns every address. At the current subsidy rate, that amount equals about 6.7 years of new Bitcoin issuance.",
+"BIP 361 proposes migrating away from vulnerable signatures, but it has not been activated as a rule."
+]
+},
+{
+"id": 743,
+"date": "2026-12-08T04:09:29+00:00",
+"headline": "A $4.3 million NEAR long is facing liquidation at $2.6212",
+"body": [
+"A reported $4.14 million NEAR long attributed to Lookonchain has not been independently matched to a wallet. Separate data from December 8 shows a $4.3 million NEAR long using 10x cross leverage, with a displayed liquidation price of $2.6212.",
+"The position was held by wallet 0x60b0…991e, according to a Hyperliquid snapshot tracked by Blockmetric. The data does not confirm that this is the wallet mentioned in the earlier alert.",
+"WhaleRadar showed $30.8 million in tracked NEAR shorts versus $29.4 million in longs, giving shorts a $1.4 million lead. Three displayed longs worth about $7.7 million were near estimated liquidation levels below the market.",
+"At 10x leverage, a $4.3 million position represents roughly $430,000 in initial margin under a simple calculation. A 5% decline would produce an unrealized loss of about $215,000 before funding and fees, although cross margin can change the actual liquidation point."
+]
+},
+{
+"id": 741,
+"date": "2026-12-08T03:57:29+00:00",
+"headline": "Strategy adds 500 BTC, bringing its holdings to 853,000 BTC.",
+"body": [
+"TradingView reports the latest purchase."
+]
+},
+{
+"id": 740,
+"date": "2026-12-08T03:48:05+00:00",
+"headline": "Nasdaq and S&P 500 futures fell as AI concerns weighed on markets ahead of the Fed meeting.",
+"body": [
+"Tesla shares also slid, according to the Tri-City Herald."
+]
+},
+{
+"id": 739,
+"date": "2026-12-08T03:38:45+00:00",
+"headline": "Tempo, Stripe, Coinbase and Uniswap join forces on post-quantum security",
+"body": [
+"The companies are founding the “Post-Quantum Readiness Group” to develop common post-quantum security standards.",
+"The group aims to upgrade the infrastructure supporting Tempo by Q1 2027."
+]
+},
+{
+"id": 738,
+"date": "2026-12-08T03:29:10+00:00",
+"headline": "DS Smith shares jump as they return to London trading!",
+"body": [
+"DS Smith shares rose in their London market comeback following the takeover by International Paper Co."
+]
+},
+{
+"id": 737,
+"date": "2026-12-08T03:18:10+00:00",
+"headline": "Carrier Global’s data center orders have tripled as its backlog hit a record.",
+"body": []
+},
+{
+"id": 736,
+"date": "2026-12-08T03:08:53+00:00",
+"headline": "Martin Marietta reports record revenue as Lhoist deal boosts its outlook.",
+"body": [
+"Martin Marietta (NYSE:MLM) posted record revenue, with its acquisition of Lhoist lifting its financial outlook."
+]
+},
+{
+"id": 735,
+"date": "2026-12-08T02:59:32+00:00",
+"headline": "Turning Point Brands sales surge as pouch demand soars.",
+"body": [
+"Turning Point Brands (NYSE:TPB) reports a twenty-seven percent jump in sales, driven by strong demand for nicotine pouches."
+]
+},
+{
+"id": 734,
+"date": "2026-12-08T02:49:57+00:00",
+"headline": "China’s November trade surplus came in below expectations at $117,539,000,000.",
+"body": []
+},
+{
+"id": 733,
+"date": "2026-12-08T02:40:45+00:00",
+"headline": "RTX raised its full-year guidance as aerospace and defense demand strengthened.",
+"body": [
+"Kalkine Media reported the update."
+]
+},
+{
+"id": 732,
+"date": "2026-12-08T02:30:48+00:00",
+"headline": "Nvidia board members consider delaying quarterly filing again over financial reporting concerns.",
+"body": [
+"According to Semafor, members of Nvidia’s board are considering another delay to the company’s quarterly filing amid concerns over its financial reporting."
+]
+},
+{
+"id": 731,
+"date": "2026-12-08T02:21:06+00:00",
+"headline": "5 US stock exchanges launch 23-hour trading, 5 days a week.",
+"body": []
+},
+{
+"id": 730,
+"date": "2026-12-08T02:11:10+00:00",
+"headline": "Shell confirmed its Q3 dividend at €0.3605 and 30.07p.",
+"body": []
+},
+{
+"id": 729,
+"date": "2026-12-08T02:01:42+00:00",
+"headline": "BorgWarner raises its earnings guidance",
+"body": [
+"The NYSE-listed auto parts maker said new business awards are expanding."
+]
+},
+{
+"id": 728,
+"date": "2026-12-08T01:50:11+00:00",
+"headline": "Illinois Tool Works reports record operating income and raises earnings guidance.",
+"body": [
+"The company trades on the NYSE under the ticker ITW."
+]
+},
+{
+"id": 727,
+"date": "2026-12-08T01:39:55+00:00",
+"headline": "DS Smith returns to the London Stock Exchange after separating from IP.",
+"body": []
+},
+{
+"id": 726,
+"date": "2026-12-08T01:28:11+00:00",
+"headline": "Coinbase says Anthropic’s quantum research poses no immediate threat to Bitcoin or Ethereum.",
+"body": [
+"The exchange said the findings do not affect the digital signature systems currently used by either network or the hash-based cryptography being considered for future upgrades.",
+"Anthropic identified a quantum algorithm that challenges assumptions about lattice-based cryptography, which is being developed to protect data and digital signatures from future quantum computers. The research relates to the mathematical foundations of NIST’s post-quantum standards, including ML-KEM and ML-DSA.",
+"Coinbase said the algorithm does not demonstrate a practical break of either standard. It would require a large-scale quantum computer that does not currently exist, and its reported advantage appears only at problem sizes far beyond those used in practical applications.",
+"Ethereum’s post-quantum roadmap relies on hash-based signatures. Bitcoin’s leading post-quantum signing proposal, SHRINCS, also uses hash-based cryptography, which the Anthropic research does not target.",
+"Coinbase called the findings an opportunity to strengthen cryptographic research. The company has established an independent advisory board on quantum computing and blockchain and said it will continue assessing the research and working toward post-quantum readiness.",
+"Ethereum co-founder Vitalik Buterin described the findings as “for now galactic, but nevertheless serious.”"
+]
+},
+{
+"id": 724,
+"date": "2026-12-08T01:18:36+00:00",
+"headline": "Tornado Cash sees $44M in outflows after a cryptography warning",
+"body": [
+"Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022."
+]
+},
+{
+"id": 723,
+"date": "2026-12-08T01:08:54+00:00",
+"headline": "Church & Dwight raises its growth outlook as organic sales and volumes expand.",
+"body": [
+"The company, listed on the NYSE as CHD, raised its outlook, according to Kalkine Media."
+]
+},
+{
+"id": 721,
+"date": "2026-12-08T00:57:35+00:00",
+"headline": "Live Nation sets a quarterly revenue record as concert attendance grows.",
+"body": [
+"The company’s shares trade on the NYSE under the ticker LYV."
+]
+},
+{
+"id": 720,
+"date": "2026-12-08T00:48:20+00:00",
+"headline": "Garmin’s 12-month price target was raised to $298.5, implying 3% upside.",
+"body": []
+},
+{
+"id": 719,
+"date": "2026-12-08T00:38:19+00:00",
+"headline": "Nasdaq and NYSE Arca begin 23-hour trading at 9 p.m. ET.",
+"body": []
+},
+{
+"id": 718,
+"date": "2026-12-08T00:28:33+00:00",
+"headline": "The US State Department shut down a global payment tool after it was hacked.",
+"body": []
+},
+{
+"id": 717,
+"date": "2026-12-08T00:16:12+00:00",
+"headline": "Coinbase CEO says Bitcoin will be quantum/AI ready before it’s needed.",
+"body": [
+"Brian Armstrong said Bitcoin will be “quantum/AI ready before it’s needed.”"
+]
+},
+{
+"id": 716,
+"date": "2026-12-08T00:06:45+00:00",
+"headline": "JD Vance says Jensen Huang is not under investigation.",
+"body": [
+"The US vice president said the Nvidia CEO is not being investigated."
+]
+},
+{
+"id": 715,
+"date": "2026-12-07T23:56:45+00:00",
+"headline": "Ethereum Foundation urges Tornado Cash users to withdraw over BN254 security concerns",
+"body": [
+"Vitalik Buterin said BN254, used by Tornado Cash and other zero-knowledge systems, should be treated as insecure. He cited rumors that elliptic-curve cryptography has been significantly weakened, though no one with direct knowledge has publicly provided enough information to confirm them.",
+"Buterin said BN254 offers 78 bits of security and could fall to around 60 bits under a possible attack. He also warned that BLS12-381, which developers have been moving toward, may be within reach of nation-state attackers. He stressed that the extent of any weakness remains uncertain.",
+"The Ethereum Foundation separately advised Tornado Cash users to withdraw funds in the coming weeks to wallets they control, and warned them to watch out for fake sites and recovery services. RAILGUN and Privacy Pools also rely on BN254; their users were told to ask the platforms how to secure their assets.",
+"Ethereum itself is not at risk, the post says."
+]
+},
+{
+"id": 713,
+"date": "2026-12-07T23:47:23+00:00",
+"headline": "Stocks fell as Tesla and Nvidia slid ahead of the Fed.",
+"body": [
+"US yields and the dollar also eased, according to Reuters."
+]
+},
+{
+"id": 712,
+"date": "2026-12-07T23:37:24+00:00",
+"headline": "Nvidia’s board has been sued over Jensen Huang’s reinstatement as CEO.",
+"body": []
+},
+{
+"id": 711,
+"date": "2026-12-07T23:27:40+00:00",
+"headline": "US stocks fell again as 23/5 trading begins",
+"body": [
+"Nasdaq and NYSE Arca have launched overnight trading hours, expanding access to US stock markets around the clock on weekdays.",
+"The move comes after a difficult start to December, with US stocks falling again on Monday."
+]
+},
+{
+"id": 710,
+"date": "2026-12-07T23:17:50+00:00",
+"headline": "CBS reports Nvidia made a “secret agreement” with China in 2020",
+"body": [
+"The agreement allegedly aimed to bypass US restrictions on chip exports, according to CBS."
+]
+},
+{
+"id": 709,
+"date": "2026-12-07T23:07:48+00:00",
+"headline": "DS Smith returns to the LSE after a spin-off and raises €1.55bn in bonds",
+"body": []
+},
+{
 "id": 708,
 "date": "2026-12-07T22:58:19+00:00",
 "headline": "Bank lobby backs Maxine Waters’ bid to reclaim a House committee chair.",
@@ -4173,424 +4646,68 @@
 "body": [
 "The companies are Assurant (NYSE: AIZ), Eastern Bankshares (NASDAQ: EBC), Arthur J. Gallagher (NYSE: AJG) and Flagstar Bank (NYSE: FLG)."
 ]
-},
-{
-"id": 388,
-"date": "2026-12-04T19:49:23+00:00",
-"headline": "First Horizon completes USD 4.5 billion mortgage book sale",
-"body": [
-"First Horizon (NYSE:FHN) completed the sale of its mortgage book ahead of its December 11 ex-dividend date."
-]
-},
-{
-"id": 387,
-"date": "2026-12-04T19:45:22+00:00",
-"headline": "Applied Materials shares fell 6.32% despite a record $34.45 billion fiscal year.",
-"body": []
-},
-{
-"id": 386,
-"date": "2026-12-04T19:42:09+00:00",
-"headline": "First American Financial raises its quarterly dividend by 11%.",
-"body": [
-"First American Financial (NYSE:FAF) lifts its quarterly dividend to USD 0.61 per share, with shares going ex-dividend on December 8."
-]
-},
-{
-"id": 384,
-"date": "2026-12-04T19:36:54+00:00",
-"headline": "Strategy has a $22,800,000,000 unrealized loss on its Bitcoin investment.",
-"body": [
-"Michael Saylor's Strategy currently holds that unrealized loss."
-]
-},
-{
-"id": 383,
-"date": "2026-12-04T19:33:08+00:00",
-"headline": "Babcock and Wilcox stock is down 7% despite a USD 2.5 Billion backlog.",
-"body": [
-"The NYSE:BW penny stock is declining despite the company’s substantial order backlog."
-]
-},
-{
-"id": 382,
-"date": "2026-12-04T19:29:04+00:00",
-"headline": "Arthur J. Gallagher sets a USD 0.70 dividend as organic growth holds near 5%",
-"body": [
-"The company set the dividend’s ex-date for December 7."
-]
-},
-{
-"id": 381,
-"date": "2026-12-04T19:25:30+00:00",
-"headline": "Wells Fargo cuts FrontView REIT’s price target",
-"body": [
-"According to MarketBeat, Wells Fargo & Company lowered its price target for FrontView REIT (NYSE:FVR)."
-]
-},
-{
-"id": 380,
-"date": "2026-12-04T19:21:37+00:00",
-"headline": "Bitcoin falls below $49,000",
-"body": []
-},
-{
-"id": 379,
-"date": "2026-12-04T19:12:37+00:00",
-"headline": "Vanguard is developing a target-date fund with private assets for 401(k) savers.",
-"body": [
-"The investment product is being developed for retirement plan participants, according to CNBC."
-]
-},
-{
-"id": 378,
-"date": "2026-12-04T19:09:00+00:00",
-"headline": "Wells Fargo cuts Chevron’s stock price target",
-"body": [
-"Wells Fargo & Company lowered its price target for Chevron (NYSE:CVX)."
-]
-},
-{
-"id": 376,
-"date": "2026-12-04T19:01:42+00:00",
-"headline": "Tesla could one day build a Cybertruck V2 with AI and Optimus.",
-"body": [
-"Elon Musk says Tesla will eventually make a second-generation Cybertruck using artificial intelligence and its Optimus humanoid robot."
-]
-},
-{
-"id": 375,
-"date": "2026-12-04T18:57:53+00:00",
-"headline": "Nasdaq and NYSE Arca are adding overnight stock trading starting Sunday.",
-"body": [
-"According to QZ, both exchanges will begin offering overnight trading."
-]
-},
-{
-"id": 374,
-"date": "2026-12-04T18:54:34+00:00",
-"headline": "Jensen Huang’s odds of leaving Nvidia again have risen after his congressional testimony.",
-"body": [
-"Huang faced tough questions from both sides of the aisle about his relationship with former Megaspeed executive Alice Huang."
-]
-},
-{
-"id": 373,
-"date": "2026-12-04T18:51:16+00:00",
-"headline": "UBS cut its price target for UiPath to $13.00.",
-"body": [
-"Analysts at UBS Group lowered their target for UiPath (NYSE: PATH), according to MarketBeat."
-]
-},
-{
-"id": 372,
-"date": "2026-12-04T18:46:44+00:00",
-"headline": "Absecon Bancorp raises quarterly dividend 14.3% to $1.20 per share.",
-"body": []
-},
-{
-"id": 371,
-"date": "2026-12-04T18:43:16+00:00",
-"headline": "Petrobras’ US$122B plan pairs oil-led growth with US$13.5B for the energy transition.",
-"body": [
-"The plan also includes shareholder returns, according to TradingView."
-]
-},
-{
-"id": 369,
-"date": "2026-12-04T18:38:13+00:00",
-"headline": "Bitcoin backing a $200 million Trump Media loan may be at risk of liquidation.",
-"body": [
-"Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline. The collateral may now be at risk after Bitcoin fell to $49,500, according to CNBC."
-]
-},
-{
-"id": 365,
-"date": "2026-12-04T18:22:12+00:00",
-"headline": "$140,000,000 in leveraged crypto positions liquidated in 30 minutes.",
-"body": [
-"Crypto prices continue to fall following an NSA warning about quantum computing risks to cryptography.",
-"$BTC fell below $50,000, $ETH below $1,550, $XRP below $0.80 and $SOL below $65."
-]
-},
-{
-"id": 364,
-"date": "2026-12-04T18:10:47+00:00",
-"headline": "Bitcoin crashes below $50,000 for the first time since 2024.",
-"body": []
-},
-{
-"id": 362,
-"date": "2026-12-04T17:59:40+00:00",
-"headline": "Christine Lagarde selected as the next World Economic Forum chair",
-"body": [
-"European Central Bank President Christine Lagarde has been selected to become the next Chair of the World Economic Forum."
-]
-},
-{
-"id": 361,
-"date": "2026-12-04T17:51:06+00:00",
-"headline": "Bank of England urges lenders to adopt post-quantum cryptography ASAP",
-"body": [
-"According to TradingView, the Bank of England has told lenders to begin adopting post-quantum cryptography as soon as possible."
-]
-},
-{
-"id": 360,
-"date": "2026-12-04T17:41:36+00:00",
-"headline": "Satoshi-era Bitcoin wallets are becoming active again",
-"body": [
-"Satoshi-era and decade-old dormant Bitcoin wallets continue to become active following an NSA warning about quantum computing risks to cryptography."
-]
-},
-{
-"id": 358,
-"date": "2026-12-04T17:33:24+00:00",
-"headline": "Bitcoin falls below $57,000 as ETH drops under $1,600",
-"body": []
-},
-{
-"id": 356,
-"date": "2026-12-04T17:26:42+00:00",
-"headline": "$100,000,000 in crypto longs liquidated in 30 minutes.",
-"body": []
-},
-{
-"id": 355,
-"date": "2026-12-04T17:21:00+00:00",
-"headline": "Vertiv shares fall 8% as technology stocks weaken",
-"body": []
-},
-{
-"id": 354,
-"date": "2026-12-04T17:10:04+00:00",
-"headline": "Kroger shares slip despite an earnings beat",
-"body": [
-"Sluggish grocery sales overshadowed the company’s better-than-expected earnings."
-]
-},
-{
-"id": 353,
-"date": "2026-12-04T17:06:09+00:00",
-"headline": "Barclays cuts Victoria’s Secret price target",
-"body": [
-"Barclays lowered its price target for Victoria’s Secret & Co. (NYSE:VSXY)."
-]
-},
-{
-"id": 352,
-"date": "2026-12-04T17:02:57+00:00",
-"headline": "Vitalik Buterin wants an end to “vagueposting” about cryptography breakthroughs.",
-"body": [
-"The Ethereum founder called for clearer communication around advances in cryptography."
-]
-},
-{
-"id": 350,
-"date": "2026-12-04T16:59:46+00:00",
-"headline": "Mizuho Financial Group’s price target was cut to $12.37, while still implying 22% upside.",
-"body": [
-"TradingView reported the revised 12-month price target for Mizuho Financial Group, Inc."
-]
-},
-{
-"id": 349,
-"date": "2026-12-04T16:56:22+00:00",
-"headline": "Snowflake’s AI momentum wins over analysts after a strong earnings beat.",
-"body": [
-"According to Seeking Alpha, the company’s latest results have strengthened analyst confidence in Snowflake (NYSE: SNOW)."
-]
-},
-{
-"id": 348,
-"date": "2026-12-04T16:51:53+00:00",
-"headline": "Li Auto’s 12-month price target rises to $14.98",
-"body": [
-"The new target implies 28% upside for Li Auto Inc. stock."
-]
-},
-{
-"id": 347,
-"date": "2026-12-04T16:46:14+00:00",
-"headline": "Trump considers inflation adjustment for capital gains taxes",
-"body": [
-"President Trump is considering cutting capital gains taxes to account for inflation."
-]
-},
-{
-"id": 346,
-"date": "2026-12-04T16:41:44+00:00",
-"headline": "Novo Nordisk clears FDA hurdle for its highest-dose Ozempic pill.",
-"body": [
-"Medicare coverage is set to begin in January 2027."
-]
-},
-{
-"id": 345,
-"date": "2026-12-04T16:35:43+00:00",
-"headline": "The US House will vote next week on banning officials from trading stocks",
-"body": [
-"The proposal would bar members of Congress and officials in all three branches of government from trading stocks:",
-"• Judicial",
-"• Executive",
-"• Legislative"
-]
-},
-{
-"id": 344,
-"date": "2026-12-04T16:31:37+00:00",
-"headline": "NYSE Arca and Nasdaq will launch 23-hour trading sessions.",
-"body": [
-"The move would significantly extend daily trading access on both exchanges, according to Morgan Lewis."
-]
-},
-{
-"id": 343,
-"date": "2026-12-04T16:28:14+00:00",
-"headline": "Hong Kong trading hours could stretch to 15.5 hours a day.",
-"body": [
-"The Hong Kong Stock Exchange has proposed adding morning and evening trading sessions."
-]
-},
-{
-"id": 342,
-"date": "2026-12-04T16:22:20+00:00",
-"headline": "Nvidia and other AI stocks dragged Wall Street lower as most US stocks rose",
-"body": [
-"According to the Boston Herald, AI stocks weighed on the broader market despite gains across most US stocks."
-]
-},
-{
-"id": 341,
-"date": "2026-12-04T16:11:59+00:00",
-"headline": "Warren Buffett warned that the stock market was becoming a \"casino\".",
-"body": [
-"He made the comment in his final interviews."
-]
-},
-{
-"id": 340,
-"date": "2026-12-04T16:06:03+00:00",
-"headline": "Orbia is selling its 80% ownership stake in Netafim.",
-"body": []
-},
-{
-"id": 339,
-"date": "2026-12-04T16:00:35+00:00",
-"headline": "Polymarket opens pre-IPO trading for Databricks",
-"body": [
-"The platform now allows users to take long or short positions on Databricks before the AI company goes public."
-]
-},
-{
-"id": 338,
-"date": "2026-12-04T15:55:14+00:00",
-"headline": "KNOT Offshore Partners raises payout despite lower Q3 profit",
-"body": [
-"KNOT Offshore Partners reported a lower profit for the third quarter and raised its payout again."
-]
-},
-{
-"id": 337,
-"date": "2026-12-04T15:46:46+00:00",
-"headline": "Apple replaces its homepage with a tribute to Warren Buffett.",
-"body": [
-"The change appears on Apple’s website for $AAPL."
-]
-},
-{
-"id": 336,
-"date": "2026-12-04T15:42:00+00:00",
-"headline": "Ciena shares gap down after insider selling",
-"body": [
-"Ciena (NYSE:CIEN) shares fell sharply following insider selling."
-]
-},
-{
-"id": 335,
-"date": "2026-12-04T15:38:34+00:00",
-"headline": "Investment Co PLC has published its November 2026 factsheet.",
-"body": []
-},
-{
-"id": 334,
-"date": "2026-12-04T15:34:14+00:00",
-"headline": "Six Flags shares gap up after insider buying",
-"body": [
-"Six Flags Entertainment (NYSE:FUN) shares moved higher following insider buying activity."
-]
-},
-{
-"id": 333,
-"date": "2026-12-04T15:30:36+00:00",
-"headline": "GB Group reports a JPMorgan Chase holdings disclosure",
-"body": [
-"GB Group PLC reported a regulatory filing titled “JPMorgan Chase & Co — Holding(s) in Company,” according to TradingView."
-]
-},
-{
-"id": 332,
-"date": "2026-12-04T15:26:12+00:00",
-"headline": "Guggenheim cuts Guidewire Software’s stock price target",
-"body": [
-"Guggenheim lowered its price target for Guidewire Software (NYSE:GWRE)."
-]
-},
-{
-"id": 331,
-"date": "2026-12-04T15:22:20+00:00",
-"headline": "Ark Invest bought $36.8M in crypto assets as quantum fears rattled markets.",
-"body": [
-"Cathie Wood’s Ark Invest purchased an estimated $36.8 million in Coinbase, Circle and spot Bitcoin ETFs while selling nearly $21.7 million in Cloudflare shares during Thursday’s market turmoil.",
-"Trading disclosures reported on December 4 showed the investment manager making its largest Coinbase and Circle purchases in several months, as both companies’ shares fell nearly 10%.",
-"The transactions coincided with Bitcoin falling toward $51,000, its lowest level in more than two years, amid renewed concerns over artificial intelligence and quantum computing.",
-"Ark acquired 134,416 shares of Coinbase Global through its actively managed exchange-traded funds on December 3. The ARK Innovation ETF added 119,804 shares, while the ARK Fintech Innovation ETF acquired 14,612.",
-"Coinbase ended Thursday’s session down 9.92%, leaving the stock nearly 66% below its 52-week high of $284.74.",
-"Ark also acquired 285,752 shares of Circle Internet Group across the same funds. ARKK purchased 254,688 shares, while ARKF added 31,064."
-]
-},
-{
-"id": 328,
-"date": "2026-12-04T15:14:49+00:00",
-"headline": "Bitcoin has fallen about 15% since Tuesday, while gold remained near $3,640.",
-"body": [
-"The divergence suggests investors may be reacting to perceived risks to Bitcoin’s underlying cryptography, according to comments shared with Cryptonews by Adam Reeds, co-founder and CEO of Bitcoin lending platform Ledn.",
-"“Gold heading up while bitcoin is down is a signal that this sell-off is related to perceived quantum risks. Ironically, the risks to traditional banks and their security model are likely greater than any risk to bitcoin,” Reeds said.",
-"Bitcoin continues to behave like a risk asset, leaving it vulnerable to selling pressure when investors worry about its long-term security. Dr. Benjamin Beckmann, Chief Technical Adviser at the Midnight Foundation, warned that financial institutions must consider how advances in cryptography could affect the confidentiality of information they handle today."
-]
-},
-{
-"id": 327,
-"date": "2026-12-04T15:11:05+00:00",
-"headline": "GSK admits 22,197 ordinary shares to the London Stock Exchange.",
-"body": []
-},
-{
-"id": 325,
-"date": "2026-12-04T15:04:25+00:00",
-"headline": "Donaldson Company could be a buy ahead of its upcoming dividend.",
-"body": [
-"According to Simply Wall St, Donaldson Company (NYSE:DCI) may appeal to investors seeking dividend income."
-]
-},
-{
-"id": 324,
-"date": "2026-12-04T14:59:59+00:00",
-"headline": "Crypto fell sharply in early trading as the AI recovery faltered.",
-"body": [
-"The move followed conflicting testimony from Nvidia, according to the Sun Sentinel."
-]
-},
-{
-"id": 323,
-"date": "2026-12-04T14:55:05+00:00",
-"headline": "TD Cowen turns bearish on Victoria's Secret stock.",
-"body": [
-"TD Cowen issued a pessimistic forecast for Victoria's Secret & Co. (NYSE:VSXY)."
-]
 }
 ],
 "ai_and_tech_news_daily": [
+{
+"id": 403,
+"date": "2026-12-08T08:00:23+00:00",
+"headline": "Legitimate IT tools were weaponized against 1 in 7 organizations.",
+"body": [
+"An analysis of 8.4M security events found that PowerShell and CMD accounted for 37% of malicious living-off-the-land activity.",
+"Some remote access tools showed abuse ratios 60 times higher than the baseline."
+]
+},
+{
+"id": 402,
+"date": "2026-12-08T07:47:08+00:00",
+"headline": "WhatsApp is rolling out on-device scam detection",
+"body": [
+"The optional Scam Alert feature uses machine learning to flag suspicious messages from unknown senders without sending chat content to Meta.",
+"It is designed to work without breaking end-to-end encryption."
+]
+},
+{
+"id": 401,
+"date": "2026-12-08T06:16:57+00:00",
+"headline": "A critical Microsoft Exchange flaw is being actively exploited",
+"body": [
+"Attackers can read and send emails as the victim simply by getting them to view a malicious email in Outlook Web Access.",
+"The vulnerability has a CVSS score of 9.3. CISA has issued a warning, but no permanent patch is available yet."
+]
+},
+{
+"id": 399,
+"date": "2026-12-08T00:33:20+00:00",
+"headline": "Macron compares today’s AI giants to Standard Oil",
+"body": [
+"Emmanuel Macron said the US tech companies dominating artificial intelligence may need to be broken up, like Standard Oil was in 1911.",
+"“I don't believe that the future of our world will be to accept overconcentration,” Macron told TIME at the Élysée Palace in late November. He said such a move could be needed “for the right functioning of the sector and the whole economy.”",
+"Macron also called for a global body to audit the most powerful AI models for risks before their release, similar to the International Atomic Energy Agency’s role in nuclear power.",
+"Macron leaves office in May, when France elects his successor."
+]
+},
+{
+"id": 398,
+"date": "2026-12-07T23:19:57+00:00",
+"headline": "NVIDIA suppliers see a major opportunity to rebuild American manufacturing — but skilled workers and reliable energy are essential.",
+"body": [
+"At GTC Washington, D.C., on Dec. 2, NVIDIA Vice President of Physical AI Simulation Rev Lebaredian joined representatives from Amkor, Corning, Micron Technology and Rockwell Automation to discuss the future of U.S. manufacturing.",
+"Lebaredian said advances in AI, robotics and accelerated computing could help bring manufacturing and physical industries back to the United States using more advanced production methods.",
+"Rockwell Automation's Jordan Reynolds said automation can now handle complex manufacturing processes that were previously impossible to automate, making new U.S. factories economically viable.",
+"Micron Technology's Jessica McBroom highlighted the scale of the investment opportunity. The company has announced more than $250 billion in investments to build up to six new memory fabrication plants in the U.S., creating over 90,000 jobs.",
+"McBroom stressed that these facilities also require a supporting industrial ecosystem, including affordable, abundant energy and a growing network of domestic suppliers.",
+"Amkor Senior Vice President Kevin Kan also emphasized the importance of addressing energy capacity as the U.S. expands its semiconductor manufacturing industry."
+]
+},
+{
+"id": 393,
+"date": "2026-12-07T23:00:16+00:00",
+"headline": "Falcon 9 has launched the OneWeb Launch 21 mission from California.",
+"body": [
+"The first-stage booster returned to Earth."
+]
+},
 {
 "id": 392,
 "date": "2026-12-07T22:13:47+00:00",
@@ -6464,6 +6581,303 @@
 }
 ],
 "sports_news_daily": [
+{
+"id": 1083,
+"date": "2026-12-08T08:12:24+00:00",
+"headline": "Brandon Aubrey is one missed field goal from matching his career high.",
+"body": [
+"The Cowboys do not believe becoming the NFL's highest-paid kicker has changed Aubrey.",
+"He has missed six field goals this season, one short of his career high from 2024. Despite the field goal team's struggles, Dallas remains confident in Aubrey's mentality."
+]
+},
+{
+"id": 1082,
+"date": "2026-12-08T07:53:39+00:00",
+"headline": "Bruno Fernandes scored once and assisted twice as Pochettino’s attack began to take shape.",
+"body": [
+"Manchester United’s new manager is best known for an intense high press, but his in-possession approach is also making an early impression.",
+"Pochettino is building a fluid attack around clear principles, allowing players to rotate while maintaining a 4-2 structure during build-up. The movement forces opponents to choose between following players and holding their positions.",
+"United have often built from goal-kicks with a back four and two holding midfielders. Senne Lammens has sometimes moved into a centre-back role, while Harry Maguire or De Ligt have stepped into midfield.",
+"Against Brentford, Maguire pushed into holding midfield alongside Kobbie Mainoo, while Youri Tielemans moved higher as an attacking midfielder near Joshua Zirkzee. Lisandro Martinez also vacated the left-back area, with Bruno Fernandes showing for the ball."
+]
+},
+{
+"id": 1081,
+"date": "2026-12-08T07:35:42+00:00",
+"headline": "Carlos Sainz questions F1 drivers skipping the 2027 Pirelli tire test",
+"body": [
+"The Williams driver said every chance to drive and learn is valuable, especially with Pirelli preparing new tires for the 2027 Formula 1 season.",
+"“I don’t understand why drivers leave when the post-season tests come around,” Sainz told reporters ahead of Tuesday’s test at Yas Marina Circuit.",
+"“It’s not like we have to do much work on the car in F1, so for me, every time you can get in the car and learn something is important. Especially if it’s to test the 2027 tyres,” he added.",
+"Max Verstappen, Fernando Alonso, Lance Stroll, Oliver Bearman and Liam Lawson are among the drivers skipping the programme. Their teams will use reserve drivers and incoming rookies, including Jak Crawford, Rafael Camara and Zhou Guanyu.",
+"McLaren, Mercedes, Ferrari and Williams will split the testing duties between their two full-time drivers. All 11 teams are set to run two cars: one for the 2027 Pirelli test and one for the Young Driver Test."
+]
+},
+{
+"id": 1079,
+"date": "2026-12-08T07:18:38+00:00",
+"headline": "Jerry Jones called the Cowboys’ 36-10 loss a “very clear notice” of what they aren’t.",
+"body": [
+"Dallas fell to 5-8 after a disastrous performance against the Seattle Seahawks, but Jones said he would not consider changing head coach Brian Schottenheimer.",
+"“This game was a very clear notice of what we aren't,” Jones said. He also called the performance “just terrible” and refused to explain why Schottenheimer would remain in place.",
+"Dak Prescott completed 16 of 24 passes for 193 yards, one touchdown and two interceptions. He admitted he “wasn't good enough.”",
+"The Cowboys committed a historic seven offside penalties, while Seattle scored on five first-half drives, including four touchdowns. The Seahawks also ran for 208 yards and scored more points than they had all season."
+]
+},
+{
+"id": 1078,
+"date": "2026-12-08T07:01:47+00:00",
+"headline": "The Packers are home underdogs against the Bills in Week 14.",
+"body": [
+"The Packers are getting points at Lambeau Field in one of Week 14’s marquee matchups.",
+"The Chiefs are favored at the Bengals."
+]
+},
+{
+"id": 1077,
+"date": "2026-12-08T06:44:43+00:00",
+"headline": "The Cowboys’ playoff chances have plunged from 82% to 4%.",
+"body": [
+"After Monday night’s 36-10 loss to the Seattle Seahawks, Dallas’ postseason probability fell to just four percent, according to ESPN Analytics. The Cowboys were at 82% after Week 4.",
+"Dallas took an early lead when Dak Prescott connected with CeeDee Lamb for a 67-yard touchdown, but Seattle responded with 29 unanswered points. The Seahawks ran for 208 yards behind Zach Charbonnet and AJ Barner and forced three turnovers from Prescott before Sam Howell entered late in the fourth quarter.",
+"The Cowboys fell to 5-8, their third loss in four games. They can finish no better than 9-8 and must win their final four games against the Rams, Jaguars, Commanders and Giants to keep their slim playoff hopes alive.",
+"Dallas has a Week 14 bye to address its defensive breakdowns and costly turnovers."
+]
+},
+{
+"id": 1076,
+"date": "2026-12-08T06:27:34+00:00",
+"headline": "Reggie Virgil scores a 91-yard touchdown for the Cardinals!",
+"body": [
+"The Arizona Cardinals wide receiver’s 91-yard score is the longest passing touchdown of the season so far."
+]
+},
+{
+"id": 1075,
+"date": "2026-12-08T06:10:47+00:00",
+"headline": "Jerry Jones called the Cowboys’ 36-10 loss “terrible”—but says Brian Schottenheimer’s job is safe.",
+"body": [
+"Dallas owner Jerry Jones said he would not make a coaching change after the defeat to the Seattle Seahawks on Monday night. The Cowboys remain in the playoff race, but their chances are dwindling with each loss.",
+"Jones said Seattle’s offensive line played well and that Dallas was surprised it couldn’t do a better job stopping the Seahawks’ offense.",
+"Dak Prescott completed 16 of 24 passes for 193 yards, one touchdown and two interceptions. CeeDee Lamb led Dallas with five catches for 99 yards and a touchdown."
+]
+},
+{
+"id": 1073,
+"date": "2026-12-08T05:37:44+00:00",
+"headline": "St. John’s is No. 7—and history says that puts the Red Storm in national title territory.",
+"body": [
+"Since 2004, at least one team ranked in the top 12 of the AP men’s basketball poll during Week 6 has won the national championship every season. The trend has held in 36 of the last 37 seasons.",
+"St. John’s climbed eight spots from No. 15 after a 2-0 week capped by a 64-62 win over then-No. 6 Arizona at Madison Square Garden. It was the program’s first regular-season victory over a ranked non-conference opponent since 2019.",
+"Arizona fell to No. 13, just outside the championship-contender threshold. St. John’s remained the highest-ranked Big East team, while UConn dropped to No. 20 after a heavy loss to Illinois.",
+"The Red Storm are also No. 7 in the first NET rankings of the season, their highest position since the metric was introduced in 2018-19. They are 2-1 in Quad 1 games, with wins over Iowa State and Arizona and a loss to Louisville.",
+"St. John’s hosts Wagner (2-7) on Tuesday, December 8 at 6:30 p.m. before facing Alabama in Birmingham on Saturday, December 12 at 3:30 p.m."
+]
+},
+{
+"id": 1071,
+"date": "2026-12-08T05:19:55+00:00",
+"headline": "Mourinho: Tchouaméni’s red card was “very naive”",
+"body": [
+"Mourinho said: “If that was in our favor, the VAR would've kept drinking his little coffee and done nothing.”",
+"“But against us… high alert, of course.”"
+]
+},
+{
+"id": 1070,
+"date": "2026-12-08T05:02:33+00:00",
+"headline": "Oley Valley’s clay target club has grown from 20 students to 43.",
+"body": [
+"Oley Valley High School became the first school in Berks County with an official clay target shooting club in spring 2025. The team has since expanded to include eighth-grade students.",
+"Teachers Chris Buckner and Tim Coldren lead the club, which began after school board member Zachary Moore approached them about starting one. Students shoot at local clubs and submit scores online to compete with teams across Pennsylvania. The state tournament is held in person in late spring.",
+"The community has supported the team with donations, volunteers and events. Buckner and Coldren say they enjoy teaching students and seeing them improve."
+]
+},
+{
+"id": 1069,
+"date": "2026-12-08T04:45:59+00:00",
+"headline": "Jafel Filho finished Bruno Silva with a first-round triangle choke.",
+"body": [
+"Filho secured the submission from bottom guard at 3:23, ending the all-Brazilian flyweight bout before the first break."
+]
+},
+{
+"id": 1068,
+"date": "2026-12-08T04:29:25+00:00",
+"headline": "A timing mismatch derailed Michigan’s pursuit of Alabama’s Kalen DeBoer.",
+"body": [
+"The situation was resolved in Tuscaloosa, but left lingering tension and an offensive coordinator opening after Ryan Grubb was fired."
+]
+},
+{
+"id": 1067,
+"date": "2026-12-08T04:12:52+00:00",
+"headline": "New England swept Buffalo with a 26-24 win that kept its playoff hopes alive.",
+"body": [
+"The Patriots improved to 7-5 after holding off the Bills in Week 13. Here are three key moments from the game.",
+"New England entered as a 9.5-point underdog, but struck quickly. On the Patriots’ second offensive play, Tommy DeVito hit Eli Raridon for a 60-yard catch-and-run. Two plays later, Raridon caught a touchdown to put the Patriots ahead.",
+"Marcus Jones made a major impact on defense. He intercepted a Josh Allen pass that went through Dalton Kincaid’s hands, then returned it 30 yards to set up a Patriots field goal late in the second quarter. Jones intercepted Allen again in the third, but a roughing-the-passer penalty on Cory Durden wiped out the play. The Bills went on to score a touchdown and cut the deficit to six.",
+"The Bills took their first lead early in the fourth quarter, and New England answered with a scoring drive. The Patriots chose to keep the offense on the field rather than attempt a 50-yard field goal with Andy Borregales. The gamble paid off."
+]
+},
+{
+"id": 1065,
+"date": "2026-12-08T03:55:04+00:00",
+"headline": "Stephen Curry returned with 47 points as the Warriors edged the Pelicans 120-119.",
+"body": [
+"Back from a torn right oblique that had sidelined him for nearly a month, Curry shot 14-of-21 from the field and 9-of-12 from 3-point range. He also had three assists and two rebounds.",
+"Curry scored his final two points at the free-throw line in the final minute. Charles Bassey then hit the winning layup, while Zion Williamson missed a 3-pointer with 6.6 seconds left.",
+"Bassey finished with 14 points and 10 rebounds. Williamson led New Orleans with 29 points and nine rebounds. The win was Golden State’s first on the road in 40 days."
+]
+},
+{
+"id": 1064,
+"date": "2026-12-08T03:38:30+00:00",
+"headline": "Darius Cooper stays in bounds for an unbelievable toe-tap touchdown!",
+"body": [
+"Joe Milton pinpointed Cooper for a Philadelphia Eagles touchdown."
+]
+},
+{
+"id": 1063,
+"date": "2026-12-08T03:21:38+00:00",
+"headline": "The Cowboys committed seven offside penalties in one half — the most by an NFL team this century.",
+"body": [
+"Dallas fell behind the Seahawks 30-10 at halftime after allowing four rushing touchdowns in a disastrous first half.",
+"The Cowboys’ sixth offside came on fourth-and-goal, when Jonathan Bullard lined up in the neutral zone. Kenny Clark then jumped early on the first play of Seattle’s next possession, giving Dallas the record outright.",
+"Seattle kicked a field goal before halftime. Quarterback Sam Darnold appeared to bait Dallas defenders into jumping by varying his cadence, while the Cowboys also repeatedly lined up incorrectly.",
+"Dallas entered Monday averaging 7.4 penalties per game, the second-highest figure in the NFL. The team’s discipline has come under renewed scrutiny as pressure builds on coach Brian Schottenheimer."
+]
+},
+{
+"id": 1061,
+"date": "2026-12-08T02:46:09+00:00",
+"headline": "Fordham snatched an 89-88 win with one second left.",
+"body": [
+"Abass Bodija made a free throw with one second remaining to beat Fairleigh Dickinson on Monday. Lateef Patrick led Fordham with 34 points, shooting 12-for-17 from the field and 8-for-13 from 3-point range.",
+"Bodija added 15 points and eight rebounds. Bol Agu led Fairleigh Dickinson with 18 points; the loss ended the Knights’ five-game winning streak.",
+"Fordham hosts Bryant on Thursday, while Fairleigh Dickinson visits Loyola (MD) on Friday."
+]
+},
+{
+"id": 1060,
+"date": "2026-12-08T02:29:38+00:00",
+"headline": "Mourinho says Real Madrid will fight for La Liga",
+"body": [
+"José Mourinho said: “We will fight until the end for La Liga. But there is no respect for Real Madrid in this country”.",
+"He added: “Real Madrid is THE CLUB, and we will go to represent Spain again in Europe on Wednesday”."
+]
+},
+{
+"id": 1059,
+"date": "2026-12-08T02:13:06+00:00",
+"headline": "Jeremiah Smith is the overwhelming Heisman favorite at -1800.",
+"body": [
+"Smith, Ohio State receiver, is one of four finalists invited to New York for Saturday’s ceremony, alongside Utah quarterback Devon Dampier, Wake Forest quarterback Gio Lopez and Miami quarterback Darian Mensah. ESPN’s Jake Trotter reported the list.",
+"Smith had 1,572 receiving yards and 20 touchdown catches in 2026, breaking Desmond Howard’s Big Ten single-season record for touchdown receptions. He also set Big Ten career records for receiving yards and touchdown catches this season.",
+"If he wins, Smith would be Ohio State’s first Heisman recipient since quarterback Troy Smith in 2006. The Buckeyes won’t play in a bowl game, and Smith’s next stop is the 2027 NFL draft, where he is likely to be one of the top picks."
+]
+},
+{
+"id": 1058,
+"date": "2026-12-08T01:56:34+00:00",
+"headline": "Anvarbek Daniyalbekov won every round in his UFC debut.",
+"body": [
+"The UFC debutant controlled his middleweight contest against Robert Bryczek in Riyadh, earning scores of 30-27, 30-27 and 30-26."
+]
+},
+{
+"id": 1057,
+"date": "2026-12-08T01:39:52+00:00",
+"headline": "Bruce Bochy and Dusty Baker are headed to Cooperstown.",
+"body": [
+"Both managers were unanimously elected to the National Baseball Hall of Fame on Sunday by the 16-member Contemporary Baseball Era Committee. Bochy will join the Class of 2027.",
+"Bochy had 2,003 wins with the Padres and Giants before leading the Texas Rangers to their first World Series title. He also won three championships with San Francisco in 2010, 2012 and 2014.",
+"Baker’s election follows Houston’s 2022 World Series victory, his first championship as a manager."
+]
+},
+{
+"id": 1056,
+"date": "2026-12-08T01:22:18+00:00",
+"headline": "He tried to use brass knuckles — and was knocked out.",
+"body": []
+},
+{
+"id": 1055,
+"date": "2026-12-08T01:05:22+00:00",
+"headline": "Jalen Hurts’ blood clots have decreased, his agent says",
+"body": [
+"Hurts underwent additional routine testing last week, which showed “positive progress” in his recovery, according to a statement from agent Nicole Lynn.",
+"“While some blood clots remain, testing confirmed that they have decreased,” Lynn said. Hurts is gradually increasing his rehabilitation and conditioning activities under medical guidance.",
+"There is no set timeline for his return. The blood clot diagnosis ended his season, and the Eagles placed him on the injured reserve list.",
+"The NFL and NFLPA have also begun an independent review of Hurts’ diagnosis and the decision to allow him to play before the blood clots were fully identified."
+]
+},
+{
+"id": 1054,
+"date": "2026-12-08T00:48:18+00:00",
+"headline": "Hamstring tightness during warmups sidelined Tee Higgins against the Browns.",
+"body": [
+"Bengals coach Zac Taylor said he still does not expect the injury to keep the 27-year-old receiver out long term. Higgins had completed a full practice Friday, and the team expected him to play before the setback.",
+"Higgins has 867 yards on 55 catches and seven touchdowns this season. Cincinnati hopes he can return next Sunday against the Kansas City Chiefs."
+]
+},
+{
+"id": 1053,
+"date": "2026-12-08T00:31:46+00:00",
+"headline": "Nine Patriots were limited ahead of Thursday’s game with the Vikings.",
+"body": [
+"Quarterback Drake Maye was the only Patriot who did not participate in Monday’s walkthrough after suffering a fibula fracture. New England has gone 2-0 with Tommy DeVito starting and signed veteran Brandon Allen to the practice squad as another quarterback option.",
+"Wide receiver DeMario Douglas and cornerback Marcus Jones were among the limited participants after suffering ankle injuries in Sunday’s 26-24 win over Buffalo. Douglas had five catches for 76 yards, while Jones recorded five tackles, three passes defensed and an interception.",
+"The Patriots’ other limited players were Rhamondre Stevenson, Reggie Gilliam, Morgan Moses, Christian Barmore, Christian Elliss, Carlton Davis III and Charles Woods.",
+"For Minnesota, Myles Price, Andrew Van Ginkel, Isaiah Rodgers, Jordan Addison, Christian Darrisaw, Joe Huber, Blake Cashman and Charles Demmings were listed as non-participants or limited participants."
+]
+},
+{
+"id": 1051,
+"date": "2026-12-08T00:13:29+00:00",
+"headline": "Texas and Illinois projected to enter the AP top three",
+"body": [
+"Texas and Illinois are expected to move into the top three in Monday’s AP Top 25 poll, while Duke is also projected to rise.",
+"Louisville is predicted to suffer a major drop in the rankings."
+]
+},
+{
+"id": 1050,
+"date": "2026-12-07T23:56:48+00:00",
+"headline": "SportsLine AI has picked player props for Cowboys–Seahawks.",
+"body": [
+"The machine-learning model’s picks and best bets are for the “Monday Night Football” matchup between Dallas and Seattle."
+]
+},
+{
+"id": 1049,
+"date": "2026-12-07T23:40:16+00:00",
+"headline": "George Kittle celebrates Brock Purdy's growing family after the birth of his second child!",
+"body": [
+"Kittle gave a shout-out to Purdy's wife following the arrival of their second child.",
+"The 49ers tight end also praised his quarterback after Purdy threw four touchdowns to help San Francisco defeat the New York Giants at MetLife Stadium."
+]
+},
+{
+"id": 1048,
+"date": "2026-12-07T23:23:35+00:00",
+"headline": "Texas is No. 3 after a 9-0 start.",
+"body": [
+"Austin Goosby says the Longhorns are staying hungry despite their rise in the rankings and a statement win over Louisville.",
+"Texas led wire to wire in the 84-72 victory at Louisville on Dec. 1. Goosby said the team came together in front of 22,000 fans and refused to panic when the Cardinals cut the lead to seven points.",
+"The win moved Texas to No. 3 in the latest Associated Press poll and No. 5 in the NCAA’s first NET rankings. But Goosby said the team’s standards have not changed.",
+"“Whenever you have good times, it creates weak men,” Goosby said, quoting one of head coach Sean Miller’s sayings. Texas hosts Jackson State at 7 p.m. Tuesday at Moody Center."
+]
+},
+{
+"id": 1046,
+"date": "2026-12-07T23:06:17+00:00",
+"headline": "Chelsea and Manchester United drawn together in FA Cup third round",
+"body": [
+"Chelsea will face Manchester United at Stamford Bridge in the third round of the FA Cup."
+]
+},
 {
 "id": 1045,
 "date": "2026-12-07T22:49:38+00:00",
@@ -9170,340 +9584,42 @@
 "body": [
 "Fabrizio Romano wrote on X that Estêvão is untouchable for Chelsea in January despite links and is making an impact again."
 ]
-},
-{
-"id": 747,
-"date": "2026-12-05T15:00:15+00:00",
-"headline": "Manchester United–Coventry match delayed by fan protest",
-"body": [
-"Saturday’s Premier League match was delayed after protesting United fans prevented team buses from leaving the club’s training facility. A new kickoff time has not yet been announced.",
-"Manchester United said: “Due to unforeseen circumstances, today’s kick-off is delayed. Further updates will be provided as soon as possible.”",
-"According to reports, more than 100 fans blocked the team bus. Manager Mauricio Pochettino was seen speaking with police at the facility’s main gate.",
-"Greater Manchester Police said officers were assisting with security, peaceful protest and the safety of people in the area.",
-"United sit 19th in the Premier League table, with one league win and two victories in all competitions this season. Protesters were reportedly calling for CEO Omar Berrada to leave and chanting against the Glazer family."
-]
-},
-{
-"id": 746,
-"date": "2026-12-05T14:56:43+00:00",
-"headline": "Bruno Silva fights to end his two-fight skid on December 5.",
-"body": [
-"Silva faces Jafel Filho in an all-Brazilian flyweight bout at UFC Saudi Arabia.",
-"Both fighters have strong finishing ability, and the fight could be decided by who controls the distance and avoids the other’s preferred range."
-]
-},
-{
-"id": 745,
-"date": "2026-12-05T14:53:11+00:00",
-"headline": "Texas and TCU meet again in the NCAA Tournament.",
-"body": [
-"After sweeping Pepperdine in the first round, Texas (16-9) will face intrastate rival TCU (22-8) in the second round. The teams previously met at the Players Era Showcase in Las Vegas.",
-"Texas coach Jerritt Elliott said recent matches offer more useful information than film from that game. Texas won the first meeting 30-28, 25-23, 25-23, but lost Abby Vander Wal for the season.",
-"Freshman Henley Anderson has stepped into Vander Wal's role and recorded 13 kills against Pepperdine. She ranks third for Texas in kills behind Torrey Stafford (408) and Cari Spears (258).",
-"TCU's offense is led by Becca Kelly (443 kills) and Evan Hendrix (400). They combined for 24 of TCU's 39 kills in the first round against Towson.",
-"TCU ranks 25th nationally in hitting percentage and Texas ranks 30th. Over their last five games, the Horned Frogs have averaged a .2318 hitting percentage, while Texas has hit .306 excluding its first-round win."
-]
-},
-{
-"id": 743,
-"date": "2026-12-05T14:48:21+00:00",
-"headline": "Josh Jacobs remains a game-time decision for the Packers.",
-"body": [
-"Green Bay Packers coach Matt LaFleur said Jacobs is attempting to return after finger surgery and will be evaluated after Friday’s practice. The decision will depend largely on how he feels on Sunday.",
-"Defensive back Javon Bullard is dealing with a neck muscle spasm. LaFleur said there is no structural damage, but Bullard’s availability is uncertain. Kamal Hadden is the likely backup in the slot.",
-"Edge rusher Lukas Van Ness was stepped on at practice while dealing with a toe injury. LaFleur is optimistic he will play against the New Orleans Saints, although he could be on a snap count.",
-"Aaron Banks is progressing while managing a lingering knee injury and learning right guard. He could start there if Kevin Zeitler cannot play because of back and ankle issues.",
-"The Packers’ final Week 13 injury report is due Friday afternoon."
-]
-},
-{
-"id": 742,
-"date": "2026-12-05T14:44:13+00:00",
-"headline": "Manchester United’s match against Coventry was delayed by fan protests.",
-"body": [
-"United players and staff were barricaded inside the club’s training ground after supporters protesting against the ownership blocked attempts to travel to Old Trafford.",
-"The club said less than an hour before the scheduled 1500GMT kick-off: “Due to unforeseen circumstances, today’s kick-off is delayed. Further updates will be provided as soon as possible.”",
-"United sit second bottom of the Premier League and have failed to win in their last 11 league matches. New manager Mauricio Pochettino has lost all three of his league games since replacing Michael Carrick last month.",
-"Police were called to Carrington to assist security and protect the site, the right to peaceful protest and the safety of those in the area. Coventry, seven points ahead of United in the table, arrived at Old Trafford as scheduled.",
-"Supporters are demanding a change of ownership. The US-based Glazer family still holds a majority stake, while the club’s debt has risen above £1.1 billion ($1.46 billion) despite Jim Ratcliffe becoming a minority owner in 2024."
-]
-},
-{
-"id": 740,
-"date": "2026-12-05T14:40:01+00:00",
-"headline": "Chelsea thump 10-man Liverpool 3-0",
-"body": [
-"Chelsea secured back-to-back Premier League home wins under Xabi Alonso for the first time, beating Liverpool after Barcola was sent off."
-]
-},
-{
-"id": 739,
-"date": "2026-12-05T14:34:12+00:00",
-"headline": "New Mexico won its first Mountain West title — and Jason Eck says the Lobos belong in the CFP.",
-"body": [
-"New Mexico defeated North Dakota State 30-27 on Friday night to claim its first Mountain West Conference championship and the first 11-win season in program history.",
-"Eck, who was hired by TCU earlier in the week after guiding the Lobos to a 20-6 record during his two seasons in charge, made the case for New Mexico after the game.",
-"\"We deserve to be the CFP team,\" Eck said. \"11-2. We had three wins over teams who have nine or more wins. Our losses are both one-possession games. One was against an 8-4 SEC team. SEC is the best conference this year. We deserve to be playing in that College Football Playoff.\"",
-"New Mexico's chances were hurt by Boise State's Pac-12 title win over San Diego State, which will likely give the Broncos the Group of Six berth in the CFP.",
-"\"We're going to play that CFP team tough, that 12-5 game,\" Eck added. \"Committee, we're going to give you good ratings. Put us in.\""
-]
-},
-{
-"id": 738,
-"date": "2026-12-05T14:29:39+00:00",
-"headline": "Manchester United’s kick-off has been delayed due to unforeseen circumstances.",
-"body": [
-"The club confirmed the delay in an official statement:",
-"“Due to unforeseen circumstances, today’s kick-off is delayed. Further updates will be provided as soon as possible”."
-]
-},
-{
-"id": 737,
-"date": "2026-12-05T14:26:31+00:00",
-"headline": "UCLA’s defense will have continuity in 2027.",
-"body": [
-"Defensive coordinator Colin Hitschler confirmed he will remain with the Bruins next season, ending speculation that he could leave to become a head coach.",
-"Hitschler followed head coach Bob Chesney from James Madison to UCLA. His defense leads the NCAA in forced turnovers and has allowed 14.1 points per game, the third-best mark in the Big Ten.",
-"UCLA will need another strong defensive performance against the No. 11 Indiana Hoosiers in Saturday’s Big Ten championship game after allowing 45 points against USC last week. Linebacker Jalen Woods remains doubtful."
-]
-},
-{
-"id": 736,
-"date": "2026-12-05T14:23:08+00:00",
-"headline": "Shedeur Sanders has six games to prove he belongs in Cleveland.",
-"body": [
-"The Browns expected Sanders to win the starting quarterback job at training camp, but head coach Todd Monken chose veteran Deshaun Watson instead. Watson then led six game-winning drives before suffering a season-ending injury.",
-"Now Sanders takes over with Cleveland’s season on the line. The Browns have three games against likely playoff teams in their final six contests, and they are coming off a devastating Week 12 loss.",
-"Cleveland has already won six games with Watson, but going 3-3 without making the playoffs will not be enough for the organization or its fans. Sanders may need to help the Browns win at least four games, be the reason for at least two victories and produce undeniably great performances to secure his future as the team’s quarterback."
-]
-},
-{
-"id": 735,
-"date": "2026-12-05T14:17:11+00:00",
-"headline": "Texas Tech blew a 19-point lead and lost the Big 12 title game 34-33.",
-"body": [
-"The Red Raiders led Utah 33-19 with 1:49 left in the third quarter, but conceded 20 straight points. Devon Dampier threw the game-winning touchdown pass to Wayshawn Parker with two seconds remaining.",
-"After the defeat, Texas Tech coach Joey McGuire criticized the officiating and said only two of the three groups on the field — Texas Tech, Utah and the officials — had performed at a championship level.",
-"A pass-interference flag against Utah was picked up after Micah Hudson fell while trying to make a catch. Later, Texas Tech’s Brice Pollock was called for defensive holding during a play that resulted in a sack, and Noah Bennee was awarded a first down on a close third-down catch with 19 seconds left."
-]
-},
-{
-"id": 734,
-"date": "2026-12-05T14:13:15+00:00",
-"headline": "Manchester United’s game against Coventry City is at serious risk",
-"body": [
-"Fabrizio Romano reported on X that Manchester United mini vans had returned to the training ground at Carrington after the team bus was sent back earlier.",
-"The development follows fan protests, while fans and Coventry City have already arrived at Old Trafford."
-]
-},
-{
-"id": 733,
-"date": "2026-12-05T14:09:40+00:00",
-"headline": "Michael Mronz elected new president of German Olympic sports body",
-"body": [
-"Michael Mronz has been elected president of the German Olympic Sports Confederation (DOSB), winning 413 votes against 92 for rival candidate Martin Engelhardt at Saturday's general meeting in Frankfurt.",
-"The 59-year-old will serve a four-year term, succeeding Thomas Weikert, who stepped down after five years and did not seek re-election.",
-"Mronz, a member of the International Olympic Committee since 2023, will oversee Germany's efforts to bring the Olympics to Munich. The IOC will decide in 2029 which country hosts the 2036 Games. Other candidates include India, Qatar, South Korea, South Africa, Hungary and Turkey.",
-"\"We're not competing just to participate, but to win,\" Mronz said.",
-"Germany is also prepared to bid for the 2040 or 2044 Olympics if its 2036 bid is unsuccessful.",
-"Weikert's departure was emotional, with the outgoing president fighting back tears during his farewell speech. He also criticised the repeated leaking of information from confidential meetings during his tenure."
-]
-},
-{
-"id": 731,
-"date": "2026-12-05T14:05:50+00:00",
-"headline": "Jan Blachowicz responds after Jiri Prochazka rejects a potential fight",
-"body": [
-"The former UFC champions could face each other, but Prochazka dismissed the matchup.",
-"Blachowicz pointed to their contrasting performances against common opponents, while Prochazka said he is also considering a move to middleweight or heavyweight."
-]
-},
-{
-"id": 730,
-"date": "2026-12-05T14:00:32+00:00",
-"headline": "Stuart Law says one comment from Mark Waugh made him quit international cricket.",
-"body": [
-"Law recalled an incident during Australia’s ODI series against England at the MCG in February 1999. After Michael Bevan suffered a thumb injury, Law was brought into the side to bat at No. 6.",
-"As Law prepared to go in, he said Waugh asked aloud: “Wouldn’t you like Michael Bevan going in next?” Law said he replied, “Right, that will do me,” and decided he wanted to catch the first flight home after the match.",
-"Law scored 20 not out as Australia won the series 2-0, with the third match abandoned due to rain. He later said: “I’m done.”",
-"Waugh denied making the comment, writing on Saturday: “I respected Stuart as a player and teammate but his comments are completely untrue. End of story.”",
-"Law played one Test for Australia, debuting against Sri Lanka at the WACA in December 1995 in the same match as Ricky Ponting."
-]
-},
-{
-"id": 729,
-"date": "2026-12-05T13:57:07+00:00",
-"headline": "Chris Flores earned 2,929 votes after rushing for 186 yards and four touchdowns.",
-"body": [
-"Flores was voted the Happy State Bank Boys High School Athlete of the Week for Nov. 23-29 after helping Canadian defeat Idalou. His total represented 33% of the 8,902 votes cast.",
-"White Deer girls basketball player Cooper Cone won the girls award with 1,884 votes, or 21.2% of the total, after scoring 24 points against Vega.",
-"The other top finishers were Raymond Johnson V of Palo Duro football with 2,242 votes and Callaway Skipworth of Amarillo High football with 1,364."
-]
-},
-{
-"id": 728,
-"date": "2026-12-05T13:51:08+00:00",
-"headline": "Judd Trump leads Chang Bingyu 2-0 in the UK Championship semi-final.",
-"body": [
-"The semi-finals are played over the best of 11 frames.",
-"Trump and Chang resume in the afternoon session from 13:00 GMT. The evening session features Wu Yize against Zhang Anda from 19:00 GMT."
-]
-},
-{
-"id": 727,
-"date": "2026-12-05T13:47:42+00:00",
-"headline": "Bournemouth vs Hull City team news LIVE!",
-"body": []
-},
-{
-"id": 726,
-"date": "2026-12-05T13:43:43+00:00",
-"headline": "Ravindra Jadeja’s ODI recall has sparked a selection debate",
-"body": [
-"Former India cricketer Dodda Ganesh questioned the decision to bring Jadeja back for the three-match series against Sri Lanka at the expense of Axar Patel.",
-"\"Why have they gone back to Jadeja in the ODIs? Totally a regressive step,\" Ganesh wrote on X.",
-"Axar scored 74 runs and took six wickets at an average of 17.83 during India’s 3-1 series win over New Zealand. Jadeja’s last ODI appearance came against West Indies on September 27, 2026.",
-"The Sri Lanka series begins in Visakhapatnam on December 13, followed by matches in Bengaluru on December 16 and Ahmedabad on December 19. Shubman Gill will captain India, with KL Rahul as vice-captain and Jasprit Bumrah also returning to the squad.",
-"India’s ODI squad: Shubman Gill (captain), Rohit Sharma, Virat Kohli, Shreyas Iyer, KL Rahul (vice-captain and wicket-keeper), Ishan Kishan (wicket-keeper), Ruturaj Gaikwad, Washington Sundar, Ravindra Jadeja, Nitish Kumar Reddy, Kuldeep Yadav, Jasprit Bumrah, Arshdeep Singh, Gurnoor Brar and Mohammed Siraj."
-]
-},
-{
-"id": 724,
-"date": "2026-12-05T13:39:33+00:00",
-"headline": "Manchester United’s mini vans leave Carrington after a one-hour protest",
-"body": [
-"Fabrizio Romano wrote on X that fans had blocked the team bus outside the training ground.",
-"The mini vans later got out and headed to Old Trafford after police pushed the fans back."
-]
-},
-{
-"id": 723,
-"date": "2026-12-05T13:36:05+00:00",
-"headline": "SportsLine has made its picks for the 2026 MAC Championship.",
-"body": [
-"Toledo Rockets face the Buffalo Bulls on Saturday, Dec. 5.",
-"SportsLine's model has locked in its prediction, odds and best bets for the matchup."
-]
-},
-{
-"id": 722,
-"date": "2026-12-05T13:32:35+00:00",
-"headline": "Three Purdue baseball players win a fifth year of NCAA eligibility in court.",
-"body": [
-"Tippecanoe Superior Court Judge Kevin McDaniel has granted Sam Flores, Brandon Rogers and Jake Kramer an additional year of eligibility, allowing the three Purdue seniors to compete during the 2026-27 season.",
-"The players sued the NCAA in November. In his Dec. 1 ruling, McDaniel said the NCAA's new manual, adopted on June 23, applies to all current student-athletes and allows competition in all five years of their eligibility window.",
-"The judge rejected the NCAA's argument that allowing the players to return would force Purdue to cut other athletes because the organization provided no evidence of that outcome.",
-"The ruling also highlighted inconsistencies in the NCAA's treatment of athletes who played professionally and those who followed amateurism rules, calling the distinction arbitrary, capricious and unreasonable.",
-"The preliminary injunction will remain in effect until the lawsuit goes to trial, if it does."
-]
-},
-{
-"id": 721,
-"date": "2026-12-05T13:25:04+00:00",
-"headline": "Mark Allen leaves the UK Championship feeling more positive about his snooker future.",
-"body": [
-"The Northern Ireland player lost 6-4 to China's Zhang Anda in the quarter-finals on Friday night, but says there were plenty of positives to take from the tournament.",
-"The defeat came in only Allen's second tournament in seven months. After losing in the first round of the Northern Ireland Open in October, he revealed that he had spent 10 weeks in a mental health clinic and was considering his future in the sport.",
-"At the UK Championship, the 40-year-old beat Yuan Sijun and John Higgins before his run ended against Zhang.",
-"Allen is scheduled to play in the Shootout and Scottish Open before Christmas but has yet to commit to either event. He says he will take things \"day by day\".",
-"\"Just to be around the snooker environment and feel comfortable is the biggest thing I will take away,\" Allen said.",
-"He added that he would like to play more but could not predict how he would feel in the coming days.",
-"Despite his disappointment, Allen acknowledged that Zhang deserved the victory, having scored more heavily and played better throughout the match."
-]
-},
-{
-"id": 719,
-"date": "2026-12-05T13:21:38+00:00",
-"headline": "Aaron Rodgers has left Pittsburgh, but his influence still lingers in the Steelers locker room.",
-"body": [
-"ESPN’s Brooke Pryor said on “Good Morning Football” that only Rodgers knows where he is now, joking that he might be on a beach with wireless headphones and a blanket.",
-"“Only Aaron Rodgers knows where he is right now, and that’s how he likes it,” Pryor said. But she added that the quarterback remains on the minds of Steelers players.",
-"Despite the pre-signing drama and off-field noise in 2025, Rodgers earned the team’s respect. Former head coach Mike Tomlin called him beloved, while Pryor said he was “very much another one of the guys,” hosting pass catchers in Malibu and organizing a “Yellowstone”-themed ranch getaway.",
-"His departure still left mixed feelings. Cam Heyward reportedly wished the team had moved forward together, saying “the cart was already going downhill and it was going too fast for him to jump in front and try to stop it.”",
-"With a playoff spot at stake against the Houston Texans, Pittsburgh must now fully commit to head coach Mike McCarthy.",
-"“We like Aaron Rodgers a lot, he’s not here,” Pryor said. “Mike McCarthy is our head coach. Maybe there’s some things we don’t trust about him or we’re still a little skeptical but we have to buy into each other regardless of our feelings about the two guys involved. We have to play for each other.”"
-]
-},
-{
-"id": 718,
-"date": "2026-12-05T13:18:00+00:00",
-"headline": "Manchester United fans try to block team bus ahead of Coventry match",
-"body": [
-"Supporters protested outside the club’s Carrington training ground on Saturday as United prepared for a 3 p.m. local time Premier League kickoff against Coventry.",
-"The protest comes with United second from bottom in the Premier League. Fans are angry about how the club is being run by its owners, the Glazer family and British billionaire Jim Ratcliffe.",
-"According to the Press Association, coach Mauricio Pochettino and his staff spoke with protesters, while police and security personnel became involved."
-]
-},
-{
-"id": 717,
-"date": "2026-12-05T13:13:36+00:00",
-"headline": "Celtics and Pistons meet in the NBA Cup quarterfinals on Dec. 5.",
-"body": [
-"SportsLine’s model has released its prediction, odds and best bets for Saturday’s 2026 NBA Cup quarterfinal between Detroit and Boston."
-]
-},
-{
-"id": 716,
-"date": "2026-12-05T13:07:27+00:00",
-"headline": "No. 1 Houston puts two unbeaten teams on the line Saturday.",
-"body": [
-"Houston closes its four-game homestand against Texas State, one of the 10 remaining unbeaten teams in Division I men's basketball.",
-"The game tips off at 4:30 p.m. at Fertitta Center and will air on ESPN2. Houston leads the series 15-2, including a 72-37 win on Dec. 21, 2023.",
-"Texas State is 11-0, its best start since 1951-52, and owns the nation's longest active winning streak. Eight of its 11 wins have come by at least 20 points.",
-"Houston is 9-0 and ranked No. 1 in the AP and coaches polls. The Cougars have won five games by an average margin of 38 points and are 3-0 on their current homestand.",
-"Forward Chase McCarty will return after missing the past two games with a knee injury. Guard Mercy Miller is averaging 22 points, 6.3 rebounds, 2.9 steals and 3.5 assists over his past four games.",
-"A Houston victory would give forward Joseph Tugler 100 career wins. The game will also be the 1,200th of coach Kelvin Sampson's career."
-]
-},
-{
-"id": 714,
-"date": "2026-12-05T13:03:18+00:00",
-"headline": "The Titans could trade down from the No. 1 pick to build around Cam Ward.",
-"body": [
-"Tennessee enters the weekend at 1-10 and would hold the top spot in the 2027 NFL Draft if the season ended today. The team’s plans for the pick have sparked debate online.",
-"On the Move the Sticks podcast, Brian Baldinger said he believes the Titans are “good at quarterback” and that there is “no chance Tennessee picks first.” He compared Ward’s situation to Bryce Young’s and said the team could trade the pick for players and draft picks to build around its quarterback.",
-"Daniel Jeremiah and Baldinger agreed that Tennessee’s defense, not its offense, is the bigger problem. The Titans could also keep the pick and select Jeremiah Smith."
-]
-},
-{
-"id": 712,
-"date": "2026-12-05T12:59:58+00:00",
-"headline": "Chelsea lead Liverpool as protests target Man Utd’s Carrington training ground",
-"body": [
-"Alonso’s Chelsea are hosting former side Liverpool in the Premier League.",
-"Man Utd are due to host Coventry at 15:00, while fans are protesting outside the club’s Carrington training ground.",
-"Other fixtures today are Villa v Palace, Bournemouth v Hull, Leeds v Ipswich, Forest v Brighton at 17:30 and Brentford v Man City at 20:00."
-]
-},
-{
-"id": 711,
-"date": "2026-12-05T12:55:44+00:00",
-"headline": "Protesters tried to stop the team bus leaving Carrington",
-"body": [
-"A group gathered outside the club’s training ground ahead of Saturday’s Premier League match against Coventry, attempting to prevent the bus from departing."
-]
-},
-{
-"id": 710,
-"date": "2026-12-05T12:52:01+00:00",
-"headline": "Adesanya fights to end a career-worst four-fight losing streak in Riyadh",
-"body": [
-"Israel Adesanya faces Roman Kopylov on Saturday at The Venue in Saudi Arabia in UFC Saudi Arabia’s 14-fight main event. Kopylov stepped in on just two days’ notice after Shara Magomedov withdrew due to illness.",
-"Adesanya (24-6), a former two-time UFC champion, is seeking his first win since knocking out Alex Pereira in April 2023. The 37-year-old most recently lost by stoppage to Joe Pyfer in March and is fighting for the first time since parting ways with longtime coach Eugene Bareman and City Kickboxing.",
-"Kopylov (16-5) has won two straight in 2026, beating Marco Tulio in May before knocking out Ateba Gautier in the first round in October. A win could push the Russian striker into middleweight title contention.",
-"Preliminary bouts begin at 10 a.m. ET on Paramount+, with the main card starting at 1 p.m. ET. Ian Machado Garry (17-2) meets former Bellator welterweight champion Yaroslav Amosov (30-1) in the co-main event.",
-"Main card",
-"Middleweight: Israel Adesanya vs. Roman Kopylov",
-"Welterweight: Ian Machado Garry vs. Yaroslav Amosov",
-"Featherweight: Luke Riley vs. Gabriel Santos",
-"Welterweight: Levan Chokheli vs. Islam Dulatov",
-"Lightweight: Mairon Santos vs. Akbar Abdullaev",
-"Light heavyweight: Magomed Tuchalov vs. Ion Cutelaba",
-"Preliminary card"
-]
 }
 ],
 "ukpolitics_news": [
+{
+"id": 484,
+"date": "2026-12-08T06:02:08+00:00",
+"headline": "More than 2.6 million households could face a TV licence charge for the first time.",
+"body": [
+"Labour is considering requiring people who use streaming services to pay for a TV licence to help fund the BBC, according to GB News. The proposal could affect households that currently say they do not need a licence but have access to services such as Netflix or Amazon.",
+"The article estimates the charge could bring in £394million a year, even if the licence fee fell from £180 to £150. The Government and the BBC have not publicly confirmed how many additional households would be affected.",
+"Andy Burnham is expected to decide on the BBC’s funding as soon as this week. Sources cited in the report say he may offer a lower licence fee and discounts for poorer viewers. Alternatives reportedly include a streaming charge or a household levy collected through council tax.",
+"Business Secretary Jonathan Reynolds said 94 per cent of the public get something from the BBC, while 80 per cent pay for it. He did not say whether Labour would pursue an alternative funding model.",
+"A petition opposing the proposed “Netflix tax” has been signed by more than one million people."
+]
+},
+{
+"id": 482,
+"date": "2026-12-08T04:33:01+00:00",
+"headline": "About 200 online platforms could be blocked for under-16s from May 26.",
+"body": [
+"The ban is expected to cover YouTube, Instagram, Snapchat, TikTok, Facebook, Discord, Reddit and Twitch. It would extend further than Australia’s ban, which covered 10 companies.",
+"Culture Secretary Lisa Nandy will also require some non-social-media services to restrict under-16s from features deemed “risky”, such as livestreaming and messaging strangers. This could bring gaming, music and shopping platforms into scope.",
+"Regulations are due to be laid in Parliament on Tuesday, with MPs and peers expected to debate and vote early next year. Ofcom will receive £20million to enforce the rules. Companies found in breach could face fines of up to £18 million or 10% of qualifying worldwide revenue, whichever is greater.",
+"Platforms would have to close or pause existing accounts belonging to younger users. Services could be covered if users can view other users’ content and the service has an infinite-scroll feed or features such as recommender algorithms designed to keep children online.",
+"Older teenagers would need to prove their age using photo ID, digital ID, a banking check or an AI face check. CitizenCard estimates that around 150,000 16- and 17-year-olds in the UK have neither a passport nor a full or provisional driving licence.",
+"The Prime Minister said the restrictions would put children’s safety ahead of tech companies’ profits. Critics argue the proposed law is “poorly targeted” and that the Government lacks a clear implementation plan."
+]
+},
+{
+"id": 480,
+"date": "2026-12-08T01:07:24+00:00",
+"headline": "A Southport attack survivor is being awarded the George Cross for bravery.",
+"body": [
+"She is one of three “extraordinary” children receiving top UK gallantry awards for helping save others during the July 2024 knife attack."
+]
+},
 {
 "id": 479,
 "date": "2026-12-07T22:49:50+00:00",
@@ -11762,6 +11878,390 @@
 ],
 "russianews_en": [
 {
+"id": 949,
+"date": "2026-12-08T08:06:56+00:00",
+"headline": "A fraud call center in St. Petersburg was handling 9 тыс. calls a day",
+"body": [
+"The suspects have been placed under house arrest."
+]
+},
+{
+"id": 948,
+"date": "2026-12-08T07:55:05+00:00",
+"headline": "Moscow schools have begun unified tests in the format of the Unified State Exam.",
+"body": [
+"Deputy Mayor Anastasia Rakova said the tests will help students identify gaps in their knowledge and feel more confident when taking the actual exam."
+]
+},
+{
+"id": 947,
+"date": "2026-12-08T07:43:33+00:00",
+"headline": "Russia’s central bank is considering faster action against auditors",
+"body": [
+"The Bank of Russia needs more tools to respond promptly to auditors’ unfair practices, First Deputy Governor Ruslan Chistyukhin told RBC.",
+"In November, the central bank issued two orders to companies whose clients had defaulted on bond payments."
+]
+},
+{
+"id": 946,
+"date": "2026-12-08T07:32:18+00:00",
+"headline": "Putin awarded swimmer Kornev the Order of Friendship",
+"body": []
+},
+{
+"id": 945,
+"date": "2026-12-08T07:20:24+00:00",
+"headline": "Nine drones neutralized over Sevastopol in one week",
+"body": [
+"Russian forces neutralized nine drones over Sevastopol, according to the report."
+]
+},
+{
+"id": 944,
+"date": "2026-12-08T07:09:10+00:00",
+"headline": "Estonia has deported a Russian citizen for the first time since closing its border crossings with Russia.",
+"body": [
+"Estonian authorities deported the Russian national after the border crossings were closed on 1 December, ERR reported, citing the country’s Police and Border Guard Board."
+]
+},
+{
+"id": 943,
+"date": "2026-12-08T06:57:24+00:00",
+"headline": "Russia is preparing a mandatory new school subject on traditional values.",
+"body": [
+"The course, titled “Spiritual and Moral Culture of Russia” (DNKR), will teach traditional values through the lives of military commanders, literary classics, intelligence officers, athletes and participants in the special military operation, Moscow State Pedagogical University rector Alexei Lubkov told RIA Novosti.",
+"History teachers will lead the classes. The course will use the life stories of 83 prominent state and public figures, as well as representatives of Russian science, culture and military affairs, to promote civic unity and shape moral guidelines for students.",
+"The list includes Alexander Nevsky, Cyril and Methodius, Mikhail Lomonosov, Alexander Pushkin, Leo Tolstoy, intelligence officer Richard Sorge, pilot Alexei Maresyev and footballer Lev Yashin. Videos about the figures have already been prepared for the lessons.",
+"DNKR will replace the elective course “Fundamentals of the Spiritual and Moral Culture of the Peoples of Russia.” The new subject will have a unified federal curriculum and will be mandatory in all schools."
+]
+},
+{
+"id": 941,
+"date": "2026-12-08T06:45:32+00:00",
+"headline": "Dodon expects Russia–EU talks to begin in 2027",
+"body": [
+"The leader of Moldova’s opposition Party of Socialists said the country’s current economic situation resulted from the policies of President Maia Sandu and her ruling Action and Solidarity Party."
+]
+},
+{
+"id": 939,
+"date": "2026-12-08T06:32:46+00:00",
+"headline": "Olympic champion Maria Shurochkina is recovering after a fire",
+"body": [
+"Nyusha’s sister shared the first footage of the athlete from the hospital. Shurochkina said she is feeling much better.",
+"In her room, she reads, drinks baby puree and sometimes looks out the window. Balloons and large get-well messages have appeared on the wall, including one from the Russian Water Theater, which is waiting for her return to the stage. Shurochkina thanked everyone for their support.",
+"The athlete previously spent five days in intensive care and another ten receiving intensive therapy after a fire at the Svoy residential complex in Moscow. She suffered second- and third-degree burns. Restoring movement in her arms and legs may take several months."
+]
+},
+{
+"id": 938,
+"date": "2026-12-08T06:20:51+00:00",
+"headline": "A Penza resident lost 5.76 million rubles to scammers posing as flower delivery couriers.",
+"body": [
+"A criminal case has been opened."
+]
+},
+{
+"id": 937,
+"date": "2026-12-08T06:08:22+00:00",
+"headline": "A TikToker with 5.2 million followers allegedly set fire to three traffic police cars after being directed by phone scammers.",
+"body": [
+"According to Baza, scammers contacted Avilina two months ago, claiming her Gosuslugi account had been hacked. They persuaded her to transfer 1.5 million rubles, then, when she ran out of money, convinced her to “help the investigation” by setting fire to official vehicles.",
+"Investigators say 21-year-old blogger Avilina Melnik (AVILINA) climbed over a fence at a traffic police parking lot on Sadovo-Samotechnaya Street, doused three service cars with solvent and set them alight. She fled but was later detained. A criminal case has been opened.",
+"Recently, Avilina had been posting sad videos hinting that she was going through a difficult time."
+]
+},
+{
+"id": 936,
+"date": "2026-12-08T05:57:20+00:00",
+"headline": "Russian forces are adopting a layered approach to training troops to counter drones.",
+"body": [
+"Deputy Defence Minister and Army General Yunus-Bek Yevkurov said so in an interview with TASS."
+]
+},
+{
+"id": 935,
+"date": "2026-12-08T05:46:22+00:00",
+"headline": "Estonia fined a citizen €160 over a Soviet anti-fascist poster.",
+"body": [
+"The poster, bearing the words «Death to the fascist scum», was displayed on the wall of his house. The image was created in 1941 by Soviet artist Alexey Kokorekin.",
+"Police initially investigated the case as possible incitement to hatred, but later reclassified it as a violation of public order. The poster was confiscated and destroyed."
+]
+},
+{
+"id": 934,
+"date": "2026-12-08T05:34:32+00:00",
+"headline": "Rostec and China are working together on nearly every type of weapon.",
+"body": [
+"Rostec is implementing a joint program with China covering virtually all types of weapons."
+]
+},
+{
+"id": 933,
+"date": "2026-12-08T05:23:31+00:00",
+"headline": "Russia’s protein exports hit a record in 10 months!",
+"body": [
+"Russia exported more than 1 thousand tonnes of protein (concentrated milk proteins) during the first 10 months of this year, worth over $11.4 million.",
+"The figures were reported to Interfax by the federal Agroexport center, citing expert estimates."
+]
+},
+{
+"id": 932,
+"date": "2026-12-08T05:12:11+00:00",
+"headline": "Russian forces struck a plant in Kryvyi Rih that serves Ukraine’s military-industrial complex.",
+"body": []
+},
+{
+"id": 931,
+"date": "2026-12-08T05:01:11+00:00",
+"headline": "Zelensky backed extending Britain’s nuclear deterrence to Ukraine.",
+"body": [
+"Moscow supports Ukraine’s non-nuclear status and has said it would not allow nuclear weapons in the country under any circumstances."
+]
+},
+{
+"id": 930,
+"date": "2026-12-08T04:50:09+00:00",
+"headline": "Three Ukrainian Armed Forces combat groups were destroyed near Izbitskoye.",
+"body": []
+},
+{
+"id": 926,
+"date": "2026-12-08T04:37:49+00:00",
+"headline": "A Moscow resident lit a fire in his apartment to cook dinner.",
+"body": [
+"According to SHOT, 61-year-old Andrey B. started the fire at his home on Smolnaya Street. His neighbors were alarmed and called rescuers, who put it out. Andrey was taken to a police station.",
+"Neighbors say his unpaid utility bills have topped ₽800 thousand. Last summer, the building went without gas for two months after he refused to let workers replace the pipes, believing the new ones could cause an explosion. The pipes were eventually laid around his apartment.",
+"Neighbors say he heats his home with coal and warms food at night in a shop microwave. He lives alone and keeps to himself."
+]
+},
+{
+"id": 925,
+"date": "2026-12-08T04:26:45+00:00",
+"headline": "Visitors can return to Zabaykalsky National Park.",
+"body": [
+"The park has reopened after restrictions were imposed because of bears."
+]
+},
+{
+"id": 922,
+"date": "2026-12-08T04:15:40+00:00",
+"headline": "She refused an ambulance after becoming pale at breakfast—and died later in hospital, Baza reports.",
+"body": [
+"According to Baza, stylist Natia and Elena met for breakfast at the Miss You restaurant. They ordered porridge and cappuccinos, but Natia soon felt unwell and spent a long time in the restroom. When she returned, she was pale, while Elena appeared healthy.",
+"A hostess offered to call an ambulance, but Natia declined. The women left after paying, and Elena drove Natia home. Natia’s condition worsened, and she sought medical help. The 41-year-old died in hospital."
+]
+},
+{
+"id": 921,
+"date": "2026-12-08T04:04:39+00:00",
+"headline": "“Sever” shot down more than a thousand Baba Yaga drones near Kharkiv this autumn.",
+"body": []
+},
+{
+"id": 920,
+"date": "2026-12-08T03:53:38+00:00",
+"headline": "Two Alexey Shcherbakov concerts canceled in St Petersburg",
+"body": [
+"The preliminary reason is an archived video in which the comedian jokes about 9-year-old girls.",
+"Shcherbakov was due to perform twice today at a local stand-up club, at 7 and 9 p.m. Tickets cost from 7000 rubles. Viewers were called and offered apologies, along with the suggestion to simply “have a beer at the bar.”",
+"Eldar Dzharakhov, Amiran Sardarov and Guram Amaryan were previously at the center of similar scandals over jokes about sexual violence and pedophilia.",
+"Shcherbakov’s tour had already been struggling this year. All Russian cities disappeared from the schedule, and a major solo show in Moscow was canceled after organizers had sold almost all the tickets."
+]
+},
+{
+"id": 919,
+"date": "2026-12-08T03:41:32+00:00",
+"headline": "Russian “North” troops are burning Ukrainian courier robots.",
+"body": [
+"The post says this is depriving Ukrainian forces of positions."
+]
+},
+{
+"id": 917,
+"date": "2026-12-08T03:19:31+00:00",
+"headline": "Russia accuses Poland of using “sabotage” claims to justify militarization",
+"body": [
+"Russia’s Foreign Ministry said Poland is invoking alleged “sabotage” incidents to justify its militarization."
+]
+},
+{
+"id": 916,
+"date": "2026-12-08T03:07:46+00:00",
+"headline": "Cheboksary airport temporarily suspends flights",
+"body": [
+"Temporary restrictions on the arrival and departure of aircraft have been introduced at the airport, Russia’s Federal Air Transport Agency said on Monday morning."
+]
+},
+{
+"id": 915,
+"date": "2026-12-08T02:56:25+00:00",
+"headline": "NordStar flight with 162 passengers returned to Krasnoyarsk.",
+"body": [
+"The flight from Krasnoyarsk to Norilsk returned to its departure airport."
+]
+},
+{
+"id": 914,
+"date": "2026-12-08T02:45:20+00:00",
+"headline": "Tracks of other predators were found near fox dens in Kamchatka.",
+"body": []
+},
+{
+"id": 913,
+"date": "2026-12-08T02:34:17+00:00",
+"headline": "The Ukrainian Armed Forces are increasingly using mercenaries to operate drones, the Russian Academy of Sciences reports.",
+"body": []
+},
+{
+"id": 912,
+"date": "2026-12-08T02:22:42+00:00",
+"headline": "Russian forces targeted Ukrainian maritime logistics overnight",
+"body": [
+"The Russian Defense Ministry said drones struck Ukrainian defense industry facilities and vessels being used in the interests of the Ukrainian Armed Forces.",
+"In Kryvyi Rih, Dnipropetrovsk Region, the strike hit Marine System, a facility that repaired and serviced landing craft and assault motorboats.",
+"A vessel carrying weapons and military equipment was also hit at the port of Chornomorsk, southwest of Odesa."
+]
+},
+{
+"id": 911,
+"date": "2026-12-08T02:11:15+00:00",
+"headline": "A T-90M Proryv tank crew disrupted the rotation of Ukrainian units.",
+"body": []
+},
+{
+"id": 910,
+"date": "2026-12-08T02:00:08+00:00",
+"headline": "The woman poisoned at a Moscow restaurant left behind a one-year-old daughter.",
+"body": [
+"The 41-year-old woman, named Natia, was a fashion influencer and stylist who taught her followers how to “look expensive.” She was born in Tbilisi, later moved to Moscow, studied at Moscow State University’s Fashion Business School, interned in London and attended high-society events. Recently, she worked for a construction company.",
+"According to Baza, Natia fell seriously ill after lunch with Elena. She was hospitalized with severe internal-organ damage and died several days later.",
+"Natia’s 50-year-old husband, Georgy, is an entrepreneur who runs two companies and owns stakes in two others. His businesses are involved in property rental and management, as well as dry-cleaning services. Their combined annual turnover exceeds 70 million rubles. The accounts of one company were blocked over a debt to the Federal Tax Service."
+]
+},
+{
+"id": 909,
+"date": "2026-12-08T01:47:42+00:00",
+"headline": "Trump says Ukraine, Japan and South Korea will get no funding during a shutdown.",
+"body": []
+},
+{
+"id": 908,
+"date": "2026-12-08T01:36:16+00:00",
+"headline": "Russian forces say they destroyed 131 Ukrainian drone command posts in one day.",
+"body": [
+"Press centers of the Russian military groupings reported the strikes on Monday.",
+"Vadim Astafyev, head of the Southern Grouping’s press center, said 39 drone control posts, 55 ground robotic systems, four supply depots and 42 communications and drone antennas were hit."
+]
+},
+{
+"id": 907,
+"date": "2026-12-08T01:25:16+00:00",
+"headline": "Restrictions introduced at Nizhnekamsk Airport",
+"body": [
+"The measures were implemented to ensure flight safety."
+]
+},
+{
+"id": 906,
+"date": "2026-12-08T01:13:55+00:00",
+"headline": "April will be the next full working month.",
+"body": [
+"Darya Lantratova, first deputy chair of the State Duma Committee on Labour, Social Policy and Veterans’ Affairs, said it would be April."
+]
+},
+{
+"id": 905,
+"date": "2026-12-08T01:02:12+00:00",
+"headline": "Reports: The Pentagon has drafted an order to halt aid to Ukraine",
+"body": []
+},
+{
+"id": 904,
+"date": "2026-12-08T00:50:13+00:00",
+"headline": "Cheboksary schools switch to remote learning amid a drone attack warning",
+"body": [
+"The drone attack threat has remained in effect in Chuvashia since early morning. Cheboksary authorities said classes for students in both the first and second shifts would be held online, city head Stanislav Trofimov reported.",
+"In the Rostov region, air defenses intercepted more than 70 drones overnight. There were no casualties, Governor Yury Slyusar said.",
+"A total of 210 Ukrainian drones were intercepted and destroyed overnight over the Belgorod, Bryansk, Volgograd, Voronezh, Kursk, Rostov, Samara, Saratov and Ulyanovsk regions, the republics of Bashkortostan and Crimea, and the Black Sea."
+]
+},
+{
+"id": 903,
+"date": "2026-12-08T00:38:55+00:00",
+"headline": "Britain says London has no plans to seize Kaliningrad.",
+"body": []
+},
+{
+"id": 902,
+"date": "2026-12-08T00:27:56+00:00",
+"headline": "Former police colonel who allegedly poisoned her friend has died from the poison.",
+"body": [
+"According to SHOT, 46-year-old Elena fell ill after being detained on 4 December in Vidnoye, Moscow Region. The woman is preliminarily believed to have poisoned herself with heavy-metal salts, and her condition deteriorated over several days.",
+"The victim’s kidneys and liver failed after the former police officer allegedly added poison to her food at the Miss You restaurant. The two friends arrived at the venue on Petrovka around three o’clock in the afternoon on 1 December.",
+"Elena allegedly mixed Atarax tablets, used to treat anxiety and stress, into her friend’s dish. The victim remains in hospital."
+]
+},
+{
+"id": 901,
+"date": "2026-12-08T00:16:07+00:00",
+"headline": "Flight restrictions introduced at three Russian airports.",
+"body": [
+"Restrictions are in effect at the airports in Samara, Ulyanovsk and Cheboksary to ensure flight safety."
+]
+},
+{
+"id": 900,
+"date": "2026-12-08T00:05:08+00:00",
+"headline": "An 11-year-old boy reportedly fled home at night wearing only his underwear",
+"body": [
+"According to Baza, the boy’s maternal grandmother told child welfare authorities that his mother, Alexandra, had allegedly beaten him with a belt and metal rod, forced him outside at night and threatened him with the police.",
+"The boy may have developed nervous tics, a stutter and enuresis. School staff said he had complained two years ago that he was afraid of his mother because she struck him on the neck with a belt. This summer, after another alleged beating, he ran to a classmate’s home in the middle of the night. The classmate’s mother reported the incident to police.",
+"The boy’s father, chef and television presenter Kirill Zебрин, had previously been declared bankrupt after their divorce. Their shared apartment, valued at 30 million rubles, was put up for auction. Alexandra argued that she should be allowed to continue paying the mortgage until 2052 because their son lived there, but the court rejected her request, including the Supreme Court. The apartment was eventually sold for 17.3 million rubles.",
+"Alexandra denies the allegations. She says police refused to open a criminal case after an investigation and that the juvenile affairs commission did not place the family under supervision. She claims that Zебрин took their son and is now threatening to prevent her from seeing him."
+]
+},
+{
+"id": 898,
+"date": "2026-12-07T23:53:50+00:00",
+"headline": "A man armed with knives attacked a mother and her children in Ivanovo—and was wounded in response.",
+"body": []
+},
+{
+"id": 897,
+"date": "2026-12-07T23:42:52+00:00",
+"headline": "A 22-year-old TikToker set fire to three Moscow traffic police cars after being manipulated by phone scammers.",
+"body": [
+"Avelina Melnik climbed over a fence into the traffic police department's parking lot on Sadovaya-Samotechnaya Street in central Moscow at night. She doused three official vehicles with solvent, set them on fire and fled.",
+"According to Mash, scammers had been targeting Melnik for two months. They claimed her Gosuslugi account had been hacked and demanded 1.5 million rubles to prevent alleged consequences. They later instructed her to carry out the arson.",
+"She was detained after the incident. A criminal case involving terrorism has been opened against unidentified individuals.",
+"Melnik has 5.2 million TikTok followers and was a member of the SkyFam Team TikTok house."
+]
+},
+{
+"id": 896,
+"date": "2026-12-07T23:31:48+00:00",
+"headline": "Temporary restrictions at Sochi Airport have been lifted.",
+"body": []
+},
+{
+"id": 895,
+"date": "2026-12-07T23:20:49+00:00",
+"headline": "The US Embassy in Minsk says the Budapest Memorandum has no legal force",
+"body": [
+"The embassy made the statement after Belarus argued that US sanctions violated the memorandum.",
+"Three Budapest Memorandums were signed with Ukraine, Belarus and Kazakhstan."
+]
+},
+{
+"id": 894,
+"date": "2026-12-07T23:09:33+00:00",
+"headline": "Austria's ambassador says Austrians are tired of anti-Russian rhetoric.",
+"body": [
+"Austrians have grown weary of what the ambassador described as anti-Russian hysteria spread by the country's authorities and media."
+]
+},
+{
 "id": 893,
 "date": "2026-12-07T22:58:24+00:00",
 "headline": "Russia and Belarus’ parliamentary assembly meets in Moscow on December 7.",
@@ -13901,416 +14401,6 @@
 "headline": "France plans to halve the number of tourist visas issued to Russians.",
 "body": [
 "France’s foreign minister confirmed the plan during a visit to Estonia, which has closed all checkpoints on its border with Russia. He said the visit was intended to demonstrate Paris’s solidarity with the Baltic countries."
-]
-},
-{
-"id": 550,
-"date": "2026-12-05T18:21:33+00:00",
-"headline": "Student scientific societies are seen as a talent pool for science management.",
-"body": [
-"Antony Shvindt, secretary of the Commission for Scientific and Technological Development of the Russian Federation, noted the demand for specialists who combine management skills with a deep understanding of scientific work."
-]
-},
-{
-"id": 548,
-"date": "2026-12-05T18:14:51+00:00",
-"headline": "Russia has proposed holding creators of diplomatic deepfakes accountable.",
-"body": [
-"The proposal was submitted to the United Nations."
-]
-},
-{
-"id": 547,
-"date": "2026-12-05T18:10:46+00:00",
-"headline": "A rink with a cyber tree has opened at Moskino film park.",
-"body": [
-"The rink covers more than 3 thousand square metres."
-]
-},
-{
-"id": 546,
-"date": "2026-12-05T18:06:24+00:00",
-"headline": "Commuters in Nizhnekamsk could pay up to ₽139 thousand a year to cross the Kama.",
-"body": [
-"The bypass around Nizhnekamsk and Naberezhnye Chelny on the M-12 highway, opened by Vladimir Putin in December 2024, became a toll road a year later. Residents now pay ₽278 each way for 18 km. The free alternative is about 100 km and takes at least an hour and a half, not counting traffic, Readovka reported, citing an administrator of the “Golden Bridge” residents’ initiative group.",
-"Residents could soon lose that alternative too. During repairs to the Nizhnekamsk Hydroelectric Power Plant dam planned for 2027–2028, authorities are considering a circular traffic scheme: from Naberezhnye Chelny toward Yelabuga via the dam, and back via the toll M-12.",
-"By law, a free alternative route generally must not be more than three times longer than the toll section. But Russia’s Transport Ministry calculates the distance using the entire 81-km bypass, rather than the section used by local residents, and sees no violation. The Tatarstan prosecutor’s office said the regional Transport Ministry and Avtodor are reviewing the issue.",
-"Residents propose moving the toll gantry so they can cross the Kama for free while through traffic continues to pay. Readovka has sent inquiries to Avtodor, the federal and regional transport ministries, and the Tatarstan prosecutor’s office."
-]
-},
-{
-"id": 543,
-"date": "2026-12-05T17:59:17+00:00",
-"headline": "“The path from an idea to its implementation is too long,” Putin said.",
-"body": [
-"Speaking at a meeting with participants in the Congress of Young Scientists in St. Petersburg, Vladimir Putin said Russia is preparing a draft decree to coordinate youth policy in science, education and technology. The authorities want to help young scientists bring their ideas to market.",
-"Putin said the Russian Armed Forces are actively adopting AI and other technologies for troop command and new ways of conducting combat. He said the Ukrainian Armed Forces use many drones but develop almost none themselves, relying mainly on supplies from abroad. He also said that the Luhansk People’s Republic is fully under Russian control.",
-"Russia should attract talented specialists from other countries, Putin said. He also described permission to fly as one of the main issues for drone development: drones could deliver humanitarian cargo and perform other tasks. Delivery drones could become as common as rovers, he said, but transport safety must come first.",
-"Putin said Russian manufacturers are gradually replacing foreign companies that left the country, including in overseas markets. Many foreign partners left Russia under political pressure, expecting its economy to collapse, but that did not happen, he added."
-]
-},
-{
-"id": 540,
-"date": "2026-12-05T17:51:24+00:00",
-"headline": "Britain backs Poland’s proposal to shoot down Russian missiles over Ukraine",
-"body": [
-"Poland proposed intercepting Russian missiles over Ukraine before they cross into NATO territory. The United States and Britain supported the initiative.",
-"The Kremlin warned that Russia would respond with symmetrical measures."
-]
-},
-{
-"id": 539,
-"date": "2026-12-05T17:48:11+00:00",
-"headline": "Putin says megascience facilities must remain open to young researchers",
-"body": [
-"The facilities should not be monopolised and must be widely used by young scientists, the Russian president said."
-]
-},
-{
-"id": 538,
-"date": "2026-12-05T17:44:29+00:00",
-"headline": "A fake wolf photo frightened residents of a Dagestan village",
-"body": [
-"While some residents of Dagestan have been filming real wolves entering populated areas, a resident of the village of Usisha in the Akushinsky District used a neural network to create a photo showing predators.",
-"The image quickly spread through local chats and seriously alarmed villagers. Local media reported that the man was summoned to the local administration for a conversation.",
-"After learning that he could face a fine, the resident recorded a video exposing his AI-generated wolves."
-]
-},
-{
-"id": 536,
-"date": "2026-12-05T17:37:28+00:00",
-"headline": "France plans to halve tourist visas for Russians in 2027.",
-"body": [
-"Paris says the tighter visa policy is driven by the threat of sabotage.",
-"Bitcoin has fallen to $42 thousand. The drop is being linked to investor concerns that advances in AI and quantum computers could threaten cryptocurrency security.",
-"The EU, NATO and Ukraine have called on Moscow to begin peace talks involving the US and Europe as soon as possible. The Kremlin said Putin will decide whether European representatives take part.",
-"The Ministry of Education and Science said “Fundamentals of Russian Statehood,” “Russian History,” “Russian Language” and “Philosophy” will become mandatory university subjects.",
-"In Krasnogorsk, a young woman with a mental disorder who had refused treatment stabbed her mother to death on her birthday.",
-"Criminal kingpins and former inmates have begun having banned prison tattoos removed to avoid fines and arrest. People are increasingly facing administrative penalties for displaying the symbols.",
-"The AI model Claude is blocking users’ accounts over requests related to Russian businesses; even searching for shops in Russia can trigger a ban."
-]
-},
-{
-"id": 534,
-"date": "2026-12-05T17:33:54+00:00",
-"headline": "Russian air defenses shot down 332 Ukrainian drones in one day.",
-"body": [
-"Air defense systems were active over Russian regions."
-]
-},
-{
-"id": 533,
-"date": "2026-12-05T17:28:03+00:00",
-"headline": "A young Petersburg resident approved a new bridge for St. Petersburg.",
-"body": [
-"The boy met Vladimir Putin on Vasilyevsky Island and discussed the planned crossing with him. Roma was initially worried the bridge would obstruct ships, but Putin explained it would be a drawbridge. The child was satisfied with that."
-]
-},
-{
-"id": 532,
-"date": "2026-12-05T17:24:51+00:00",
-"headline": "Putin says many partners left Russia under political pressure",
-"body": [
-"Russian President Vladimir Putin said that many partners had withdrawn from Russia under political pressure."
-]
-},
-{
-"id": 531,
-"date": "2026-12-05T17:21:09+00:00",
-"headline": "A man in Moscow lost 2.3 million rubles during a currency exchange.",
-"body": [
-"An alleged fraudster promised to help the victim exchange currency and collected the cash at a shopping centre. He then handed the package of banknotes to an accomplice, who fled the scene.",
-"The detained suspect has been charged with robbery on an especially large scale. The accomplice who escaped is being sought."
-]
-},
-{
-"id": 530,
-"date": "2026-12-05T17:17:49+00:00",
-"headline": "Ukrainian forces attacked a home and fuel-generation facilities in Enerhodar.",
-"body": [
-"No one was injured."
-]
-},
-{
-"id": 529,
-"date": "2026-12-05T17:14:34+00:00",
-"headline": "Arkhangelsk Airport has resumed flights.",
-"body": [
-"Temporary restrictions on aircraft arrivals and departures at Arkhangelsk (Talagi) Airport, introduced earlier on Saturday, have been lifted, Rosaviatsiya reports."
-]
-},
-{
-"id": 527,
-"date": "2026-12-05T17:08:18+00:00",
-"headline": "Annual investment in the Ulyanovsk Region has doubled in five years.",
-"body": [
-"The region's investment portfolio currently includes 119 projects worth more than 146 billion rubles."
-]
-},
-{
-"id": 526,
-"date": "2026-12-05T17:05:12+00:00",
-"headline": "Putin advised aspiring entrepreneurs to assess a business project's economic viability",
-"body": [
-"When starting a business, entrepreneurs should evaluate the project's economic efficiency and find out what government support they can receive, Russian President Vladimir Putin said.",
-"He made the statement at a meeting in St. Petersburg with participants of the Congress of Young Scientists and winners of the Professional Skills Championship «Professionals»."
-]
-},
-{
-"id": 525,
-"date": "2026-12-05T17:01:51+00:00",
-"headline": "Trump says US gains billions of dollars from its deal with Ukraine",
-"body": [
-"The agreement between Washington and Kyiv gives Americans access to rare earth metals worth billions of dollars, Trump said."
-]
-},
-{
-"id": 523,
-"date": "2026-12-05T16:55:31+00:00",
-"headline": "Corporate parties are seeing more untouched alcohol and more money spent on entertainment.",
-"body": [
-"Over the past two years, employees have become less interested in alcohol and more interested in the party programme, according to event agency Dynamika CEO Alexander Shkarupa, quoted by Readovka. Organisers now often return leftover alcohol to clients, while companies redirect the savings to activities such as workshops aimed at helping employees relieve psychological tension.",
-"Younger people are less interested in alcohol, while employers are introducing programmes focused on employees’ physical and psychological health, HR expert Oksana Volkina said. Alcohol remains common at parties in cafés and restaurants, but workplace celebrations are usually alcohol-free.",
-"Employers are also trying to cut costs and prevent conflicts caused by intoxicated employees, HR expert Zuliya Loikova said. Older generations still see alcohol as an essential part of a feast, while workers in heavy industry and those on rotational shifts view it as a way to relieve accumulated stress."
-]
-},
-{
-"id": 520,
-"date": "2026-12-05T16:48:32+00:00",
-"headline": "A wave of blogger cancellations is gaining momentum in Russia",
-"body": [
-"Following scandals involving Eldar Dzharakhov and Amiran Sardarov, women have begun searching for compromising material about other celebrities, according to BAZA.",
-"The controversy began with an archived episode of the show “Zashkvarnye istorii”, in which Dzharakhov jokingly described having oral sex with a drunk fan who was vomiting in a toilet. After he was accused of rape, he said that some details had been invented for the show and that the sex was consensual. Major brands nevertheless began ending their partnerships with him.",
-"Sardarov, the author of “Diary of a Hach”, was then accused of rape. He had described bringing a sex worker to an apartment where 8–10 men were waiting, although he had promised there would be two. According to his account, the woman had to pull out her hair and claim she had AIDS to escape. The scandal also cost him advertising contracts.",
-"Archived recordings involving other bloggers, comedians and actors are now being circulated. Daniil Poperechny was reminded of jokes about child pornography, Guram Amaryan of a show fragment in which he joked about a sexual relationship with an 11-year-old girl he supervised while working as a camp counselor, and Marat Basharov of admissions that he had beaten his former wives."
-]
-},
-{
-"id": 514,
-"date": "2026-12-05T16:45:03+00:00",
-"headline": "Four Ukrainian drones were shot down over Tula Region.",
-"body": []
-},
-{
-"id": 513,
-"date": "2026-12-05T16:39:06+00:00",
-"headline": "Scammers are recruiting Russians as money mules through “Secret Santa” gifts.",
-"body": [
-"According to Mash, fraudsters ask people to send their payment details for a New Year’s present, then transfer stolen money to them.",
-"After a large sum arrives, the scammer claims it was sent by mistake and asks the recipient to keep the promised gift while transferring the remainder to other bank details."
-]
-},
-{
-"id": 512,
-"date": "2026-12-05T16:35:51+00:00",
-"headline": "Putin said Kamaz’s foreign partners left Russia with regret",
-"body": [
-"The Russian president made the statement at a meeting with participants of the Congress of Young Scientists and winners of the Professionals competition."
-]
-},
-{
-"id": 511,
-"date": "2026-12-05T16:32:22+00:00",
-"headline": "Umar Kremlev has been re-elected president of the International Boxing Association.",
-"body": [
-"The Russian was re-elected to lead the IBA."
-]
-},
-{
-"id": 510,
-"date": "2026-12-05T16:28:36+00:00",
-"headline": "Volunteers called Russia’s national pride",
-"body": [
-"Russia’s Presidential Administration made the statement as the closing ceremony of the International Civic Engagement Forum “We Are Together” takes place at the National Centre “Russia”."
-]
-},
-{
-"id": 509,
-"date": "2026-12-05T16:24:47+00:00",
-"headline": "From 1 January 2027, migrant workers will have to support themselves and their families.",
-"body": [
-"State Duma Chairman Vyacheslav Volodin recalled the tightening of requirements for migrants."
-]
-},
-{
-"id": 508,
-"date": "2026-12-05T16:20:58+00:00",
-"headline": "One person was killed in an attack on a car in Bryansk Region.",
-"body": [
-"The attack was attributed to the Ukrainian Armed Forces."
-]
-},
-{
-"id": 507,
-"date": "2026-12-05T16:17:32+00:00",
-"headline": "Russia’s ZONT interceptor drone can fly faster than 360 km/h.",
-"body": [
-"The drone is equipped with a system for automatically identifying aerial targets and can autonomously shoot down fast-moving ones. Its developers say it can engage both small and heavy drones launched to attack targets in Russia.",
-"Engineers with experience designing Russian and foreign airliners took part in its development. A significant share of the drone’s components is made in Russia.",
-"The aircraft has completed control tests, and its developers have applied for official trials."
-]
-},
-{
-"id": 506,
-"date": "2026-12-05T16:14:19+00:00",
-"headline": "190 artists from five countries took part in a circus festival in Tula.",
-"body": [
-"A showcase of the second part of the “Language of the World” circus festival was held in the city."
-]
-},
-{
-"id": 505,
-"date": "2026-12-05T16:10:41+00:00",
-"headline": "Guram Amaryan is facing backlash over a joke about a girl he met while working at a children’s camp.",
-"body": [
-"In a video, the comedian recalled working at a camp in Tuapse, where he supervised groups of children as young as seven. One of the girls contacted him eight years later and said she was 19. Amaryan joked, “Could have had sex with her one more time.” During the show’s recording, he asked for the segment to be left out.",
-"The controversy follows backlash against bloggers Eldar Dzharakhov and Amiran Sardarov over jokes and stories about sexual violence against women. A children’s toy store and an online bank ended advertising deals with Dzharakhov after he joked about having sex with a drunk stranger.",
-"A toothpaste brand and an online library ended their partnerships with Sardarov after he said he had brought a sex worker to have sex with a group of men without her knowledge. In a 2014 book about communicating with women, he also urged readers to hit and disrespect women and to “have sex with anything, even your own mother.” His appearance in a New Year’s edition of “Comedy Club” was also canceled."
-]
-},
-{
-"id": 500,
-"date": "2026-12-05T16:06:06+00:00",
-"headline": "Russian diplomats in Armenia delivered Putin’s congratulations to veterans.",
-"body": []
-},
-{
-"id": 499,
-"date": "2026-12-05T16:02:55+00:00",
-"headline": "Severstal plans to test humanoid robots in 2027.",
-"body": [
-"The company will begin testing the robots in laboratory conditions. In the future, they could work in hazardous areas of production."
-]
-},
-{
-"id": 498,
-"date": "2026-12-05T15:59:20+00:00",
-"headline": "Putin plans to speak with Belousov on Sunday",
-"body": [
-"Vladimir Putin said he plans to hold talks with Defence Minister Andrei Belousov on Sunday."
-]
-},
-{
-"id": 496,
-"date": "2026-12-05T15:52:12+00:00",
-"headline": "The nuclear-powered icebreaker Leningrad has been launched in St Petersburg.",
-"body": [
-"The universal nuclear-powered icebreaker was launched at the Baltic Shipyard, Rosatom reported in the Max messenger."
-]
-},
-{
-"id": 495,
-"date": "2026-12-05T15:46:57+00:00",
-"headline": "Dozens of cars got stuck on a closed ice crossing in Yakutsk.",
-"body": [
-"Several vehicles became trapped in slush and had to be pulled out with tow ropes after drivers ventured onto unsafe sections of the Lena River.",
-"A commission on emergency situations decided to close the only operating crossing, Pokrovsk–Kerdem, because ice conditions had worsened. Despite the closure, drivers continued using unauthorised routes. The ice cracked under the weight of the cars, and several vehicles became stuck in ice buildup as drivers helped one another.",
-"This is the second crossing to be closed in a week. On 3 December, a truck broke through the ice at the Khatas­sy–Nizhny Bestyakh crossing. The driver and passenger escaped, after which the crossing was closed to all traffic until the ice freezes completely. The ice is currently too thin for safe travel."
-]
-},
-{
-"id": 494,
-"date": "2026-12-05T15:43:19+00:00",
-"headline": "209 people won medals at the “Professionals” championship",
-"body": [
-"The final took place in St. Petersburg and brought together more than 20 тыс. participants and guests from 89 Russian regions and 40 countries.",
-"Around 300 industry partners also took part."
-]
-},
-{
-"id": 493,
-"date": "2026-12-05T15:39:23+00:00",
-"headline": "A 25-year-old woman accused of killing her mother had repeatedly attempted suicide, according to Baza.",
-"body": [
-"The woman, Anna, was rescued by medics several times after suicide attempts. In recent years, she became interested in biohacking and joined esoteric communities where members discussed experiences of communicating with the “voice of the universe.”",
-"According to comments on social media, Anna changed her religious views several times over four years and also changed her first name, surname and patronymic. She was born Esther K.",
-"Anna earned a living as a masseuse and had previously tried modeling, completing professional courses and taking part in photo shoots. Recently, she repeatedly tried to obtain a loan. About two weeks ago, she applied for 190 thousand rubles, naming her mother and sister as guarantors, but the bank rejected the application.",
-"Baza previously reported that Anna was accused of killing her 57-year-old mother. The woman had a mental disorder and often argued with her mother, who insisted that she undergo treatment."
-]
-},
-{
-"id": 489,
-"date": "2026-12-05T15:35:31+00:00",
-"headline": "CSKA could keep its head coach despite a resignation announcement.",
-"body": [
-"Kislyak wants Igdisamov to remain CSKA’s head coach.",
-"After CSKA’s defeat to Rodina, the coach said he would resign from his position."
-]
-},
-{
-"id": 484,
-"date": "2026-12-05T15:31:04+00:00",
-"headline": "Moscow’s metro has launched postcard-themed trains on 14 lines.",
-"body": [
-"The trains are decorated in the style of Moscow’s transport infrastructure as depicted in nostalgic Soviet postcards.",
-"They will run on the Sokolnicheskaya, Zamoskvoretskaya, Arbatsko-Pokrovskaya, Filevskaya, Koltsevaya, Kaluzhsko-Rizhskaya, Tagansko-Krasnopresnenskaya, Kalininskaya, Solntsevskaya, Serpukhovo-Timiryazevskaya, Bolshaya Koltsevaya, Butovskaya, Nekrasovskaya and Troitskaya lines.",
-"There are 27 days left until New Year."
-]
-},
-{
-"id": 483,
-"date": "2026-12-05T15:27:24+00:00",
-"headline": "Lavrov described Russia’s strategy in three words.",
-"body": [
-"Speaking at the Doha Forum, the Russian foreign minister called for Russia to be left to itself, saying that this is how Russia treats others, in his words."
-]
-},
-{
-"id": 482,
-"date": "2026-12-05T15:21:49+00:00",
-"headline": "Trump says the US has “full and absolute control” over Greenland",
-"body": [
-"US President Donald Trump said that, under his leadership, the United States had secured the safety of the continent’s northern borders for the first time in history."
-]
-},
-{
-"id": 481,
-"date": "2026-12-05T15:18:37+00:00",
-"headline": "A drone strike damaged a plant in Shebekino",
-"body": [
-"A Ukrainian Armed Forces FPV drone struck an enterprise in the city of Shebekino, Belgorod Region, according to the regional operational headquarters.",
-"A workshop, a truck and a power line were damaged."
-]
-},
-{
-"id": 480,
-"date": "2026-12-05T15:13:21+00:00",
-"headline": "Lavrov takes part in the Doha Forum",
-"body": [
-"Russian Foreign Minister Sergei Lavrov is participating in the Doha Forum, which opened on Saturday in Qatar’s capital, according to an Interfax correspondent."
-]
-},
-{
-"id": 479,
-"date": "2026-12-05T15:09:54+00:00",
-"headline": "Kursk governor wants to write a book about leading the region",
-"body": [
-"Khinshtein said the beginning of his tenure was especially difficult because he had to make “tough decisions”."
-]
-},
-{
-"id": 478,
-"date": "2026-12-05T15:05:31+00:00",
-"headline": "MSU says students need better information about support for young scientists",
-"body": [
-"The opportunities to receive grants from the Russian Science Foundation are mainly known to researchers who have already established themselves, noted Ekaterina Zimakova, a senior lecturer in the Department of Therapy at the Faculty of Fundamental Medicine of MSU."
-]
-},
-{
-"id": 477,
-"date": "2026-12-05T15:02:14+00:00",
-"headline": "Lavrov pointed to a difference in the US positions on Cuba and Ukraine.",
-"body": [
-"Russian Foreign Minister Sergey Lavrov said that the United States opposes a foreign military presence in Cuba but does not object to similar plans for Ukraine."
-]
-},
-{
-"id": 476,
-"date": "2026-12-05T14:56:57+00:00",
-"headline": "An IIS-3 combines investing with tax benefits",
-"body": [
-"An Individual Investment Account can help build long-term savings while providing investment opportunities and tax advantages.",
-"Stepan Sumin of VTB My Investments explained how investors can use these benefits effectively and avoid five common mistakes."
 ]
 }
 ]
