@@ -1,6 +1,62 @@
 {
 "uspolitics_news": [
 {
+"id": 399,
+"date": "2026-12-11T08:38:01+00:00",
+"headline": "Fed unanimously raises interest rates to 4%-4.25%",
+"body": [
+"The Fed raised rates by 25 basis points, saying: “Inflation remains elevated.”"
+]
+},
+{
+"id": 398,
+"date": "2026-12-11T08:19:25+00:00",
+"headline": "Trump is seeking engineers to use superintelligence against hackers targeting federal systems.",
+"body": [
+"President Donald Trump is looking for cybersecurity software engineers to strengthen federal cyber defenses against attempts to hack into critical government systems."
+]
+},
+{
+"id": 397,
+"date": "2026-12-11T08:02:03+00:00",
+"headline": "FBI Director Kash Patel travels to Moscow",
+"body": [
+"Patel is set to meet with Alexander Bortnikov, director of Russia’s Federal Security Service."
+]
+},
+{
+"id": 396,
+"date": "2026-12-11T07:44:59+00:00",
+"headline": "JD Vance vows to pursue foreign fraudsters",
+"body": [
+"JD Vance wrote on X: “We will not stand by while our country is being looted for billions by foreign fraudsters. President Trump's Fraud Task Force will find you and hold you accountable.”"
+]
+},
+{
+"id": 395,
+"date": "2026-12-11T07:26:00+00:00",
+"headline": "Trump claims a “99% approval rating in the Republican Party!”",
+"body": []
+},
+{
+"id": 394,
+"date": "2026-12-11T07:06:35+00:00",
+"headline": "Trump says the Federal Reserve Board drove down the stock market 1500 points, or 2.3 Trillion Dollars",
+"body": [
+"Donald Trump wrote on Telegram that the Federal Reserve Board’s interest-rate policy is “INSANE!”",
+"He said lowering rates would save 660 Billion Dollars for each point, open the housing market and allow the country to start making serious money that could immediately be used to pay down debt.",
+"Trump added that it was “almost as though” the Federal Reserve Board wanted the country to do badly, and argued that the country should pay the lowest interest rate of any country in the world."
+]
+},
+{
+"id": 393,
+"date": "2026-12-11T06:48:54+00:00",
+"headline": "Wilmington library says Biden center plans are not finalized",
+"body": [
+"The Wilmington Public Library in Wilmington, Delaware, pushed back on claims that it had been finalized as the future site of the Biden Presidential Center."
+]
+},
+{
 "id": 390,
 "date": "2026-12-09T18:36:49+00:00",
 "headline": "The State Department issued 25.3 million passports this year.",
@@ -2421,66 +2477,116 @@
 "body": [
 "Former President Joe Biden claimed in his new memoir that his questionable performance against President Donald Trump during their 2024 presidential debate was due to his grief over his son’s felony convictions."
 ]
-},
-{
-"id": 79,
-"date": "2026-12-04T00:50:18+00:00",
-"headline": "Dutch supermarkets are planning emergency stores for a possible “phase black” emergency.",
-"body": [
-"The stores would help maintain food supplies if such a crisis occurs."
-]
-},
-{
-"id": 78,
-"date": "2026-12-04T00:46:58+00:00",
-"headline": "JD Vance says diplomacy can make “wonderful things” possible.",
-"body": [
-"JD Vance wrote on X that President Donald Trump will talk to anyone, anywhere, to advocate for American interests.",
-"He was responding to a video of Trump greeting Russian President Vladimir Putin. Trump said they had known each other for a long time and that “a lot of wonderful things” could come out of their meeting — “or at least start.”"
-]
-},
-{
-"id": 77,
-"date": "2026-12-04T00:43:44+00:00",
-"headline": "Rand Paul and Andy Barr back James Comer for Kentucky governor",
-"body": [
-"Prominent GOP members have thrown their support behind U.S. Representative James Comer, who announced his candidacy for Kentucky governor in the 2027 election."
-]
-},
-{
-"id": 76,
-"date": "2026-12-04T00:40:21+00:00",
-"headline": "Cuba is preparing for a possible U.S. military attack.",
-"body": [
-"President Miguel Díaz-Canel said: “We are determined to repel any attempt at foreign military aggression against our country.”"
-]
-},
-{
-"id": 75,
-"date": "2026-12-04T00:37:09+00:00",
-"headline": "Trump revives the Quad in Manila after a two-year gap",
-"body": [
-"President Donald Trump met with the leaders of Australia, India and Japan on the sidelines of the Association of Southeast Asian Nations (ASEAN) Summit to promote a “free and open Indo-Pacific.”"
-]
-},
-{
-"id": 74,
-"date": "2026-12-04T00:33:29+00:00",
-"headline": "DHS chief: FAA outage ‘doesn’t appear’ to be cyberattack or rogue AI",
-"body": [
-"Asked whether a cyberattack or rogue AI caused the outage, DHS Secretary Mullin said: “There’s nothing completely certain right now. It doesn’t appear that way.”"
-]
-},
-{
-"id": 73,
-"date": "2026-12-04T00:30:13+00:00",
-"headline": "Thailand has agreed to drop all tariffs on U.S. goods, Trump says.",
-"body": [
-"The two countries are working to finalize the details of a long-awaited reciprocal trade deal."
-]
 }
 ],
 "cryptostock_news": [
+{
+"id": 1002,
+"date": "2026-12-11T08:35:05+00:00",
+"headline": "Bitcoin’s long-term holders are sending more BTC to Binance, but the latest inflow is 81% below the yearly average.",
+"body": [
+"A CryptoQuant chart shows average daily deposits from long-term holders at nearly 1,700 BTC over the past 365 days. The latest reading is 315.2 BTC, although it may represent an incomplete day.",
+"Around 670 BTC that had been inactive for at least five years reached Binance between December 3 and 6. Deposits from this group fell to about 5 BTC on December 8.",
+"Long-term coins made up a record 9.60% of tracked exchange inflows on a 30-day average on December 7.",
+"The 365-day average can remain elevated after a period of heavy deposits because each new reading replaces one from a year earlier. The chart tracks inflows to Binance and does not record sell orders or prove that Bitcoin must fall."
+]
+},
+{
+"id": 1001,
+"date": "2026-12-11T08:25:03+00:00",
+"headline": "Broadcom expects its revenue to double as AI chip sales surge",
+"body": [
+"Broadcom’s stock rose after the chipmaker issued an upbeat revenue forecast, following 245% growth in AI chip revenue in the latest quarter.",
+"An analyst said SpaceX is the company’s mystery client."
+]
+},
+{
+"id": 1000,
+"date": "2026-12-11T08:15:05+00:00",
+"headline": "Bitcoin falls below $47,000 as AI funding fears hit Asian stocks",
+"body": [
+"Bitcoin extended its losses as South Korean chipmakers led regional stock declines.",
+"The sell-off came amid growing concerns about funding for AI infrastructure projects."
+]
+},
+{
+"id": 999,
+"date": "2026-12-11T08:05:20+00:00",
+"headline": "Bitget plans to delist ACE after unauthorized tokens were created in a bridge hack",
+"body": [
+"A December 10 post in Bitget’s Reddit community describes a resolution plan and delisting schedule for Fusionist’s ACE token. It says replacement tokens were assigned using a snapshot taken before the November exploit, but the refund price, eligibility rules and payment dates have not been independently confirmed.",
+"The exploit led to unauthorized ACE issuance on BNB Smart Chain. Some of the new tokens moved back to Fusionist’s Endurance blockchain, leaving exchanges to determine which tokens qualify for replacement.",
+"OKX plans to repurchase eligible ACE at 0.086 USDT or USDC per token. Gate reported completing a one-for-one token migration and scheduled new ACE trading for December 10, while Binance announced support for the replacement ACE contract.",
+"The incident has raised questions about who should bear losses when customers buy tokens through an exchange and the project’s bridge is later compromised."
+]
+},
+{
+"id": 997,
+"date": "2026-12-11T07:53:32+00:00",
+"headline": "37,500 BTC worth nearly $1.9 billion reportedly hit exchanges in one week",
+"body": [
+"Weekly Bitcoin exchange net inflows reached a reported two-year high of 37,500 BTC. At Binance’s December 9 BTC/USDT closing price of $50,433, that amount was worth approximately $1.89 billion.",
+"The figure was nearly 12 times the expected new Bitcoin supply over seven days. Bitcoin miners currently produce around 450 BTC per day at the 3.125 BTC block reward, assuming an average of 144 blocks.",
+"The inflows followed a sharp decline in Bitcoin’s price, raising concerns about renewed selling pressure. Bitcoin had already recorded substantial realized losses during the December sell-off before recovering toward $50,000.",
+"A separate tracker recorded net withdrawals of 20,815 BTC on December 9 and 7,377 BTC over the seven days ending that day. US spot Bitcoin ETFs reported $809.3 million in net inflows from December 7–9.",
+"Exchange deposits do not necessarily mean that the coins were sold. Net inflows measure the difference between BTC sent to exchanges and BTC withdrawn, and some deposited coins may never reach the order book."
+]
+},
+{
+"id": 995,
+"date": "2026-12-11T07:43:54+00:00",
+"headline": "A dormant Bitcoin whale moved $28 million after more than 15 years.",
+"body": [
+"Bitcoin long liquidations came close to $10 billion in Q4."
+]
+},
+{
+"id": 994,
+"date": "2026-12-11T07:33:36+00:00",
+"headline": "Bitcoin whales bought hundreds of millions of dollars ahead of the US CPI report.",
+"body": [
+"Bitcoin remains volatile after the latest FOMC meeting, where the US Federal Reserve raised interest rates by 0.25% to 4.00%-4.25%. Chairman Kevin Warsh warned that inflation remains elevated and further increases could be necessary in 2027.",
+"The CPI report, scheduled for later today (December 10), is expected to show monthly inflation at -0.1% MoM, down from 0.4%, while the annual figure is forecast to remain at 3.7%. Any deviation could trigger sharp moves in traditional and crypto markets.",
+"A higher-than-expected reading could strengthen expectations of further Fed tightening and pressure Bitcoin. Softer data could revive hopes for a less restrictive policy and support risk assets.",
+"Analyst Max Crypto said one investor bought approximately $72 million worth of BTC, while another opened a $52.4 million leveraged long position. Ted Pillows reported that another whale acquired roughly $177 million in Bitcoin, and Lookonchain said several newly created wallets accumulated more than $160 million.",
+"According to CryptoPotato, large investors bought $5.4 billion worth of BTC during the first days of December. Whether the whales have information unavailable to other investors remains speculative."
+]
+},
+{
+"id": 992,
+"date": "2026-12-11T07:21:09+00:00",
+"headline": "Coinbase staking is not a security under Washington law",
+"body": [
+"A Washington judge ruled that Coinbase’s staking service does not constitute the offer of a security, ending a 3.5-year legal battle."
+]
+},
+{
+"id": 991,
+"date": "2026-12-11T07:08:23+00:00",
+"headline": "Hong Kong passes crypto tax break bill for private funds and family offices",
+"body": [
+"The bill extends existing tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments."
+]
+},
+{
+"id": 990,
+"date": "2026-12-11T06:58:36+00:00",
+"headline": "About one-third of Bitcoin’s supply may face future quantum risk.",
+"body": [
+"Around 6.86 million BTC, or 34.1% of the circulating supply, was held in addresses with exposed public keys in a December 9 report. A separate tracker put the figure at 6.64 million BTC, or 33.0%, on December 10.",
+"The exposed supply fell by roughly 371,000 BTC from the end of November. About 72% of the exposed balance was revealed through past spending, while roughly 2.02 million exposed BTC had remained untouched for more than ten years in a December 7 dataset.",
+"A powerful enough quantum computer could potentially recover a private key from an exposed public key and approve a transaction without the owner’s permission. The attacker would not need the hardware wallet or recovery phrase.",
+"No practical quantum attack on Bitcoin’s full-strength signatures has been publicly demonstrated, and proposed network upgrades are not active. The figures show how much BTC could be vulnerable to a future attack, not how much is about to be stolen."
+]
+},
+{
+"id": 988,
+"date": "2026-12-11T06:48:44+00:00",
+"headline": "Nvidia cuts Jensen Huang’s pay to $1 and warns of “material” fines",
+"body": [
+"Nvidia’s delayed quarterly filing reveals a grand jury subpoena related to Megaspeed and a review of chip deliveries to a Taiwanese customer."
+]
+},
 {
 "id": 985,
 "date": "2026-12-09T18:46:12+00:00",
@@ -5003,102 +5109,100 @@
 "body": [
 "According to CNBC, the accusation came after Jensen Huang’s testimony, with the representative citing his handling of chips and national security."
 ]
-},
-{
-"id": 578,
-"date": "2026-12-06T22:41:14+00:00",
-"headline": "Saylor says Bitcoin remains secure against quantum threats",
-"body": [
-"Saylor said Bitcoin’s cryptography remains secure against quantum threats and backed an optional “Quantum Transition.”",
-"He also hinted that Strategy may make another Bitcoin purchase."
-]
-},
-{
-"id": 577,
-"date": "2026-12-06T22:31:41+00:00",
-"headline": "U.S. stock markets are set to launch overnight trading late Sunday.",
-"body": [
-"The Times Union reported the planned start."
-]
-},
-{
-"id": 576,
-"date": "2026-12-06T22:22:28+00:00",
-"headline": "Bithumb to temporarily suspend MANTRA withdrawals.",
-"body": [
-"Bithumb announced that MANTRA withdrawal services will be temporarily suspended from 6 p.m. on 12/02."
-]
-},
-{
-"id": 575,
-"date": "2026-12-06T22:12:51+00:00",
-"headline": "Australia’s growth slows as consumers cut back",
-"body": [
-"Economic growth in Australia has decelerated as consumers reduce spending amid rising interest rates and oil costs."
-]
-},
-{
-"id": 574,
-"date": "2026-12-06T22:03:20+00:00",
-"headline": "Drone startup Chaos Industries is negotiating an $8.25 billion valuation.",
-"body": [
-"The Information reported that the company is in talks at that valuation."
-]
-},
-{
-"id": 573,
-"date": "2026-12-06T21:49:18+00:00",
-"headline": "Kroger posted a $662 million quarterly profit while cutting 3,000 U.S. jobs.",
-"body": [
-"The job cuts have fueled bipartisan anger over the company’s hiring in India."
-]
-},
-{
-"id": 572,
-"date": "2026-12-06T21:39:43+00:00",
-"headline": "FTSE 100 closes at a second straight record high",
-"body": [
-"The index finished at 10,926.52, as mining stocks offset weakness in banks."
-]
-},
-{
-"id": 570,
-"date": "2026-12-06T20:26:56+00:00",
-"headline": "NSA weighs security clearances for AI researchers breaking encryption",
-"body": [
-"The agency is considering requiring U.S. government security clearances for AI researchers working to break encryption.",
-"It also wants to be informed of significant cryptography findings before they are released publicly."
-]
-},
-{
-"id": 569,
-"date": "2026-12-06T20:17:24+00:00",
-"headline": "Ethereum validator cryptography is “no longer comfortably safe,” Vitalik Buterin says",
-"body": [
-"Buterin said “whisper networks” point to elliptic curves—the mathematics behind most crypto signatures—having been “significantly weakened.”"
-]
-},
-{
-"id": 568,
-"date": "2026-12-06T19:52:34+00:00",
-"headline": "Lockheed Martin sends JOINS space welding system to the ISS",
-"body": [
-"According to Simply Wall St, Lockheed Martin is sending the JOINS Space Welding System to the ISS for testing."
-]
-},
-{
-"id": 567,
-"date": "2026-12-06T18:35:43+00:00",
-"headline": "Nexo launches “Bunker Mode” to prepare Bitcoin for future quantum threats",
-"body": [
-"Nexo says users do not need to take action now, stressing that Bitcoin, Ethereum and other major networks remain secure. However, the digital asset platform has begun post quantum preparations.",
-"The initiative stores funds at unused Bitcoin addresses that have never signed a transaction. With formats such as P2PKH and P2WPKH, the public key generally remains hidden behind a hash until funds are spent. Nexo also avoids address reuse and moves remaining funds to a fresh wallet after each transaction.",
-"Nexo described the measure as a precaution against a potential future threat, rather than a response to an immediate risk. It said it meets Level 3 of the CryptoCurrency Security Standard and holds SOC 2 Type 2, SOC 3 Type 2 and several ISO certifications.",
-"The company called on cryptocurrency projects to establish post quantum roadmaps, test new signature algorithms, create secure migration paths for existing wallets and begin protocol updates early. Current quantum computers cannot break Bitcoin’s elliptic curve cryptography, RSA or AES."
-]
 }
 ],
 "ai_and_tech_news_daily": [
+{
+"id": 472,
+"date": "2026-12-11T08:47:16+00:00",
+"headline": "GPT-6.2 Sol vs. Astra: what does an upgrade cost?",
+"body": [
+"At standard short-context API rates, 100,000 uncached input tokens and 10,000 output tokens cost $0.30 on Sol and $1.20 on Astra. Both list the same context window.",
+"For a real decision, compare cost per accepted result, including reruns. This calculator lets you plug in your own token counts.",
+"Open the interactive guide"
+]
+},
+{
+"id": 471,
+"date": "2026-12-11T08:36:21+00:00",
+"headline": "Stuart Russell says AI labs are preparing for an AI “endgame”",
+"body": [
+"The Berkeley professor, who has taught AI for 40 years and wrote a widely used AI textbook, told Novara Media that people at AI companies “sound scared” and “look scared.”",
+"“They sound scared, they look scared. It's sort of like talking to people in the Situation Room during the Cuban Missile Crisis,” Russell said.",
+"He said some employees at Anthropic and Anthropic expect AI to begin building the next generation of AI within months. If that happens, Russell believes systems that seriously threaten human control could arrive as soon as 2027.",
+"He also said labs have already halted training runs because of how a model began to reason or behave, effectively ending the system.",
+"“I think we are close to an endgame here,” Russell said."
+]
+},
+{
+"id": 470,
+"date": "2026-12-11T08:17:57+00:00",
+"headline": "Anthropic CEO Dario Amodei once put AI’s extinction risk at 25%.",
+"body": [
+"TIME has named the 43-year-old executive its Person of the Year. The magazine’s profile is based on interviews with more than 40 people.",
+"Amodei is training some of the world’s most powerful AI systems while warning that they could cause human extinction. Some former employees say Anthropic’s safety-first approach still keeps finding reasons to move ahead, while several early investors regret backing the company.",
+"Jaan Tallinn, who led Anthropic’s first funding round, said the company is in a race to build superintelligence “that will likely result in the destruction of humanity.”",
+"Amodei says Anthropic is pushing the entire industry toward greater safety. “I would guess that things will get worse for a bit,” he told TIME. “But if we can get to the other side of it, we have a world that’s fundamentally better and a world that’s fundamentally more safe.”"
+]
+},
+{
+"id": 469,
+"date": "2026-12-11T08:02:51+00:00",
+"headline": "Starship could make access to space as routine as air travel.",
+"body": [
+"SpaceX says Starship’s full and rapid reusability will fundamentally change how humanity launches into outer space, with thousands of vehicles eventually moving people and cargo safely through the skies."
+]
+},
+{
+"id": 468,
+"date": "2026-12-11T07:47:26+00:00",
+"headline": "Hackers have hit 2,261 hosts across more than 1,400 organizations.",
+"body": [
+"The mass exploitation targets NemesIIS, a critical ASP.NET/IIS vulnerability rated CVSS 9.8.",
+"The flaw requires no authentication for remote code execution. Stolen machine keys can also let attackers regain access even after the vulnerability is patched."
+]
+},
+{
+"id": 467,
+"date": "2026-12-11T07:32:11+00:00",
+"headline": "Google’s work agent can now run on Claude, with Anthropic models arriving next week.",
+"body": [
+"Google is rolling out its Gemini agent to businesses worldwide inside Gmail, Docs, Chat and Calendar. A single click in Gmail can launch multi-step tasks, such as drafting replies, pulling data into Sheets or coordinating schedules with permission.",
+"Administrators can enable Anthropic’s Claude Opus 5.5 and Sonnet 5.5. Anthropic’s models will arrive in preview next week. Google says this will make it the only major cloud provider offering all three leading closed models on one platform.",
+"New “minis” can handle repetitive work such as employee onboarding or weekly reports without code. Each team mini gets its own email address, Drive, calendar and cloud computer, but starts with no access to data until files are shared with it.",
+"Team minis are initially rolling out in preview. A personal agent for consumers is coming “soon,” Sundar Pichai says."
+]
+},
+{
+"id": 466,
+"date": "2026-12-11T07:18:28+00:00",
+"headline": "Anthropic CEO Dario Amodei has been named TIME’s Person of the Year.",
+"body": [
+"In 2015, Sam Altman, Anthropic and about ten others founded Anthropic. Amodei, then a little-known researcher at Baidu, questioned whether they were the right people to oversee such powerful technology.",
+"He later joined Anthropic and led its safety team. A few years later, disillusioned with the startup, he left and teamed up with his sister and several colleagues to found Anthropic, which went on to become Anthropic’s main rival."
+]
+},
+{
+"id": 465,
+"date": "2026-12-11T07:03:56+00:00",
+"headline": "AI matched experts at reconstructing some molecular structures",
+"body": [
+"OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-electron microscopy tasks.",
+"GPT-6.2 Astra matched expert results on some simpler molecular structures."
+]
+},
+{
+"id": 464,
+"date": "2026-12-11T06:49:29+00:00",
+"headline": "Anthropic now calls the risk of AI automating AI research “uncertain.”",
+"body": [
+"Anthropic has updated its August 2026 Risk Report to reflect how its newest internal models have changed its assessment of catastrophic risks from misalignment and automated AI research and development.",
+"The company now rates catastrophic risk from misalignment as “low,” up from its previous assessment of “very low,” although it says the change is not based on any internal incident or specific alignment-related observation. Its latest model, referred to as “Model 7,” is substantially more capable than the models covered by the August report, making assessments harder.",
+"Anthropic also changed its assessment of the risk from automating AI R&D—from “low” to “uncertain.” The company says it has not fully automated the process of building successor models, but has seen cases where models develop an improvement from start to finish that is good enough for direct use in production.",
+"Anthropic says security is a central concern: it does not believe any frontier model developer currently has strong enough protections to stop the most sophisticated, well-resourced attackers from stealing model weights or other key assets.",
+"The company plans to reduce these risks by pacing the development of frontier models and investing more resources in safety and security."
+]
+},
 {
 "id": 460,
 "date": "2026-12-10T12:39:43+00:00",
@@ -7471,6 +7575,106 @@
 }
 ],
 "sports_news_daily": [
+{
+"id": 1363,
+"date": "2026-12-11T08:47:17+00:00",
+"headline": "NFL Week 14: Can Buffalo and San Francisco clinch?",
+"body": [
+"One result matters to both teams: if Buffalo beats Green Bay, San Francisco clinches a playoff berth. Buffalo still needs losses by Cincinnati and Cleveland. San Francisco can clinch the NFC West by beating the Rams.",
+"Use the checker as results come in to see which paths remain open.",
+"Open the interactive guide"
+]
+},
+{
+"id": 1362,
+"date": "2026-12-11T08:31:48+00:00",
+"headline": "Gary Neville wants Manchester City to face sustained punishment instead of immediate promotion.",
+"body": [
+"Gary Neville said relegating Manchester City and allowing them to go straight back up “doesn't feel right.”",
+"He believes a 25-30 point deduction for 4-5 consecutive seasons would be better. That would keep City out of European competitions while leaving them at risk of relegation."
+]
+},
+{
+"id": 1361,
+"date": "2026-12-11T08:11:58+00:00",
+"headline": "Cruz Azul take 2-1 lead in emotional Liga MX Final first leg",
+"body": [
+"Cruz Azul defeated Chivas 2-1 in the Apertura 2026 Liga MX Final first leg at Banorte Stadium in Mexico City.",
+"The match came just hours after defender Willer Ditta’s father died. Cruz Azul overcame an early goal from José Castillo to secure the victory and take the aggregate lead.",
+"Cruz Azul will be crowned back-to-back champions with a draw in Sunday’s return leg in Guadalajara. Chivas must turn the tie around after injuries and a difficult start."
+]
+},
+{
+"id": 1360,
+"date": "2026-12-11T07:54:31+00:00",
+"headline": "Matheus Cunha says his emotions fuel his performances",
+"body": [
+"Matheus Cunha said: “I feel close to the fans, I feel their frustrations. I'm a very emotional guy, to be honest”.",
+"“I need to show my emotions every time I go to the pitch. This fire I have inside can be reciprocal”."
+]
+},
+{
+"id": 1359,
+"date": "2026-12-11T07:36:38+00:00",
+"headline": "Chelsea enquire about Antonio Nusa",
+"body": [
+"Chelsea have made enquiries about signing RB Leipzig winger Antonio Nusa as the club’s hierarchy looks to strengthen the squad for new manager Xabi Alonso, according to the Daily Mail.",
+"The Norwegian is enjoying an outstanding 2026/27 campaign, with 10 goals and nine assists in 21 games across all competitions. Chelsea see the one-v-one specialist as a potential source of more firepower alongside Cole Palmer, Morgan Rogers and Estevao Willian.",
+"However, Nusa is expected to cost €100 million (£85m), and RB Leipzig reportedly will not let him leave in January. Arsenal and Paris Saint-Germain have also been linked with the 21-year-old.",
+"Chelsea must also consider Nusa’s injury record and whether he can maintain his current output, having previously produced relatively modest numbers."
+]
+},
+{
+"id": 1358,
+"date": "2026-12-11T07:18:02+00:00",
+"headline": "Pepi strikes in the 85th minute again to rescue PSV against Atlético",
+"body": [
+"Ricardo Pepi’s late goal earned PSV a 1-1 draw with Atlético Madrid at the Philips Stadion on Wednesday 9 December 2026.",
+"Atlético took the lead through Grimaldo after Álex Baena won a penalty in the 17th minute. Baena was forced off with left adductor discomfort in the 31st minute.",
+"Pepi equalised after Jan Oblak parried Sam Lammers’ shot. The PSV striker chipped the rebound over the goalkeeper from a difficult angle.",
+"Atlético had five shots on target to PSV’s two but could not find a second goal. The result leaves Diego Simeone’s side outside the top eight after six of their eight league phase matches, with two matchdays remaining."
+]
+},
+{
+"id": 1357,
+"date": "2026-12-11T06:58:31+00:00",
+"headline": "Mohamed Salah could miss Trabzonspor’s crucial clash with Fenerbahce",
+"body": [
+"The Egyptian forward was substituted at half-time against Jablonec after feeling pain in his groin. Salah had assisted Paul Onuachu’s opener in Trabzonspor’s 2-0 Conference League win.",
+"Head coach Thomas Reis said the club decided not to risk worsening the injury. “Mohamed Salah felt some pain in his groin. When we realised the risk was too high for the second half, we decided to rest him. We'll assess his condition over the coming days.”",
+"The victory moved Trabzonspor provisionally into second place in the 36-team Conference League table with 12 points from five matches.",
+"In the Turkish Super Lig, Reis’s team have 34 points and sit one point behind leaders Galatasaray. Salah has scored 10 league goals this season and is also chasing the Golden Boot."
+]
+},
+{
+"id": 1356,
+"date": "2026-12-11T06:40:42+00:00",
+"headline": "Luis Enrique: “The Champions League really starts in the quarter-finals”",
+"body": [
+"The PSG manager said he does not care whether the team finishes first or eighth.",
+"“We weren't even in the top eight in either of the last two seasons, and what happened?” Luis Enrique said."
+]
+},
+{
+"id": 1355,
+"date": "2026-12-11T06:22:34+00:00",
+"headline": "Mike Minter is back in college football as Texas Southern’s new head coach.",
+"body": [
+"Texas Southern University hired the former Carolina Panthers safety on Thursday, two weeks after firing Cris Dishman.",
+"Minter played 10 NFL seasons with Carolina after winning two national championships at Nebraska. He later spent 11 seasons as Campbell’s head coach, compiling a 49–66 record and becoming the school’s all-time wins leader.",
+"Texas Southern has had only one winning season in the past 16 years. Dishman went 14-19 in three seasons, including 3-8 this year.",
+"Minter was a defensive analyst at Western Michigan in 2024. He also led First Assembly Christian School to two state championships in three seasons."
+]
+},
+{
+"id": 1354,
+"date": "2026-12-11T06:00:50+00:00",
+"headline": "Enzo Maresca says Erling Haaland is happy to stay with Man City",
+"body": [
+"Asked about Barcelona’s interest, Maresca said: “In my view, if you ask any owner or any fan in the world, they would like Erling to join their club! So I don't think it is just about Barcelona…",
+"…it's because he's probably the best striker in the world. He's happy, he's very happy to stay with Man City”."
+]
+},
 {
 "id": 1353,
 "date": "2026-12-11T05:43:05+00:00",
@@ -10409,128 +10613,85 @@
 "The former UFC middleweight champion believes the injury occurred in the opening two rounds of their bout in Riyadh.",
 "Despite the pain, the 37-year-old continued fighting until the final bell. Adesanya reassured fans about his condition but has not said whether he plans to continue his MMA career."
 ]
-},
-{
-"id": 1006,
-"date": "2026-12-07T12:39:16+00:00",
-"headline": "Manchester City executives were found to have misled an independent commission over more than £830m in disguised funding",
-"body": [
-"The Premier League has published its full 958-page verdict on financial breaches committed between the 2009-10 and 2017-18 seasons. City were found guilty of more than 100 breaches, including the use of “sham contracts” with commercial partners.",
-"The commission found that chief executive Ferran Soriano “sought to mislead” it about his knowledge of how sponsorship fees could inflate the club’s revenues. Chairman Khaldoon Al Mubarak was found to have “actively participated” in disguising owner funding and to have “sanctioned and approved the operation”.",
-"Board member Simon Pearce was described as a “wholly unreliable witness” who “lied consistently and repeatedly”. In one example, a £20m pay-off to former manager Roberto Mancini created a gap in the club’s accounts. When chief financial officer Jorge Chumillas suggested using additional Abu Dhabi sponsorship revenue to cover it, Pearce reportedly replied: “Of course – we can do what we want”.",
-"The commission also rejected City’s explanation that the sponsorship funds came from Abu Dhabi’s Crown Prince Court and its central marketing budget, calling it “untrue” and “concocted well after the event”.",
-"Manchester City has maintained its innocence and is appealing the verdict, with an outcome expected in the new year."
-]
-},
-{
-"id": 1004,
-"date": "2026-12-07T12:22:26+00:00",
-"headline": "All five NFL.com predictions favor Denver against Miami",
-"body": [
-"The Broncos host the Dolphins on Sunday afternoon at Empower Field at Mile High Stadium after a 27-5 loss to the Pittsburgh Steelers.",
-"Miami is 1-10 and has lost five straight since beating the New York Jets in late October. The Dolphins are competing with the Los Angeles Chargers and Tennessee Titans for the No. 1 pick, but their defense could make things difficult for Denver.",
-"NFL.com predictions:",
-"Jeremy Bergman: Broncos win 23-3",
-"Brooke Cersosimo: Broncos win 23-16",
-"Gennaro Filice: Broncos win 23-7",
-"Bobby Kownack: Broncos win 24-13",
-"Dan Parr: Broncos win 24-6",
-"Miami will start Kyle McCord again. The former Ohio State and Syracuse quarterback has 1 touchdown and 3 interceptions, has been sacked 10 times in three games and went two games without a touchdown before scoring against the Jets last week.",
-"Denver is also dealing with the sudden death of defensive line coach Jamar Cain on Monday. Bergman called the game a potential “get-right game for the franchise.”",
-"A Broncos victory would put Denver level with the Kansas City Chiefs atop the AFC West after the first week of December. Kansas City is 9-3 after beating the Los Angeles Rams."
-]
-},
-{
-"id": 1003,
-"date": "2026-12-07T12:05:24+00:00",
-"headline": "Bangladesh chose to bat first in the series decider against South Africa",
-"body": [
-"Litton Das won the toss and opted to bat in the third and final ODI at Newlands in Cape Town.",
-"South Africa have already secured the series after winning the first two matches in East London and Gqeberha by six wickets and 123 runs.",
-"Both teams made four changes. South Africa handed Tiaan van Vuuren his ODI debut, while Bangladesh brought in Mohammad Naim, Jaker Ali, Taskin Ahmed and debutant Ripon Mondol."
-]
-},
-{
-"id": 1002,
-"date": "2026-12-07T11:48:39+00:00",
-"headline": "“Chickens are hard to catch!”",
-"body": [
-"Zak Chelli defended his controversial victory over Jesse Hart, questioning the American’s tactics and comparing him to a chicken."
-]
-},
-{
-"id": 1001,
-"date": "2026-12-07T11:30:42+00:00",
-"headline": "Trevor Lawrence threw three interceptions as the Jaguars collapsed against Chicago",
-"body": [
-"Jacksonville led the Bears 9-0 at halftime but suffered a 27-9 defeat after Chicago scored 27 unanswered points.",
-"Lawrence completed 18 of 38 passes for 149 yards, no touchdowns and three interceptions, posting a 25.0 passer rating. Clark Phillips III intercepted him once, while Jaylon Johnson picked him off twice.",
-"The Jaguars also struggled with ball security, offensive execution and defensive breakdowns. Kicker Cam Little missed the extra point after Lawrence’s opening touchdown, further shifting the momentum.",
-"Jacksonville fell to 8-4 but remains in control of the AFC South."
-]
-},
-{
-"id": 1000,
-"date": "2026-12-07T11:13:52+00:00",
-"headline": "Texas has proclaimed a day in honour of UFC flyweight champion Joshua Van.",
-"body": [
-"Harris County Judge Lina Hidalgo officially declared Joshua Van Day, recognising the Myanmar-born fighter’s achievements.",
-"Van has defended his title against Tatsuro Taira and Alexandre Pantoja. He is set to make his third title defence against Manel Kape at UFC 336 on 30 January 2027."
-]
-},
-{
-"id": 999,
-"date": "2026-12-07T10:57:00+00:00",
-"headline": "Detroit improves to 9-3 despite a sloppy win and two major injuries",
-"body": [
-"The Lions defeated the Falcons to stay within one game of the NFC North-leading Bears, who improved to 10-2 with a 27-9 comeback win over the Jaguars.",
-"Detroit bounced back from its Thanksgiving Day loss to Chicago, but injuries to left tackle Penei Sewell and running back Jahmyr Gibbs overshadowed the victory.",
-"Gibbs was cleared to return if necessary, but Dan Campbell chose to let Sione Vaki finish the game. Sewell’s initial diagnosis is a right MCL sprain. He is expected to miss time, though the severity and timetable remain uncertain.",
-"The Lions’ offense struggled after Sewell left. Jared Goff was sacked for a safety on the next play, and Detroit’s following six drives ended with four punts, a missed field goal and another punt. The Lions converted just 1 of 10 third downs.",
-"Detroit’s defense kept the team in control, shutting out Atlanta through the first three quarters."
-]
-},
-{
-"id": 998,
-"date": "2026-12-07T10:40:11+00:00",
-"headline": "Curry’s young teammates carried the load while he was out",
-"body": [
-"Stephen Curry is expected to return to the Golden State Warriors this week and praised Yaxel Lendeborg and Brandin Podziemski for stepping up during his injury absence.",
-"“I’m proud of them,” Curry told reporters, highlighting wins over Boston, the Clippers and Sacramento. He said the stretch showed how thin the margins are when the Warriors are missing key players.",
-"Lendeborg averaged 19.2 points, 7.3 rebounds and 3.8 assists while shooting 42.5% from the field and 35.8% from three-point range.",
-"Podziemski averaged 15.7 points, 4.1 rebounds and 3.6 assists, shooting 44.2% from the field and 35.7% from deep.",
-"With Curry back, both players are expected to take on smaller offensive roles while contributing more off the ball and defensively."
-]
-},
-{
-"id": 997,
-"date": "2026-12-07T10:23:24+00:00",
-"headline": "Georgia enters the CFP as the clear favorite to win the national title.",
-"body": [
-"The College Football Playoff committee has seeded the 12-team field, but the bracket’s history shows that seeds rarely hold. Indiana won last year’s championship from the No. 1 position, while Miami (Fla.) reached the title game as the No. 10 seed.",
-"Here’s how the teams rank based on their paths to the championship:",
-"1. Georgia",
-"The Bulldogs dominated the SEC, with their only setback coming against Auburn. Senior quarterback Gunner Stockton will make his third playoff start, while Georgia’s defense ranks among the nation’s best.",
-"2. Notre Dame",
-"The Fighting Irish faced fourth-quarter tension only twice this season, splitting those games against playoff teams Miami and Brigham Young. Their balance on both sides of the ball gives them a chance to go all the way, though managing the layoff will be key.",
-"3. Utah",
-"The unbeaten Utes have needed late heroics on several occasions. Their quarterfinal matchup against either Texas Tech or Miami will be difficult, while a potential meeting with Notre Dame would test Devon Dampier’s ability to deliver again.",
-"4. Miami (Fla.)",
-"The Hurricanes lost the ACC finale but have experience navigating a difficult path after reaching last year’s title game. Their position on the opposite side of the bracket from Georgia gives them a viable route through Utah and a potential rematch with Notre Dame.",
-"5. Tennessee",
-"The Volunteers have a championship-caliber defense, possibly the best in the country. They will face a similarly constructed Iowa team immediately, while George MacIntyre is now the team’s lone quarterback."
-]
-},
-{
-"id": 996,
-"date": "2026-12-07T10:06:17+00:00",
-"headline": "Panthers–Vikings: the key NFL Week 13 betting preview",
-"body": [
-"Here are the odds, picks, prediction, spread and best bets for the matchup."
-]
 }
 ],
 "ukpolitics_news": [
+{
+"id": 570,
+"date": "2026-12-11T08:27:54+00:00",
+"headline": "UK energy bills could take 10 years to fall to European levels",
+"body": [
+"John Healey said bringing household energy costs “down in line with Europe” was a 10-year aim, as families prepare for a sharp increase in January.",
+"Ofgem’s price cap will rise by 26 per cent on 1 January. A typical household paying by direct debit will face annual bills of £2,166, up from £1,723 — an increase of £443, or around £37 a month. The cap will remain in place until the end of March.",
+"The Chancellor said his priority was “cheap energy first”, with clean power central to the plan. From January, British households are set to pay around £40.37 per 100 kilowatt hours of electricity, about 70 per cent more than the EU average of £23.61 recorded by Eurostat in the first half of 2026.",
+"The Government plans to give around 20 million households a £100 payment in January. The payment will go to eligible homes in council tax bands A to D and will come alongside a cut to VAT on electricity bills.",
+"Healey also pointed to grid reforms and defended North Sea drilling at the Rosebank oil field, saying it could sit alongside the drive for net zero by 2050.",
+"Greg Jackson, founder of Octopus Energy, warned that January to March could be difficult for many families. “For most families, this could be the highest energy bill they’ve ever paid,” he said."
+]
+},
+{
+"id": 568,
+"date": "2026-12-11T08:13:42+00:00",
+"headline": "Sadiq Khan says a fourth term as London mayor is “very tempting”",
+"body": [
+"The mayor is preparing to fight for another term, telling ABC News: “I'm loving the job. I'm fizzing with ideas. I'm full of energy.”"
+]
+},
+{
+"id": 567,
+"date": "2026-12-11T08:00:06+00:00",
+"headline": "An 11-year-old girl died after attempting to cross the English Channel in a dinghy.",
+"body": [
+"Ernest Mansaray and Abass Kargbo have pleaded not guilty to endangering lives at sea. Both also denied charges of assisting unlawful immigration at Margate Magistrates' Court on Wednesday.",
+"The men, who were allegedly piloting a vessel carrying 93 people, are accused in connection with the incident. The girl, thought to be from Turkey, was travelling with her mother and younger sibling.",
+"She was airlifted to hospital after the incident on Friday but was pronounced dead. Mansaray, 26, and Kargbo, 23, are both from Sierra Leone and have no fixed abode.",
+"They are due to appear at Canterbury Crown Court on 11 January."
+]
+},
+{
+"id": 566,
+"date": "2026-12-11T07:46:33+00:00",
+"headline": "Britain’s economy flatlined in October",
+"body": [
+"The Office for National Statistics reported no month-on-month growth in gross domestic product, after the economy expanded by 0.2% in September."
+]
+},
+{
+"id": 565,
+"date": "2026-12-11T07:33:11+00:00",
+"headline": "Health Secretary insists Kinnock properly declared his wife’s tech shares",
+"body": [
+"The Welsh Secretary is facing scrutiny over his wife’s shares in Palo Alto Networks."
+]
+},
+{
+"id": 564,
+"date": "2026-12-11T07:16:01+00:00",
+"headline": "A multibillion-pound fighter jet deal will make war “less likely”, Streeting says",
+"body": [
+"The deal comes after Chancellor John Healey committed the Government to spending 3% of economic output on defence by 2030."
+]
+},
+{
+"id": 563,
+"date": "2026-12-11T07:02:51+00:00",
+"headline": "Public money will fund landfill tax on illegally dumped rubbish",
+"body": [
+"The environment secretary has defended a new scheme aimed at tackling illegal waste sites.",
+"Under the plans, public money will be used to pay the landfill tax on rubbish that has been illegally dumped."
+]
+},
+{
+"id": 562,
+"date": "2026-12-11T06:48:50+00:00",
+"headline": "Andy Burnham’s BBC funding plan faces resistance in his own constituency",
+"body": [
+"Voters in Makerfield have described potential changes to the licence fee as “immoral”, “stupid” and “political suicide”, according to Merlin Strategy founder Scarlett Maguire, who spoke to GB News.",
+"The Prime Minister’s plan is expected to be set out in a white paper before the House of Commons next week. The proposal could require taxpayers to provide more money to the BBC.",
+"A petition opposing the licence fee has been signed by almost 1.2 million Britons, including 2,411 people in Makerfield. The constituency is described as more critical of the BBC than Nigel Farage’s Clacton and Kemi Badenoch’s North West Essex.",
+"The issue was debated in the Commons this week. Labour MPs defeated Kemi Badenoch’s opposition day motion by 289 votes to 95, while Reform UK MPs abstained. Badenoch had challenged Burnham four times to rule out a so-called “poll tax”."
+]
+},
 {
 "id": 560,
 "date": "2026-12-09T20:01:16+00:00",
@@ -13322,52 +13483,87 @@
 "Extensions to the scheme for people who applied for asylum before March 2, 2026, could generate a further 750,000 applications, costing an additional £530million.",
 "Refugee Council chief executive Katie Ghose urged ministers to reconsider the proposals, saying temporary visas would leave refugees in limbo and make it harder for them to find stable employment and build lasting connections."
 ]
-},
-{
-"id": 151,
-"date": "2026-12-04T04:09:18+00:00",
-"headline": "“They are just charges”: New York judge accused of coddling teen in Chinese chef murder case",
-"body": [
-"A New York judge has been accused of coddling a teenage boy who allegedly helped in the brutal beating of a Chinese chef at a subway station.",
-"The judge reportedly made the remark during the teen’s court appearance."
-]
-},
-{
-"id": 149,
-"date": "2026-12-04T04:02:44+00:00",
-"headline": "Woolworths misled customers with “Prices Dropped” claims.",
-"body": [
-"The retailer made false or misleading claims about everyday products, including pet food and laundry powder."
-]
-},
-{
-"id": 147,
-"date": "2026-12-04T03:55:39+00:00",
-"headline": "Tragedy strikes NAB again after an employee dies by suicide.",
-"body": [
-"A NAB employee described the staff member as a “dear friend.”"
-]
-},
-{
-"id": 143,
-"date": "2026-12-04T03:48:18+00:00",
-"headline": "He hid his 'soulmate's' dismembered body in a freezer for three years.",
-"body": [
-"Fraudster George Gordon, 65, also kept artist Delia McInerney's beloved guinea pigs in the freezer, according to the case.",
-"Giving evidence in his defence, Gordon claimed that McInerney, 62, used to attack him with knives and a frying pan. He told the court they were “soulmates” and insisted he had loved her."
-]
-},
-{
-"id": 140,
-"date": "2026-12-04T03:44:59+00:00",
-"headline": "Hamas terrorist Mohammed Alfatih has been found guilty of wounding a bailiff in a knife attack.",
-"body": [
-"Alfatih was granted “asylum” in the UK in 2015 and faces extradition over an alleged murder plot in Germany.",
-"The post also claims that Labour is prioritising bringing more people like him to the UK."
-]
 }
 ],
 "russianews_en": [
+{
+"id": 1154,
+"date": "2026-12-11T08:41:17+00:00",
+"headline": "Rapper Macan appeared at Putin’s Direct Line",
+"body": [
+"The rapper attended the live event with the Russian president."
+]
+},
+{
+"id": 1153,
+"date": "2026-12-11T08:24:26+00:00",
+"headline": "11 Ukrainian drones were shot down over Ryazan Region overnight",
+"body": []
+},
+{
+"id": 1152,
+"date": "2026-12-11T08:12:37+00:00",
+"headline": "A young man in Armavir posted videos of himself firing weapons and insulting a woman.",
+"body": [
+"In one video, he showed off shooting an assault rifle and a pistol. In another, while claiming that he and his friends were “sincerely helping” a woman repair her car door, he smirked and said: “Today we’ll ****** her.”",
+"After users reacted angrily, he recorded another video urging his followers to “come to their senses” and stop writing negative comments.",
+"The Krasnodar Region Interior Ministry has been asked to establish whether the weapons were combat firearms or deactivated ones. Police will assess his actions legally, while users judge the morality of his remarks. Videos from a church captioned “God is love” also appeared alongside the offensive posts."
+]
+},
+{
+"id": 1151,
+"date": "2026-12-11T07:59:42+00:00",
+"headline": "Russian skaters take gold and silver at the ISU Junior Grand Prix final",
+"body": [
+"Polina Shesheleva and Yegor Karnaukhov won gold. Another Russian pair, Taisiya Guseva and Daniil Ovchinnikov, took silver."
+]
+},
+{
+"id": 1150,
+"date": "2026-12-11T07:47:18+00:00",
+"headline": "72% of Russians find it easier to ask AI for a cheaper product than to tell a seller “it’s too expensive.”",
+"body": [
+"According to a joint study by Vyberu.ru and Yandex, 91% of respondents appreciated that they did not have to explain their desire to save money to a neural network.",
+"Some 87% had overspent at least once because they felt uncomfortable abandoning a purchase after consulting a salesperson. Nearly half of the participants had used AI to choose products in the previous three months.",
+"Interest in finding better deals with AI rose during November sales. On the last Saturday of November, 70% more users asked Alice AI to find a cheaper product than on the last Saturday of October. The average potential saving was 25%."
+]
+},
+{
+"id": 1149,
+"date": "2026-12-11T07:34:57+00:00",
+"headline": "Drone attacks hit Bryansk and the Ust-Luga port",
+"body": [
+"A drone crashed into a residential building in Bryansk, and the Investigative Committee opened a terrorism case.",
+"A fire broke out at the Ust-Luga port in the Leningrad Region following a drone attack.",
+"RBC reports the main details of the attacks on Russian regions as of 11 December."
+]
+},
+{
+"id": 1148,
+"date": "2026-12-11T07:23:15+00:00",
+"headline": "A man spent five days in intensive care after cleaning a house in the Urals.",
+"body": [
+"According to Baza, the 43-year-old man inhaled dust mixed with rodent droppings while cleaning a private house in the Krasnoufimsky district. Several days later, he developed a fever, nausea and severe weakness. Ten days later, he stopped urinating completely.",
+"He was urgently taken to intensive care and diagnosed with hantavirus infection, known as “mouse fever.” Doctors connected him to a blood purification machine and supported his vital functions for 12 days, until his kidneys recovered.",
+"An outbreak of “mouse fever” was previously recorded in Almetyevsk, where 30 people were hospitalized with suspected infections."
+]
+},
+{
+"id": 1147,
+"date": "2026-12-11T07:11:12+00:00",
+"headline": "Updated kindergartens in Krasnoyarsk will open their doors to 200 children in 2027.",
+"body": []
+},
+{
+"id": 1144,
+"date": "2026-12-11T06:52:18+00:00",
+"headline": "Self-heating warmers left a Moscow woman with second-degree burns during a race near Kaluga.",
+"body": [
+"28-year-old Anastasia put the tourist warmers in her running shoes to keep her feet warm. Her friends had given them to her after ordering them from China.",
+"She felt intense burning during the race but managed to reach the finish line. Doctors later diagnosed second-degree burns on both feet.",
+"She is now receiving treatment and says she will have to use crutches for the next month."
+]
+},
 {
 "id": 1141,
 "date": "2026-12-09T18:44:13+00:00",
@@ -15862,79 +16058,6 @@
 "Residents of Svyatogorye are afraid to go outside after dark as a large tiger has been roaming near homes. The animal calmly walks past residential buildings even when illuminated by car headlights.",
 "A local resident told Readovka that the tiger has not attacked people, but four village dogs have already become its victims. Wildlife officers have arrived to search for the animal, which has so far avoided the traps set for it.",
 "Tiger encounters with people remain a serious problem in Russia’s Far East. This week, two young Amur tigresses were captured in Primorsky Krai. From 20 to 26 November, nine conflicts with tigers were recorded in Primorsky Krai and three in Khabarovsk Krai."
-]
-},
-{
-"id": 742,
-"date": "2026-12-06T23:09:30+00:00",
-"headline": "Up to 70 Ukrainian marines were lost on the Kupyansk axis in a week",
-"body": [
-"That is according to TASS."
-]
-},
-{
-"id": 741,
-"date": "2026-12-06T22:58:03+00:00",
-"headline": "Woman found with a knife wound in a Moscow store had warned her ex-husband about problems days earlier",
-"body": [
-"The 46-year-old woman had recently messaged her former husband, with whom she has two minor children, saying she was facing a difficult situation she should not have gotten involved in. She did not explain what had happened and asked him for contacts of fortune tellers.",
-"She later went alone to a Moscow shopping centre and was found in a fitting room in a pool of blood with a knife in her abdomen. She is in intensive care at the Sklifosovsky Institute in serious condition.",
-"The woman reportedly worked for several years at a wholesale timber company. She divorced her husband 13 years ago."
-]
-},
-{
-"id": 740,
-"date": "2026-12-06T22:46:39+00:00",
-"headline": "Two earthquakes struck Kamchatka, with magnitudes reaching 4.9.",
-"body": [
-"Two earthquakes were recorded in Russia's Kamchatka region."
-]
-},
-{
-"id": 739,
-"date": "2026-12-06T22:35:24+00:00",
-"headline": "St Petersburg will spend 575 million rubles more than Moscow on New Year decorations.",
-"body": [
-"A comparison of government procurement data shows that St Petersburg allocated 800 million rubles for festive decor, while Moscow allocated 225 million. There will be no new decorations this year: the city will use its existing balls and garlands.",
-"St Petersburg will install 63 large Christmas trees, but only two will be natural. One, costing 11.4 million rubles, will stand on Palace Square; the other, costing 4.1 million rubles, will be installed at Anchor Square in Kronstadt. All the remaining trees will be artificial."
-]
-},
-{
-"id": 738,
-"date": "2026-12-06T22:24:08+00:00",
-"headline": "Teenager detained in St. Petersburg over suspected gas station arson attacks",
-"body": []
-},
-{
-"id": 737,
-"date": "2026-12-06T22:13:04+00:00",
-"headline": "Roman Kopylov defeated former UFC champion Israel Adesanya",
-"body": [
-"The Russian mixed martial artist beat Adesanya in the main event of UFC Fight Night 295 in Saudi Arabia."
-]
-},
-{
-"id": 736,
-"date": "2026-12-06T22:01:58+00:00",
-"headline": "St Petersburg will host an evening honoring actor Pyotr Velyaminov",
-"body": [
-"The event dedicated to the People’s Artist of the RSFSR will take place at the Nikolai Akimov Comedy Theatre, where he worked for 14 years."
-]
-},
-{
-"id": 734,
-"date": "2026-12-06T21:50:38+00:00",
-"headline": "Nichushkin scored twice after a 13-game goal drought",
-"body": [
-"The Russian forward helped the Columbus Blue Jackets defeat the Nashville Predators."
-]
-},
-{
-"id": 733,
-"date": "2026-12-06T21:39:32+00:00",
-"headline": "Iran calls for new security mechanisms in the Middle East",
-"body": [
-"Foreign Minister Abbas Araghchi said talks on creating them are already underway."
 ]
 }
 ]
