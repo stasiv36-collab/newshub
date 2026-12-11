@@ -5100,6 +5100,32 @@
 ],
 "ai_and_tech_news_daily": [
 {
+"id": 460,
+"date": "2026-12-10T12:39:43+00:00",
+"headline": "The EU could ban algorithms from making firing decisions.",
+"body": [
+"A draft EU law says only a human can fire an employee, refuse to renew their contract or impose disciplinary action — not software.",
+"The proposal would also ban workplace software from accessing workers’ brain data.",
+"The Commission is set to present the draft on 15 December."
+]
+},
+{
+"id": 459,
+"date": "2026-12-10T12:21:55+00:00",
+"headline": "Hackers are weaponizing a legitimate AI coding agent.",
+"body": [
+"Microsoft uncovered a ClickFix campaign that uses fake CAPTCHAs to install OpenCode, run malicious AI prompts every hour and steal sensitive browser data."
+]
+},
+{
+"id": 458,
+"date": "2026-12-10T12:08:27+00:00",
+"headline": "Moonshot AI is preparing to launch its first Kimi Flash model",
+"body": [
+"The model’s inference will run on Chinese-made chips."
+]
+},
+{
 "id": 457,
 "date": "2026-12-10T10:19:39+00:00",
 "headline": "Anthropic’s CEO admitted approving the torrenting of LibGen, music publishers say",
@@ -7445,6 +7471,534 @@
 }
 ],
 "sports_news_daily": [
+{
+"id": 1353,
+"date": "2026-12-11T05:43:05+00:00",
+"headline": "Denzel Ward wins the Browns’ Walter Payton NFL Man of the Year award for the third time in six seasons.",
+"body": [
+"The prestigious award recognizes players who excel on the field and make a positive impact beyond football.",
+"Ward and his family founded the Make Them Know Your Name Foundation in 2019 after his father died from sudden cardiac arrest. The foundation promotes heart health awareness, expands access to emergency preparedness resources and supports community education.",
+"“Creating the Make Them Know Your Name Foundation was sentimental to my family and me after losing my dad to a tragedy,” Ward said. “I make it an effort to educate and support others so they don’t have to go through what I went through.”"
+]
+},
+{
+"id": 1352,
+"date": "2026-12-11T05:22:54+00:00",
+"headline": "Elves Brener stops Mateusz Rebecki in round two",
+"body": [
+"Brener earned his second straight stoppage by ending the lightweight fight at 4:01 of the second round in Riyadh."
+]
+},
+{
+"id": 1351,
+"date": "2026-12-11T05:05:17+00:00",
+"headline": "Nets and Pelicans agree to a surprise trade involving four players and four picks",
+"body": [
+"The New Orleans Pelicans have acquired Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks from the Brooklyn Nets.",
+"In return, Brooklyn receives Trey Murphy III and Jordan Poole, according to ESPN's Shams Charania."
+]
+},
+{
+"id": 1350,
+"date": "2026-12-11T04:46:01+00:00",
+"headline": "TJ Parker ranks third among NFL rookies with 5 sacks.",
+"body": [
+"The Buffalo Bills pass rusher added 1.5 sacks in the team's 26-24 loss to the New England Patriots in Week 13, bringing his season total to five.",
+"Parker, selected No. 35 overall in the second round of the 2026 draft, has moved ahead of New York Giants linebacker Arvell Reese, the No. 3 pick, who has 4.5 sacks.",
+"Detroit Lions rookie Derrick Moore is second with 6.5 sacks, while New York Jets second-round pick David Bailey leads all rookies with 11.5.",
+"Parker has seen his playing time increase in recent weeks and could move into the top two before the end of the season."
+]
+},
+{
+"id": 1349,
+"date": "2026-12-11T04:25:50+00:00",
+"headline": "Andy Borregales makes Gillette Stadium history with a 60-yard field goal",
+"body": [
+"The Patriots kicker hit the longest regular-season field goal in Gillette Stadium history during Thursday night's game against the Vikings.",
+"The kick came on the first play of the fourth quarter, cutting New England's deficit to 7-3. It was also a career best for Borregales, who remains perfect on field-goal attempts from beyond 50 yards.",
+"The 60-yarder tied the stadium's overall record, matching Stephen Gostkowski's 60-yard kick in a 2014 preseason game. Borregales had previously held the regular-season mark with a 59-yard field goal against the Dolphins last January.",
+"The kick is also the third-longest field goal in Patriots history, behind Joey Slye's 63-yarder and Gostkowski's 62-yarder."
+]
+},
+{
+"id": 1347,
+"date": "2026-12-11T04:07:57+00:00",
+"headline": "Paul Scholes: Arsenal are an “overcoached team”",
+"body": [
+"“There's no freedom!”"
+]
+},
+{
+"id": 1346,
+"date": "2026-12-11T03:50:18+00:00",
+"headline": "Connor McDavid scored twice as Edmonton won its sixth straight.",
+"body": [
+"McDavid opened the scoring 23 seconds in and added a power-play goal with 1:26 left in the second period. He extended his points streak to 10 games and leads the NHL with 72 points in 34 games.",
+"Leon Draisaitl had a goal and an assist, while Tristan Jarry stopped 25 shots as Edmonton beat Buffalo 3-1.",
+"In other NHL results:",
+"Anaheim beat Montreal 4-3 in overtime, with Beckett Sennecke scoring his second goal of the game at 2:46 of overtime.",
+"Ottawa defeated Vegas 5-2 to extend its winning streak to four games. Andre Burakovsky scored the go-ahead goal in the second period.",
+"Boston beat Tampa Bay 5-1 behind 33 saves from Michael DiPietro. Tampa Bay has scored no more than two goals in eight straight games.",
+"Florida defeated Pittsburgh 2-0, with Carter Verhaeghe scoring the game's opening goal with 4:45 remaining."
+]
+},
+{
+"id": 1345,
+"date": "2026-12-11T03:32:26+00:00",
+"headline": "Maresca says charges were never discussed before joining Man City",
+"body": [
+"Enzo Maresca said: “Before signing for Man City we didn't speak at all about the charges because I was not worried”.",
+"“At that moment, nothing happened so the focus was just on starting a new project, a new winning cycle, and the focus was just on that”."
+]
+},
+{
+"id": 1344,
+"date": "2026-12-11T03:13:56+00:00",
+"headline": "Boston crushes Tampa Bay 5-1 as DiPietro makes 33 saves",
+"body": [
+"Fraser Minten, JJ Peterka and Morgan Geekie each recorded a goal and an assist, while Michael DiPietro stopped 33 shots as the Boston Bruins defeated the Tampa Bay Lightning on Thursday night.",
+"Matthew Poitras and Marat Khusnutdinov also scored for Boston, which played without captain David Pastrnak after he was placed on injured reserve Wednesday.",
+"Yanni Gourde scored for Tampa Bay, and Andrei Vasilevskiy made 26 saves. The Lightning have failed to score more than two goals in eight consecutive games, going 2-5-1 during that stretch.",
+"Nikita Kucherov and Anthony Cirelli have missed the past four games, while Brandon Hagel has missed the past five.",
+"Boston defenseman Nikita Zadorov left late in the first period with an undisclosed upper-body injury and did not return.",
+"The Bruins host the New Jersey Devils on Saturday. The Lightning host the Pittsburgh Penguins."
+]
+},
+{
+"id": 1343,
+"date": "2026-12-11T02:56:43+00:00",
+"headline": "Satybaldiev turns danger into a second-round finish",
+"body": [
+"Uran Satybaldiev stopped Ivan Gnizditskiy by TKO at 4:03 of the second round at UFC Saudi Arabia.",
+"After escaping a dangerous arm-triangle choke attempt from full mount, Satybaldiev immediately went on the offensive and landed a series of unanswered punches, forcing the referee to stop the fight."
+]
+},
+{
+"id": 1342,
+"date": "2026-12-11T02:35:38+00:00",
+"headline": "New England leads Minnesota 3-0 after two Kirk Cousins interceptions.",
+"body": [
+"The Patriots are hosting the Vikings on Thursday Night Football, looking to improve to 8-5 and avoid being swept by the NFC North. Minnesota entered the game at 9-3.",
+"New England took the lead at Gillette Stadium in Foxborough, MA, on Thursday, Dec. 10, at 8:15 p.m. ET.",
+"Craig Woodson intercepted Cousins at the New England 26-yard line early in the second quarter, but the Patriots went three-and-out. Kevin Byard then pressured Cousins into another errant throw, and Christian Gonzalez made the interception.",
+"The Patriots have relied heavily on the run, with Rhamondre Stevenson, Lan Larison and Tommy DeVito combining for six rushing attempts in their first eight plays. Right tackle Morgan Moses and backup Caleb Lomu both left with injuries, although Moses returned on the next drive."
+]
+},
+{
+"id": 1341,
+"date": "2026-12-11T02:18:05+00:00",
+"headline": "Ohio State quarterback Tavien St. Clair plans to enter the transfer portal",
+"body": [
+"ESPN’s Pete Thamel reported that St. Clair will leave Ohio State after two seasons. He was a five-star prospect at Bellefontaine High School and a top-10 overall recruit in the Class of 2025.",
+"247Sports ranked St. Clair as the nation’s No. 2 quarterback. He passed for more than 10,000 yards and 100 touchdowns in high school.",
+"St. Clair played in two games as a redshirt freshman in 2026, completing 5 of 7 passes for 52 yards, one touchdown and one interception. His only appearances came against Ball State and Kent State.",
+"Freshman Luke Fahay won the Buckeyes’ backup quarterback job after Julian Sayin suffered a season-ending injury against Indiana on Oct. 17. Ohio State finished the 2026 season 8-4 and announced it would not play in a postseason bowl."
+]
+},
+{
+"id": 1340,
+"date": "2026-12-11T01:58:38+00:00",
+"headline": "Jimmy Butler and Moses Moody are both making progress after knee surgeries.",
+"body": [
+"Butler is recovering well from his season-ending right knee surgery on Feb. 9 and will soon take part in some stretches of Warriors practices.",
+"Moody completed his first practice Wednesday after surgery for a torn left patellar tendon suffered March 23. He took part in controlled scrimmages before completing a contact shooting workout and playing defense Thursday.",
+"Further updates on both players are expected in January, while coach Steve Kerr said he would not speculate on their return timetables."
+]
+},
+{
+"id": 1338,
+"date": "2026-12-11T01:41:18+00:00",
+"headline": "Premier League clubs believe the new Champions League format has hurt them most.",
+"body": [
+"The extra European fixtures are said to affect English teams disproportionately because of the intensity and competitiveness of the Premier League. That leaves clubs with fewer chances to rest key players without risking domestic results.",
+"Barcelona and Real Madrid face the same European schedule, but resting their best players domestically is arguably more costly for Premier League clubs."
+]
+},
+{
+"id": 1337,
+"date": "2026-12-11T01:22:58+00:00",
+"headline": "MLB’s proposed salary floor would not guarantee competitive teams.",
+"body": [
+"MLB is proposing a $258.2 million hard cap and an $180.2 million salary floor starting in 2028, with a one-year transition period. Last season, 15 teams would have fallen below the proposed minimum payroll, but four of them — the Milwaukee Brewers, Chicago White Sox, Tampa Bay Rays and Cleveland Guardians — still made the playoffs.",
+"Spending more does not guarantee success, as the Mets show. Teams could also meet the floor by taking on “dead money”: acquiring the contract of an inactive player, such as Kris Bryant, whose deal runs through 2028, without improving the roster.",
+"The proposal also would not create financial equality. Market size, ownership and spending on areas such as pitching labs, hotels and player development would still give wealthier teams advantages in attracting talent."
+]
+},
+{
+"id": 1336,
+"date": "2026-12-11T01:04:24+00:00",
+"headline": "Enzo Maresca denied knowing about Man City’s draft verdict.",
+"body": [
+"Fabrizio Romano quoted Maresca on X as saying: “No, no, no, absolutely” when asked whether he knew that Man City had received a draft verdict on July 20.",
+"“The reason I am here, the reason why I decided to join City, is because I fully trust Khaldoon Al Mubarak, Ferran Soriano, Hugo Viana and the people in charge”."
+]
+},
+{
+"id": 1335,
+"date": "2026-12-11T00:47:16+00:00",
+"headline": "Garett Bolles earns his third Broncos Man of the Year nomination",
+"body": [
+"The Denver Broncos named the former Utah offensive tackle their 2026 Walter Payton NFL Man of the Year club winner. He is one of 32 players across the league to receive the team honor and the only nominee this year with ties to a Utah college.",
+"The award recognizes leadership and community impact. Bolles previously received Denver’s nomination in 2023 and 2025.",
+"The Utah native’s football journey took him from Snow College to the University of Utah and eventually the NFL, where the Broncos selected him with the 20th overall pick in the 2017 draft.",
+"Earlier this year, Bolles and his wife, Natalie, donated $5 million to Snow College, the largest gift in the school’s history. The money is funding the Garett and Natalie Bolles Academic Center at Terry Foote Stadium, which will provide additional academic support and resources for students and student-athletes."
+]
+},
+{
+"id": 1334,
+"date": "2026-12-11T00:28:01+00:00",
+"headline": "Uran Satybaldiev stops Ivan Gnizditskiy at 4:03 of round two",
+"body": [
+"Satybaldiev ended the light-heavyweight contest with punches during the UFC Saudi Arabia prelims."
+]
+},
+{
+"id": 1333,
+"date": "2026-12-11T00:07:18+00:00",
+"headline": "Vikings and Patriots meet in Thursday Night Football",
+"body": [
+"Week 14’s prime-time clash takes place at Gillette Stadium, with Minnesota visiting New England. Kickoff is at 8:15 p.m. ET on Amazon.",
+"The remaining Thursday Night Football schedule:",
+"Thursday, Dec. 17: San Francisco 49ers at Los Angeles Chargers",
+"Thursday, Dec. 24: Houston Texans at Philadelphia Eagles",
+"Thursday, Dec. 31: Baltimore Ravens at Cincinnati Bengals"
+]
+},
+{
+"id": 1332,
+"date": "2026-12-10T23:48:52+00:00",
+"headline": "Arsenal conceded twice inside the first four minutes against Real Madrid",
+"body": [
+"Mikel Arteta called Arsenal’s 4-2 Champions League defeat to Real Madrid “impossible to imagine” and “a really strange game.”",
+"Kylian Mbappe scored after 83 seconds, before Yan Diomande doubled Real’s lead two minutes and 34 seconds later. Martin Odegaard pulled one back, but Mbappe added a spectacular second. Viktor Gyokeres scored in the 38th minute, only for Jude Bellingham to restore Real’s two-goal advantage before half-time.",
+"Arsenal have now gone six matches without a win and sit ninth, outside the eight automatic qualification places for the last 16. They also became the first team in Champions League history to trail by two goals inside four minutes at home, while their four first-half home goals conceded were the most since 1963.",
+"“They are an exceptional team,” Arteta said. “It was too much. I don’t want to take away any credit from Real Madrid, and I congratulate them for their victory.”",
+"Bellingham said he was happy to “get it over the line” after watching Declan Rice’s two free-kicks in Arsenal’s 3-0 win over Real Madrid in the build-up to the match.",
+"Mourinho also joked about Arsene Wenger’s 1,000th game in charge of Arsenal, when Chelsea won 6-0."
+]
+},
+{
+"id": 1330,
+"date": "2026-12-10T23:31:44+00:00",
+"headline": "Oscar Robertson receives a statue at his Indianapolis high school",
+"body": [
+"The NBA legend was honored at Crispus Attucks High School, where he led the basketball team to back-to-back state championships in 1955 and 1956.",
+"The team went 62-1 and won 45 consecutive games during Robertson’s final two seasons.",
+"Robertson later played three seasons at the University of Cincinatti from 1957 to 1960, leaving as the all-time leading scorer in men’s college basketball history with 2,973 points.",
+"He joined the NBA in 1960 with the Cincinatti Royals, now the Sacramento Kings, and played for them for 10 seasons. In 1971, he joined the Milwaukee Bucks and helped lead the team to an NBA title alongside Kareem Abdul Jabbar, then Lew Alcindor.",
+"As President of the NBA Players Association, Robertson also helped reshape players’ rights. His 1970 antitrust lawsuit against the NBA challenged the reserve clause and helped pave the way for free agency after the NBA and ABA merged in 1976."
+]
+},
+{
+"id": 1328,
+"date": "2026-12-10T23:12:25+00:00",
+"headline": "Arsenal’s set-piece edge has faded.",
+"body": [
+"The team’s new-found mediocrity from dead-ball situations contributed to their Champions League thrashing by Real Madrid.",
+"Arsenal once dominated with booming, aggressive set pieces. The question now is why Mikel Arteta has blunted one of his best tactical weapons."
+]
+},
+{
+"id": 1327,
+"date": "2026-12-10T22:53:12+00:00",
+"headline": "Bournemouth’s perfect European start is over after a 3-2 defeat to Viktoria Plzen.",
+"body": [
+"The loss ended Bournemouth’s 100-per-cent record in their maiden European campaign and dropped them from first to fourth in the Europa League standings. They are now one point behind new leaders Juventus.",
+"Eli Kroupi put Bournemouth ahead in the sixth minute, but Christophe Kabongo, Amine Adli, Filip Prebsl and Tobias Paliscak turned the match around for Plzen.",
+"AC Milan moved up to 14th after a 3-0 win over Sunderland, their second straight Europa League victory. Goncalo Ramos, Ardon Jashari and 18-year-old Francesco Camarda scored in the first half.",
+"Juventus went top with a 5-1 win over Hapoel Beer Sheva. Jeff Ekhator scored twice, while Nicolas Gonzalez and Randal Kolo Muani also found the net."
+]
+},
+{
+"id": 1326,
+"date": "2026-12-10T22:35:59+00:00",
+"headline": "No English club won in a Champions League matchweek for the first time since the league phase began.",
+"body": [
+"❌ Man City lost 1-2 to Barcelona.",
+"❌ Aston Villa drew 1-1 with PSG.",
+"❌ Man United drew 1-1 with Leipzig.",
+"❌ Arsenal lost 2-4 to Real Madrid.",
+"❌ Liverpool lost 1-2 to Porto."
+]
+},
+{
+"id": 1325,
+"date": "2026-12-10T22:17:22+00:00",
+"headline": "Deebo Samuel returned to 49ers practice in a non-contact jersey.",
+"body": [
+"The San Francisco wide receiver participated in individual drills during the portion of Thursday’s Week 14 session open to reporters, a step up from missing all of Week 13 and Wednesday’s practice.",
+"Samuel is recovering from a shoulder injury suffered in Week 12 and missed San Francisco’s win over the New York Giants. His participation likely means he will be listed as a limited participant.",
+"However, the return does not guarantee that Samuel will play Sunday against the Los Angeles Rams. Friday’s practice should provide a clearer indication, although his availability could come down to game time and how his shoulder feels."
+]
+},
+{
+"id": 1324,
+"date": "2026-12-10T22:00:10+00:00",
+"headline": "Flick: Gavi is a top-level player",
+"body": [
+"Hansi Flick said Gavi needs playing time to build confidence and helps the team every time he is on the pitch.",
+"“He plays with great passion. He’s a team player who gives everything he has for this team and this club”."
+]
+},
+{
+"id": 1323,
+"date": "2026-12-10T21:42:50+00:00",
+"headline": "Harmanpreet Kaur’s maiden Test century puts India in command",
+"body": [
+"Harmanpreet Kaur’s unbeaten 122 and Richa Ghosh’s 88 helped India reach 388/6 after 95 overs on day two of the one-off women’s Test against South Africa. India’s lead stood at 112 runs.",
+"Harmanpreet hit 15 fours and a six in her 190-ball innings. She became only the second Indian women’s batter to score a century in all three international formats.",
+"She and Richa shared a commanding 160-run partnership. Richa scored 88 off 110 balls, including 15 boundaries, falling just 12 runs short of her maiden Test century.",
+"India added 169 runs in the final session while losing one wicket. Sneh Rana was unbeaten on three at stumps."
+]
+},
+{
+"id": 1322,
+"date": "2026-12-10T21:25:49+00:00",
+"headline": "Ethyn Ewing says he is the best fighter in the bantamweight division",
+"body": [
+"The rising UFC prospect made the claim during UFC 335 media day, saying he believes he is better than everyone else in the division.",
+"Ewing will face Kyler Phillips on 12 December, aiming to extend his ten-fight winning streak after victories over Malcolm Wellmaker and Rafael Estevam."
+]
+},
+{
+"id": 1321,
+"date": "2026-12-10T21:07:20+00:00",
+"headline": "Claire Hutton’s promising career has hit a heartbreaking setback.",
+"body": [
+"The 21-year-old is recovering from a torn ACL in her right knee suffered during a USWNT game against Mexico this past weekend. Former and current United States Women’s National Team players have sent their support.",
+"Hutton has already made a major impact, starring as a rookie for the Kansas City Current, moving to Bay FC for $1.1 million in February, signing a five-year contract and earning regular USWNT call-ups, including time as captain.",
+"She will appear at a free meet and greet Tuesday from 6 to 7 p.m. at Afrims Sports Park in Colonie. The event is open to players from any club and requires a donation to Things of My Very Own, a Schenectady-based nonprofit supporting children affected by abuse, neglect or the risk of Child Protective Services intervention."
+]
+},
+{
+"id": 1319,
+"date": "2026-12-10T20:49:05+00:00",
+"headline": "Arkansas running back Braylen Russell is entering the transfer portal",
+"body": [
+"Russell told On3, as reported by Hayes Fawcett, that he plans to leave the Razorbacks after three seasons. The 6-foot-1, 228-pound back has recorded 892 rushing yards and 11 touchdowns for Arkansas and has two years of eligibility remaining.",
+"A former four-star recruit from Benton, Arkansas, Russell averaged 4.4 yards per carry across 202 attempts and added 14 receptions for 98 yards. He previously entered the portal twice in December 2024 before withdrawing each time.",
+"His departure adds to Arkansas’ roster rebuild after a turbulent 2026 SEC campaign and major staff changes. Russell’s size, experience and physical running style could attract interest from Power Four programs seeking a starting running back."
+]
+},
+{
+"id": 1318,
+"date": "2026-12-10T20:32:15+00:00",
+"headline": "Hearts must beat Borac to keep their Conference League play-off hopes alive.",
+"body": [
+"McPake and Spittal return to Hearts' starting XI as the hosts face Bosnia's Borac at Tynecastle.",
+"Hearts need a victory to keep their qualification hopes alive.",
+"Elsewhere, Hogh scored a late penalty to earn Celtic a win."
+]
+},
+{
+"id": 1317,
+"date": "2026-12-10T20:15:28+00:00",
+"headline": "CFP expansion hasn't stopped coaches from taking new jobs early",
+"body": [
+"The expanded College Football Playoff was presented as the ultimate prize, but coaches continue to accept other jobs before their postseason runs conclude."
+]
+},
+{
+"id": 1316,
+"date": "2026-12-10T19:57:44+00:00",
+"headline": "Jahmyr Gibbs tied the Lions’ single-season rushing touchdown record.",
+"body": [
+"Detroit defeated Atlanta 20-12 at Mercedes-Benz Stadium to improve to 9-3, earning its seventh win in the last eight games.",
+"Gibbs recorded his 17th rushing touchdown of the season, tying Jamaal Williams’ team record. He also led Detroit with 91 receiving yards on five catches and has scored a rushing touchdown in six straight games, matching the Lions’ record held by Barry Sanders and James Stewart.",
+"Detroit’s defense limited Bijan Robinson to 18 rushing yards on 15 carries. Atlanta finished with just 29 rushing yards at 1.5 yards per attempt.",
+"The Lions converted only one of 10 third-down attempts, but forced two turnovers. Devin White intercepted Andy Dalton, made seven tackles and recorded a sack in his return to the lineup.",
+"Detroit also produced three plays of at least 25 yards. Jared Goff connected with Isaac TeSlaa for a 38-yard touchdown, while Gibbs later set up his three-yard touchdown with a 42-yard reception."
+]
+},
+{
+"id": 1315,
+"date": "2026-12-10T19:40:55+00:00",
+"headline": "Vinicius played 0 minutes against Arsenal",
+"body": [
+"Vinicius did not feature in the Champions League match."
+]
+},
+{
+"id": 1314,
+"date": "2026-12-10T19:23:57+00:00",
+"headline": "Stephen Curry returns after a nine-game absence with 47 points.",
+"body": [
+"The Golden State Warriors host Nikola Jokić, Jamal Murray and the Denver Nuggets at Chase Center on Thursday, Dec. 10, 2026, after Curry led Golden State to a 120-119 win over the New Orleans Pelicans.",
+"Curry made nine 3-pointers in his first game back from an oblique injury. The Warriors are 12-10, while the Nuggets are 12-9.",
+"Tip-off is at 7 p.m. PT. The game will air on NBC Sports Bay Area and stream on NBA League Pass and Peacock. Radio coverage is available on 95.7 The Game San Francisco.",
+"Projected starters:",
+"Warriors: Stephen Curry, Brandin Podziemski, Yaxel Lendeborg, Gui Santos and Draymond Green.",
+"Nuggets: Jamal Murray, Christian Braun, Cameron Johnson, Aaron Gordon and Nikola Jokić.",
+"Jimmy Butler III and Moses Moody are out for Golden State, while Gary Payton II is questionable. Kristaps Porziņģis is also out and not with the team.",
+"Spencer Jones, DaRon Holmes II, Bryce Hopkins and Cam Whitmore are out for Denver."
+]
+},
+{
+"id": 1313,
+"date": "2026-12-10T19:07:04+00:00",
+"headline": "Rodri says he has not seen the published documents on Manchester City’s charges",
+"body": [
+"Rodri wrote on X: “No, honestly, I haven’t seen what was published. I’ve already shared my opinion on the matter.”",
+"“What we delivered over all those years was exceptional, and that’s all there is to it. That’s what we could control. We gave it everything we had, it was a great year for us.”"
+]
+},
+{
+"id": 1312,
+"date": "2026-12-10T18:50:07+00:00",
+"headline": "The Big Ten has two of the best teams in the country.",
+"body": [
+"A first-month assessment of every Big Ten team highlights the conference’s top takeaways, emerging stars and early concerns.",
+"The league has two elite teams, but its middle lacks the depth seen in previous seasons."
+]
+},
+{
+"id": 1311,
+"date": "2026-12-10T18:33:12+00:00",
+"headline": "Alex Pereira wants another heavyweight title shot after UFC 335",
+"body": [
+"Pereira said during UFC 335 media day that he expects to receive another opportunity at the heavyweight title if he defeats Sergei Pavlovich.",
+"The Brazilian dismissed the prospect of facing Josh Hokit next, saying his priority remains winning heavyweight gold and becoming the first three-division champion in UFC history."
+]
+},
+{
+"id": 1310,
+"date": "2026-12-10T18:14:02+00:00",
+"headline": "UFC 335 puts the BMF title’s identity on the line",
+"body": [
+"Charles Oliveira will defend the BMF title against Diego Lopes in Saturday’s main event in Las Vegas, while Alex Pereira makes his second and most critical appearance as a heavyweight against Sergei Pavlovich.",
+"The event follows Friday night’s long-awaited boxing clash between Tyson Fury and Anthony Joshua in Cardiff, Wales, with the promotional rivalry between Dana White and Eddie Hearn adding another layer to the weekend.",
+"One major question is whether the BMF title still fits its original purpose. If Oliveira uses takedowns and grappling to neutralize Lopes, as he did against Max Holloway, the fight could reignite the debate over whether the belt should continue to exist.",
+"The title was created around the idea of eliminating cautious point fighting and rewarding the sport’s toughest competitors. But the UFC’s growing focus on knockouts, spectacle and fighters with big personalities has made the BMF concept feel less relevant to some observers."
+]
+},
+{
+"id": 1309,
+"date": "2026-12-10T17:56:13+00:00",
+"headline": "David Montgomery will miss the rest of the season with a foot injury",
+"body": [
+"The second-year running back’s injury is another setback for the Houston Texans, who are 5-7 and trying to keep their slim playoff hopes alive.",
+"Woody Marks and Emari Demercado are expected to lead Houston’s backfield."
+]
+},
+{
+"id": 1308,
+"date": "2026-12-10T17:39:15+00:00",
+"headline": "KKR have ₹41.65 crore to rebuild their squad at the IPL 2027 auction.",
+"body": [
+"Kolkata Knight Riders will enter the December 16 auction with the second-largest purse among the franchises. The three-time champions have eight slots to fill, including three overseas spots.",
+"KKR need a new captain following Ajinkya Rahane’s retirement. The franchise has been searching for a settled leader since releasing Shreyas Iyer, who led them to the title in 2024.",
+"West Indies captain Shai Hope and former England captain Ben Stokes are among the possible options. Sunil Narine is the only experienced player in the existing squad with significant captaincy credentials.",
+"Top-order batting is another concern. In IPL 2026, KKR had the second-worst powerplay run rate, scoring at 8.91 runs per over. Their top order lost 23 wickets and played nearly 45 per cent dot balls.",
+"Pathum Nissanka could be an economical option after scoring 235 powerplay runs off 137 deliveries for Delhi Capitals at a strike rate of 171.53. Abishek Porel, released by Delhi Capitals, is another player KKR could consider."
+]
+},
+{
+"id": 1306,
+"date": "2026-12-10T17:21:55+00:00",
+"headline": "Jonathan Wheatley joins Aston Martin as team principal",
+"body": [
+"Aston Martin have signed Wheatley as their new team principal, with him starting in January."
+]
+},
+{
+"id": 1305,
+"date": "2026-12-10T17:03:28+00:00",
+"headline": "Dana White apologized to Barack Obama over a UFC fighter’s remarks about Michelle Obama.",
+"body": [
+"White revealed on the “It Is What It Is” podcast that he called the former president after Josh Hokit made insulting comments about Michelle Obama following his victory over Derek Lewis at the White House UFC event in June.",
+"Hokit declared: “Michelle Obama is a man.”",
+"White said he apologized to Obama, his wife and their children for the fighter’s remarks. He recalled that Obama was unhappy about the incident but handled the conversation with class.",
+"White also said he did not understand what prompted Hokit’s comments and stressed that the US presidency should be respected, regardless of who holds the office.",
+"Hokit, meanwhile, said last month that he would “never” regret his remarks, according to the Associated Press."
+]
+},
+{
+"id": 1304,
+"date": "2026-12-10T16:45:41+00:00",
+"headline": "Arsenal concede four first-half goals at home",
+"body": [
+"Arsenal have become the first English team in the history of major European competition to concede four goals in the first half of a home game."
+]
+},
+{
+"id": 1303,
+"date": "2026-12-10T15:01:55+00:00",
+"headline": "Tommy DeVito has the Patriots rolling — but the Vikings' defense presents a major test.",
+"body": [
+"The New England Patriots have won both of Tommy DeVito's first two starts, improving to 7-5 and strengthening their position in the AFC wild-card race. Meanwhile, Drake Maye could return late in the regular season or at the start of the playoffs after fracturing his right fibula in Week 10.",
+"The next challenge is a tough one: New England hosts the 9-3 Minnesota Vikings on Thursday night. Minnesota boasts one of the NFL's strongest defenses, ranking third in defensive DVOA, second in EPA allowed per play, and second in both yards and points allowed.",
+"DeVito has impressed in Maye's absence, throwing for 453 yards with a 76.6% completion rate, four touchdowns and one interception across two starts. Another strong performance against Minnesota would make his unexpected run one of the season's biggest stories.",
+"The Vikings are also chasing the NFC North title. They trail the Bears by one game and are tied with the Lions for second place, making Thursday's matchup important for both teams. However, the Patriots arguably have more at stake in the AFC wild-card race.",
+"Key player: Justin Jefferson",
+"The Vikings receiver exploded for 219 yards on 13 catches against the Panthers last week. It was his first 100-yard game of the season and his first outing with more than 101 yards since Oct. 5, 2025.",
+"With Kirk Cousins settling in at quarterback, Jefferson could be poised for a strong finish to the season."
+]
+},
+{
+"id": 1301,
+"date": "2026-12-10T14:41:34+00:00",
+"headline": "Rodri admits he still checks Manchester City’s fixtures out of habit.",
+"body": [
+"Rodri spoke about the strange feeling of facing Manchester City in the UCL:",
+"“Sometimes when I want to check the fixture list, I find myself looking at Manchester City’s schedule out of habit.”"
+]
+},
+{
+"id": 1300,
+"date": "2026-12-10T14:22:43+00:00",
+"headline": "Notre Dame ends UConn’s 611-game streak in a top-10 thriller",
+"body": [
+"No. 9/10 Notre Dame defeated No. 6 UConn 74-70 in the Jimmy V Classic, improving to 10-0 for the first time since the 2013-14 season.",
+"Hannah Hidalgo led the Fighting Irish with 25 points, nine rebounds and five steals. Jenica Lewis added 22 points, while Leah Macy had 11 points and eight rebounds.",
+"UConn led 40-29 at halftime, but Notre Dame rallied to take a 61-57 lead after three quarters. The Irish then went 7-of-7 from three-point range in a 32-17 fourth quarter.",
+"The victory ended UConn’s 611-game winning streak when leading by at least 10 points, the longest active streak in Division I. Notre Dame shot 55% from three-point range and 48.2% overall."
+]
+},
+{
+"id": 1299,
+"date": "2026-12-10T14:04:26+00:00",
+"headline": "Cody Garbrandt will fight for the last time at UFC Cleveland.",
+"body": [
+"The former UFC bantamweight champion will face Carlos Vera on 13 February 2027. The 35-year-old will bid farewell to the Octagon in his home state of Ohio.",
+"Garbrandt won the bantamweight title more than a decade ago by defeating Dominick Cruz."
+]
+},
+{
+"id": 1298,
+"date": "2026-12-10T13:44:34+00:00",
+"headline": "East Lawrence girls open the season 8-0",
+"body": [
+"A young East Lawrence team is off to an undefeated start, with seventh grader Harley Lee and sophomore Kennedy Kilpatrick helping senior leader Macey Austin guide the Eagles.",
+"East Lawrence recently defeated West Morgan 61-49. Austin scored 26 points, Lee added 16, Kilpatrick had nine and Harper Victory scored seven.",
+"Austin leads the team with 25 points per game, followed by Lee with 16 and Kilpatrick with 10. The Eagles have outscored their opponents by 163 points.",
+"Underclassmen make up the entire starting five except for Austin, along with most of the bench. First-year coach Lamaric “Tezzy” Owens said the players have embraced the team’s approach and are playing for one another.",
+"East Lawrence has not won a postseason game since 2020 and has not reached the regional tournament in a decade."
+]
+},
+{
+"id": 1297,
+"date": "2026-12-10T13:26:43+00:00",
+"headline": "Messi says he is starting to think about the end of his career.",
+"body": [
+"In an interview with ESPN, Lionel Messi said he has recently struggled to find the desire to keep going. At 39, he described the past year as difficult, with disappointment on the pitch and personal grief off it.",
+"Messi said he plans to play for Inter Miami during MLS’s 2027 “Sprint Season,” a 14-game regular season beginning on Feb. 19. He called it an important half-year, with a chance to compete for two titles.",
+"Inter Miami finished second in the East but lost in the first round of the playoffs to Columbus Crew. Messi did not score in either game. The club also fell short in the CONCACAF Champions Cup and Leagues Cup."
+]
+},
+{
+"id": 1296,
+"date": "2026-12-10T13:00:56+00:00",
+"headline": "Liverpool’s expensive squad is exposing a major weakness: a lack of depth is undermining Andoni Iraola’s rotation plans.",
+"body": [
+"Kostas Tsimikas has become a regular in Liverpool’s midweek line-ups, but his recent performances have highlighted a bigger problem. Liverpool have conceded 13 goals across his last six starts, although Milos Kerkez also struggled after replacing him against Porto.",
+"The bigger concern is the lack of reliable alternatives across the squad. Iraola is struggling to rotate without weakening the team, particularly after Liverpool invested heavily in a handful of expensive players.",
+"Florian Wirtz is beginning to justify his price tag, opening the scoring against Porto. However, questions remain over the decision to spend an initial £106m, potentially rising to £123m, on Bradley Barcola rather than distributing that budget across several positions.",
+"Alexander Isak, another £125m signing, has also raised concerns about squad planning. After starting six consecutive matches, the Swedish striker needed a rest against Porto, but his replacement options were limited.",
+"Liverpool have also dealt with injuries to Hugo Ekitike and Cody Gakpo. The latter's ability to play as a centre-forward makes the club's decision to consider selling him in August look particularly questionable.",
+"Against Porto, Lewis Koumas led the attack but offered little beyond his work rate. He has scored just once in 20 appearances this season, six of them starts.",
+"Liverpool are now facing a worrying situation in several positions: one more injury could leave them with serious problems."
+]
+},
 {
 "id": 1287,
 "date": "2026-12-10T11:18:42+00:00",
@@ -9973,498 +10527,6 @@
 "headline": "Panthers–Vikings: the key NFL Week 13 betting preview",
 "body": [
 "Here are the odds, picks, prediction, spread and best bets for the matchup."
-]
-},
-{
-"id": 995,
-"date": "2026-12-07T09:49:32+00:00",
-"headline": "Tyson Fury and Anthony Joshua will finally meet in the ring this weekend.",
-"body": [
-"The former world heavyweight champions will fight at Cardiff’s 80,000-capacity Principality Stadium. The scheduled 12-round bout will be streamed live globally on Netflix, with no additional charge for subscribers.",
-"The main card starts Friday at 11 p.m. local time (6 p.m. ET). The fighters are expected to make their ring walk at roughly 1 a.m. Saturday (8 p.m. ET Friday), with the fight due to start 30 minutes later.",
-"The WBA “super” heavyweight belt is on the line. The winner will become a three-time world champion.",
-"Fury (36-2-1, 25 KOs) is the favorite at -170 in U.S. odds. Joshua (30-4, 27 KOs) is +140, while a draw is +1600."
-]
-},
-{
-"id": 994,
-"date": "2026-12-07T09:32:40+00:00",
-"headline": "Vladyslav Sirenko reveals scars from Charles Martin’s bite",
-"body": [
-"Sirenko reacted: “Goodness me, WOW!”",
-"He reflected on the shock of being bitten by Martin and showed the scars from the incident."
-]
-},
-{
-"id": 993,
-"date": "2026-12-07T09:15:59+00:00",
-"headline": "Duke is surging while UConn and Louisville are set to plunge.",
-"body": [
-"The men’s college basketball rankings are headed for a shakeup after four of the top seven teams in the USA TODAY Sports Coaches Poll lost this week.",
-"Houston is expected to remain No. 1, while Illinois is positioned to rise to No. 2 after beating UConn 90-68. The Illini have won all eight of their games by at least 20 points.",
-"Duke climbed from No. 13 to No. 6 in the projection after defeating Florida on the road. Cayden Boozer is enjoying a breakout season for the Blue Devils.",
-"Louisville faces a steep drop after consecutive losses to Texas and Michigan. Connecticut is also set for a significant fall after its blowout defeat to Illinois.",
-"Projected top 10:",
-"1. Houston (10-0)",
-"2. Illinois (8-1)",
-"3. Texas (9-0)",
-"4. Michigan State (8-1)",
-"5. Kansas (9-1)",
-"6. Duke (7-2)",
-"7. Florida (8-2)"
-]
-},
-{
-"id": 991,
-"date": "2026-12-07T08:59:09+00:00",
-"headline": "Mairon Santos ended Akbar Abdullaev’s unbeaten streak with a second-round head kick.",
-"body": [
-"Santos knocked out Abdullaev 44 seconds into the second round at UFC Saudi Arabia, handing him his first professional defeat.",
-"Santos used movement and observation in the opening round to set up the finishing strike."
-]
-},
-{
-"id": 990,
-"date": "2026-12-07T08:42:17+00:00",
-"headline": "Shedeur Sanders led the Browns to a 27-10 win—and a seventh victory this season.",
-"body": [
-"Starting in place of Deshaun Watson on Sunday, Sanders threw two touchdowns and completed 14 passes. He also had a 27-yard scramble, capped with a high-stepping nod to his father, Deion.",
-"Cleveland’s defense sacked Joe Burrow five times. Sanders became the first Browns player to record at least 200 passing yards and 70 rushing yards in a game since Otto Graham in the 1950 NFL Championship Game, according to CBS Sports Research.",
-"The Browns have a 53% chance of reaching the playoffs, according to NFL Next Gen Stats. Watson is likely to be released before March 2027, but whether Sanders can be Cleveland’s long-term answer remains to be seen."
-]
-},
-{
-"id": 989,
-"date": "2026-12-07T08:25:41+00:00",
-"headline": "Vikings urged to pursue J.K. Dobbins as a running back insurance option ahead of the playoffs.",
-"body": [
-"Minnesota could look to strengthen its running game by signing free-agent running back J.K. Dobbins, who was released by the Denver Broncos on Dec. 2.",
-"Tom Pelissero of The Ringer and Netflix reported on Dec. 5 that Dobbins had received multiple offers and could sign as soon as Dec. 7.",
-"SKOR North analyst Thor Nystrom believes the Vikings should consider bringing him in to provide depth behind Aaron Jones Sr. and Jordan Mason. He warned that an injury to either player could leave Minnesota dangerously short of reliable running backs.",
-"Nystrom also stressed the importance of finding a capable third running back for the stretch run and potential playoffs, even if that player receives only six or seven touches per game.",
-"Before his release, Dobbins recorded 99 carries for 324 yards and three touchdowns in 10 games with Denver.",
-"Meanwhile, Vikings safety Josh Metellus praised Kirk Cousins during a Dec. 3 appearance on The Rich Eisen Show, describing the quarterback as professional, energetic and a positive presence in the locker room."
-]
-},
-{
-"id": 987,
-"date": "2026-12-07T08:09:03+00:00",
-"headline": "Dubai Capitals survive a late Hetmyer blitz to stun the defending champions",
-"body": [
-"Dubai Capitals kept their ILT20 Season 5 campaign alive with a hard-fought four-run victory over Desert Vipers at Dubai International Stadium on Sunday.",
-"The result lifted the Capitals to fourth place with six points from six matches and secured Gulf Giants’ qualification for the playoffs alongside MI Emirates.",
-"After slipping to 76/5, Rovman Powell and Hassan Khan rebuilt the innings with a crucial 78-run partnership. Powell top-scored with 41 off 29 balls, while Hassan finished unbeaten on 34 from 24 as the Capitals posted 154/6.",
-"The Vipers struggled to 109/7 before Shimron Hetmyer launched a stunning counterattack, scoring 45 off 26 balls."
-]
-},
-{
-"id": 986,
-"date": "2026-12-07T07:52:14+00:00",
-"headline": "Bears tipped to edge the Jaguars in a Week 13 thriller!",
-"body": [
-"Pete Prisco has revealed his full slate of Week 13 NFL predictions, including a narrow Bears victory over the Jaguars, a close win for the Commanders against the Titans, and the Steelers edging the Texans."
-]
-},
-{
-"id": 985,
-"date": "2026-12-07T07:35:20+00:00",
-"headline": "Cruz Azul beat Toluca 2-0 to reach the Apertura 2026 Liga MX final!",
-"body": [
-"Cruz Azul overturned a one-goal deficit to book their place in the final and keep their hopes of winning back-to-back titles alive.",
-"Jose Paradela and Gabriel Fernandez scored as Cruz Azul secured the victory at Banorte Stadium. Goalkeeper Andres Gudiño also made several important saves to keep Toluca at bay.",
-"Toluca were without 9 players who had already traveled to Qatar for their midweek Derby de las Americas clash against Palmeiras.",
-"Cruz Azul will face either Chivas or Monterrey in the final. They will host the first leg if Chivas qualify, or the second leg if Monterrey advance."
-]
-},
-{
-"id": 984,
-"date": "2026-12-07T07:18:29+00:00",
-"headline": "A 958-page decision details £830.69m in Manchester City sponsorship income",
-"body": [
-"Fabrizio Romano wrote on X that the Independent Commission’s decision found the income had been incorrectly classified and should have been recorded as owner contributions."
-]
-},
-{
-"id": 983,
-"date": "2026-12-07T07:01:32+00:00",
-"headline": "Juventus beat Udinese 4-0, who failed to manage a shot on target.",
-"body": [
-"After last weekend’s 3-0 defeat to Como, Juventus bounced back with a commanding Serie A win at the Allianz Stadium. Francisco Conceição’s cross led to Christian Kabasele’s own goal in the 17th minute. After the break, Conceição set up Nick Woltemade, Kerim Alajbegovic curled in a third and substitute Jeremie Boga added a solo goal.",
-"Luciano Spalletti said Juventus finally looked like “a football team” and praised the side’s control and compactness. The win gave Juventus consecutive four-goal home victories and lifted them to seventh with 24 points.",
-"Juventus host Monza on December 14, then visit Roma five days later."
-]
-},
-{
-"id": 982,
-"date": "2026-12-07T06:44:58+00:00",
-"headline": "One head kick ended it in 44 seconds.",
-"body": [
-"Mairon Santos knocked out Akbar Abdullaev in the second round of their featherweight fight."
-]
-},
-{
-"id": 981,
-"date": "2026-12-07T06:28:12+00:00",
-"headline": "“I’m not going to miss this car at all,” Max Verstappen said after the final F1 race of the season.",
-"body": [
-"Verstappen said he had asked Red Bull to excuse him from postseason testing of the RB22, adding: “I’m not touching this car ever again. Maybe only to clean it.”",
-"F1 drivers widely disliked the 2026 regulations because of software issues and the reliance on electrical battery power. Techniques such as lifting off in fast corners to harvest energy and “super-clipping” at the end of straights often compromised natural driving.",
-"“It kills a lot of natural driving,” Verstappen said. Lando Norris was more direct: “I hate batteries. So, simple as that.”",
-"For 2027, the FIA says the power split will shift to 58% engine and 42% battery, followed by a 60%-40% split in 2028. A larger move back toward traditional V8 engines with less hybrid power is expected for 2030."
-]
-},
-{
-"id": 980,
-"date": "2026-12-07T06:11:05+00:00",
-"headline": "Northern State scores a season-high 93 points in a 14-point win",
-"body": [
-"The Wolves defeated the University of Mary 93-79 on Saturday to earn their first NSIC victory of the season. Northern State led 49-29 at halftime and improved to 4-4 overall and 1-2 in conference play, while UMary fell to 2-6 and 1-2.",
-"Six Northern players scored in double figures. Nic Book led the way with 20 points, five blocks and three assists, while Marshawn Smith added 16 points and three assists. Tobi Obiora posted 15 points and 10 rebounds for his third double-double of the season.",
-"Mason Witt scored a career-high 14 points off the bench. Joshua Book and Avery Christensen added 13 points apiece, with Joshua Book dishing out a team-high seven assists.",
-"Northern State shot 57.8% from the floor and 40.0% from three-point range. The Wolves outrebounded UMary 45-36, recorded 27 assists, made 12 three-pointers and held the Marauders to 36.8% shooting.",
-"Northern State visits Minnesota Duluth next Thursday at 5:30 p.m. before facing Bemidji State on Saturday at 1:30 p.m."
-]
-},
-{
-"id": 978,
-"date": "2026-12-07T05:53:54+00:00",
-"headline": "The Dolphins were crushed 41-10 by the Broncos.",
-"body": [
-"Miami head coach Jeff Hafley focused on the team's long-term development after the defeat, highlighting the young squad's need to learn from difficult experiences.",
-"“You teach. It’s a young team that’s got to learn… you got to take these hard experiences, and you need to learn from them so they can help you down the road,” Hafley said.",
-"The Dolphins conceded points in all four quarters, managing only a field goal in the first and a consolation touchdown in the fourth.",
-"Kyle McCord, starting in place of the injured Malik Willis, completed 15 of 25 passes for 162 yards and a touchdown. Ollie Gordon led Miami's rushing attack with 32 yards on seven carries, while Caleb Douglas caught four passes for 70 yards. Chris Bell scored on a 33-yard touchdown reception.",
-"Miami will host the Chicago Bears in Week 14 on Dec. 13 at 1 p.m. ET."
-]
-},
-{
-"id": 977,
-"date": "2026-12-07T05:37:00+00:00",
-"headline": "Daniel Dubois expects the Fury-Joshua winner to come after him.",
-"body": [
-"Dubois says the winner of Friday’s clash between Tyson Fury and Anthony Joshua in Cardiff will be “gunning for him”."
-]
-},
-{
-"id": 976,
-"date": "2026-12-07T05:20:28+00:00",
-"headline": "Jameson Williams finished Week 13 with just 28 receiving yards.",
-"body": [
-"The Detroit Lions receiver caught one of two targets against the Atlanta Falcons and lost four yards on his only carry. An apparent arm injury sidelined him for part of the first quarter and may have contributed to the quiet performance, according to USA TODAY.",
-"Williams has WR1 upside but remains highly unpredictable. He’s projected as a volatile WR3 in Week 14 against the Tennessee Titans, whose pass defense the article describes as weak."
-]
-},
-{
-"id": 975,
-"date": "2026-12-07T05:03:54+00:00",
-"headline": "Arteta says Arsenal have lost just once since August.",
-"body": [
-"The Arsenal manager hit back at critics: “We have lost ONE GAME since August and we are in the middle of December. Tell me a team in Europe that has done that.”",
-"“If somebody else thinks differently, PUT THE BOOTS ON AND GO THERE.”"
-]
-},
-{
-"id": 974,
-"date": "2026-12-07T04:47:16+00:00",
-"headline": "Chivas are two matches away from their 13th league title.",
-"body": [
-"After defeating Monterrey in the Apertura 2026 semifinals, Guadalajara will face Cruz Azul in the Grand Final — a rematch of the 1986–87 title series.",
-"Chivas won that final almost 40 years ago. Cruz Azul took a 2–1 lead at Estadio Azteca, but Guadalajara responded with a 3–0 victory at Estadio Jalisco. Fernando Quirarte equalized the aggregate score in the 29th minute before Eduardo de la Torre scored twice after halftime to seal a 4–2 aggregate triumph.",
-"Coached by Alberto Guerra, Chivas ended a 17-year wait for the league title and claimed their ninth championship. Now, Gabriel Milito’s side will try to repeat that success against the same opponent and add a 13th star to the red-and-white crest."
-]
-},
-{
-"id": 973,
-"date": "2026-12-07T04:30:30+00:00",
-"headline": "Ian Machado Garry stops Yaroslav Amosov with a fourth-round body-kick TKO",
-"body": [
-"Garry earned a major welterweight win at UFC Saudi Arabia after a competitive fight in which he managed Amosov’s wrestling threat.",
-"A body kick hurt Amosov in the fourth round, leading to follow-up punches and a referee stoppage."
-]
-},
-{
-"id": 972,
-"date": "2026-12-07T04:13:09+00:00",
-"headline": "Minnesota won again without three of its key players.",
-"body": [
-"The Timberwolves beat the Clippers for the second time in two games, overcoming another late chance from Los Angeles. Minnesota had already erased a 23-point halftime deficit to win 124-122 on Wednesday.",
-"This time, Jaden McDaniels joined LaMelo Ball and Anthony Edwards on the sideline. Minnesota used a frantic late sequence to take the lead, while Brook Lopez missed a potential game-winning 3-pointer at the buzzer.",
-"The victory was Minnesota’s fourth straight and seventh in its last eight games, improving the Timberwolves to 18-6. Edwards remains without a firm return timeline after arthroscopic knee surgery, while McDaniels was a late scratch because of an illness."
-]
-},
-{
-"id": 971,
-"date": "2026-12-07T03:55:44+00:00",
-"headline": "Troy Aikman is leaving ESPN after the upcoming Super Bowl.",
-"body": [
-"CAA sports co-head Michael Levine confirmed that Aikman will not return to ESPN after the season. His longtime broadcast partner, Joe Buck, signed a six-year extension with the network in September, while Aikman did not reach a new deal.",
-"Former SportsCenter host Linda Cohn suggested two potential destinations for the Hall of Fame broadcaster: Prime Video and NBC’s Sunday Night Football.",
-"Cohn called Aikman “the best NFL game analyst we have in the business” and said Amazon could be a fit because Al Michaels is 82 and Kirk Herbstreit has a heavy workload covering both the NFL and college football. Amazon was also reportedly interested in Aikman in 2022.",
-"Cohn also highlighted Sunday Night Football, where Mike Tirico works with Cris Collinsworth. Aikman previously worked alongside Collinsworth at Fox, with Buck handling play-by-play."
-]
-},
-{
-"id": 970,
-"date": "2026-12-07T03:38:45+00:00",
-"headline": "Pat Bryant erupted for 115 yards and two touchdowns against Miami.",
-"body": [
-"The Denver Broncos wide receiver caught all eight of his targets in the Week 13 win over the Dolphins.",
-"Before Sunday, Bryant had not recorded more than four catches or 56 receiving yards in any game this season. His breakout performance could be an outlier against a struggling opponent, but he deserves consideration as a WR4 when the Broncos face the Jets in Week 14."
-]
-},
-{
-"id": 969,
-"date": "2026-12-07T03:22:02+00:00",
-"headline": "Jayson Tatum breaks out of his shooting slump as the NBA Cup reaches the semifinals.",
-"body": [
-"The NBA Cup resumes on Tuesday night, with the Wemby-Flagg duel living up to expectations."
-]
-},
-{
-"id": 968,
-"date": "2026-12-07T03:05:01+00:00",
-"headline": "Atlético Madrid conceded six at home—and Diego Simeone said his team had never been so disorganised.",
-"body": [
-"After Atlético’s 5-6 defeat to Real Betis in La Liga, Simeone said his side started well but lost its organisation in the second half, allowing Betis to punish almost every opportunity.",
-"Atlético fought back from 4-2 down to lead 5-4, but couldn’t hold on. Simeone said the match was fantastic for spectators, “though not so much for those of us out there on the pitch.”"
-]
-},
-{
-"id": 967,
-"date": "2026-12-07T02:48:20+00:00",
-"headline": "Joaquin Niemann wins the Australian Open after a dramatic finish",
-"body": [
-"Niemann completed a winning DP World Tour comeback at the Capital.com Australian Open.",
-"After losing a big lead, he recovered to claim victory in a playoff."
-]
-},
-{
-"id": 966,
-"date": "2026-12-07T02:31:03+00:00",
-"headline": "Buffalo went for the touchdown—and Josh Allen was stopped again.",
-"body": [
-"With the Patriots leading 26-24 and the Bills at the New England 1-yard line, Buffalo faced fourth-and-goal late in the fourth quarter. They chose to go for it instead of kicking a field goal, but New England stuffed Allen on the sneak.",
-"The Patriots still had to escape trouble. Tommy DeVito hit Mack Hollins for 13 yards, then Rhamondre Stevenson broke off a 52-yard run to seal the win. New England has now swept Buffalo and revived its playoff chances with DeVito at quarterback.",
-"The decision has reignited the debate over analytics and when teams should go for it. Cincinnati’s more conservative choice against Cleveland offered another point of comparison."
-]
-},
-{
-"id": 965,
-"date": "2026-12-07T02:14:30+00:00",
-"headline": "Arsenal’s last five matches have all ended in draws.",
-"body": [
-"They drew 1-1 with Tottenham, Brentford and Borussia Dortmund, and 2-2 with Manchester City and Newcastle United."
-]
-},
-{
-"id": 964,
-"date": "2026-12-07T01:57:58+00:00",
-"headline": "Dusty Baker and Bruce Bochy are headed to Cooperstown.",
-"body": [
-"The Era Committee elected the two managers to the Baseball Hall of Fame. Baker ranks eighth all-time in managerial wins, while Bochy is one of just six managers with four World Series championships."
-]
-},
-{
-"id": 963,
-"date": "2026-12-07T01:41:27+00:00",
-"headline": "Pochettino refuses to revisit the past",
-"body": [
-"Mauricio Pochettino said: “It is not my responsibility to talk about things that happened in the past BEFORE I was here”."
-]
-},
-{
-"id": 962,
-"date": "2026-12-07T01:24:26+00:00",
-"headline": "The Panthers are 0-7 under Dave Canales when entering a game with a winning record.",
-"body": [
-"Carolina’s three-game winning streak ended with a 30-17 loss to the Minnesota Vikings, dropping the reigning NFC South champions back to .500 instead of improving to 7-5.",
-"Asked why the team keeps taking one step forward and one step back, Canales admitted he didn’t have a great answer.",
-"“I don’t know that,” he said. “I don’t have a great answer for that, other than we gotta attack every week and every game like it’s the biggest one we have. And we can’t have lulls in energy and execution.”",
-"The Panthers enter Week 14 with a two-game lead in the division and will face the 3-9 New Orleans Saints."
-]
-},
-{
-"id": 961,
-"date": "2026-12-07T01:07:41+00:00",
-"headline": "Ian Machado Garry stops Yaroslav Amosov in round four",
-"body": [
-"A body kick followed by punches ended the welterweight contest at 3:48 of the fourth round."
-]
-},
-{
-"id": 960,
-"date": "2026-12-07T00:50:53+00:00",
-"headline": "Patriots stop Josh Allen at the 1-yard line to beat the Bills 26-24.",
-"body": [
-"New England held Allen to no gain on back-to-back quarterback sneaks late in the game. A review found no evidence he had crossed the goal line, and the Patriots took over with 7:13 to play.",
-"Tommy DeVito then threw for 265 yards and two scores, helping the Patriots earn their second straight win and sweep the Bills for the first time since 2019. Rhamondre Stevenson added a 52-yard run to help run out the clock.",
-"The Bills’ seven-game winning streak ended. Allen threw an interception for the sixth straight game."
-]
-},
-{
-"id": 959,
-"date": "2026-12-07T00:34:18+00:00",
-"headline": "Latrell Davis leads San Diego State past UNLV, 87-62.",
-"body": [
-"Davis scored 23 points and had three steals as the Aztecs improved to 7-2. Tae Simmons added 18 points and five rebounds, while Jeremiah Cherry had 13 points and eight rebounds.",
-"Tyler Harris led UNLV with 14 points and nine rebounds. The Rebels also got 12 points from Cam Miles and 11 points, nine rebounds and five blocks from Tyrin Jones.",
-"San Diego State led 39-27 at halftime, then used a 13-1 run in the second half to stretch a 17-point lead to 29."
-]
-},
-{
-"id": 958,
-"date": "2026-12-07T00:17:25+00:00",
-"headline": "Jeff Corr sealed his second Riviera Open title with birdies on the final two holes.",
-"body": [
-"The 47-year-old finished with a 36-hole total of 130 (66-64), one stroke ahead of Mickey DeMorat and Michael Balcar. Corr won $12,000; the runners-up each earned $6,000.",
-"Corr chipped close for a birdie on the par-5 17th, then sank a putt of about 16 feet on the 18th. It was his second win at the 66th Riviera Open, five years after his first.",
-"Former two-time PGA Tour winner Matt Every tied for eighth at 8-under 134. Ken Staton won the senior division at 4-under-138."
-]
-},
-{
-"id": 956,
-"date": "2026-12-07T00:00:47+00:00",
-"headline": "Manchester City’s appeal decision is expected in early 2027.",
-"body": [
-"David Ornstein reports that a decision on the club’s appeal is expected early next year."
-]
-},
-{
-"id": 955,
-"date": "2026-12-06T23:44:10+00:00",
-"headline": "Houston is favored by less than a field goal on the road.",
-"body": [
-"For Sunday Night Football, Brinson’s NFL Week 13 picks focus on a potentially low-scoring AFC wild-card clash, with player props on Dalton Schultz, Germie Bernard and Nico Collins."
-]
-},
-{
-"id": 954,
-"date": "2026-12-06T23:27:32+00:00",
-"headline": "Hansi Flick praises Alejandro Balde’s training",
-"body": [
-"Fabrizio Romano reported on X that Hansi Flick said: “Let me mention again Alejandro Balde; he has been training very well”.",
-"“He has been very good, very professional. It's good to see”."
-]
-},
-{
-"id": 953,
-"date": "2026-12-06T23:10:30+00:00",
-"headline": "Air Force pulls away from Navy for an 88-74 win",
-"body": [
-"Kam Sanders scored 20 points and added six assists, while Caleb Walker posted a double-double with 19 points and 13 rebounds as Air Force defeated Navy on Sunday.",
-"Ethan Greenberg hit five 3-pointers and scored 17 points for the Falcons (6-4). David Burnett led Navy (6-6) with 23 points and nine rebounds.",
-"Air Force led 46-33 at halftime and used an 8-0 run in the second half to turn a 17-point advantage into a 25-point lead.",
-"Air Force visits Austin Peay on Thursday. Navy travels to West Florida on Sunday."
-]
-},
-{
-"id": 952,
-"date": "2026-12-06T22:53:47+00:00",
-"headline": "Roman Kopylov defeats Israel Adesanya by unanimous decision",
-"body": [
-"Kopylov accepted the UFC main event in Saudi Arabia on short notice and won after five rounds.",
-"The judges scored the fight 49-46, 48-47 and 48-47 in his favour."
-]
-},
-{
-"id": 951,
-"date": "2026-12-06T22:36:51+00:00",
-"headline": "Patriots lead Bills 14 : 7 in Week 13",
-"body": [
-"New England is trying to sweep Buffalo for the first time since 2019 after beating the Bills 29-26 in their first meeting.",
-"Tommy DeVito has thrown a touchdown pass to Eli Raridon, while Josh Allen answered with a 61-yard touchdown to Khalil Shakir. Romeo Doubs has also made an impact after returning from injured reserve, catching a 29-yard pass from DeVito.",
-"New England entered the game 6-5, while Buffalo was 10-1 in the AFC East."
-]
-},
-{
-"id": 950,
-"date": "2026-12-06T22:19:49+00:00",
-"headline": "Titans activate guard Fernando Carmona Jr. ahead of Commanders clash",
-"body": [
-"Tennessee placed wide receiver Chimere Dike on injured reserve with a shoulder injury requiring season-ending surgery.",
-"The Titans activated Carmona from injured reserve, making the rookie guard available for Sunday’s matchup with Washington. He had been sidelined since suffering an ankle injury against the New York Giants in Week 3 and undergoing surgery the following week.",
-"Tennessee also signed defensive back Erick Hallett to the 53-man roster from the practice squad for the second time in 2026. Defensive tackle Timmy Horne was waived to make room and could return to the practice squad if he clears waivers.",
-"Carmona and Hallett will be available to head coach Robert Saleh at Nissan Stadium."
-]
-},
-{
-"id": 949,
-"date": "2026-12-06T22:03:12+00:00",
-"headline": "Patriots and Bills are tied 7-7 in a game that could give New England its first sweep of Buffalo since the Tom Brady era.",
-"body": [
-"Drake Maye remains out with a fractured fibula, so Tommy DeVito is starting for the Patriots. Romeo Doubs is expected to return after missing five games with a shoulder injury.",
-"Josh Allen threw a 61-yard touchdown pass to Khalil Shakir, while DeVito connected with Eli Raridon for a 1-yard touchdown. Eli Raridon also made a 60-yard catch to set up New England's score."
-]
-},
-{
-"id": 948,
-"date": "2026-12-06T21:46:27+00:00",
-"headline": "Will Wade suspended for LSU’s first three games under an SEC agreement",
-"body": [
-"LSU coach Will Wade confirmed that he will serve a three-game suspension following an agreement with the SEC related to the RJ Luis Jr. controversy.",
-"Wade will not coach against Louisiana or in LSU’s first two SEC games."
-]
-},
-{
-"id": 947,
-"date": "2026-12-06T21:29:47+00:00",
-"headline": "Jalen Green cleared for Pelicans debut",
-"body": [
-"The Pelicans have upgraded Jalen Green, who was dealing with an illness, and Herb Jones, who has right knee tendinitis, to available for Monday’s game against Golden State.",
-"Bennedict Mathurin is questionable with left plantar fasciitis, while Karlo Matkovic is probable with left Achilles soreness."
-]
-},
-{
-"id": 946,
-"date": "2026-12-06T21:13:02+00:00",
-"headline": "Thiago equalises with an 88th-minute tap-in",
-"body": [
-"A mistake by Guehi and Dias gifted Thiago the chance to level the match late on."
-]
-},
-{
-"id": 944,
-"date": "2026-12-06T20:56:17+00:00",
-"headline": "Borussia Dortmund: “Violence has no place” at the Revierderby",
-"body": [
-"Borussia Dortmund condemned the violent clashes surrounding the match, saying every fan must be able to attend without fearing for their physical safety, regardless of the club colours they wear.",
-"“The Revierderby thrives on its unique sporting rivalry, its emotions and the passion of both clubs’ fans. Violence has no place in it,” said Carsten Cramer, Chairman of the Management Board of Borussia Dortmund.",
-"The club will review the incidents with the relevant security authorities and, based on verified findings, consider or take action against those responsible."
-]
-},
-{
-"id": 943,
-"date": "2026-12-06T20:39:32+00:00",
-"headline": "Enzo Maresca says the project is moving in the right direction",
-"body": [
-"Enzo Maresca told Sky Sports: “Overall I think we're going in the right direction. It's not about Arsenal or about different teams, it's about us!”",
-"“We need to improve, we need to grow as a team. I think we are showing that, and this is the most important thing.”"
-]
-},
-{
-"id": 942,
-"date": "2026-12-06T20:22:50+00:00",
-"headline": "Carson Schwesinger played through a bloodied face against Cincinnati",
-"body": [
-"The Browns linebacker was left with blood covering his face after taking a nick while defending a pass intended for Bengals wide receiver Andrei Iosivas.",
-"The reigning Defensive Rookie of the Year did not miss a defensive snap, continuing a streak that has lasted all season.",
-"The second-year UCLA product has become a key part of Cleveland’s defense, already doubling his sack total from last year while making an impact with his tackling, pursuit and explosiveness."
-]
-},
-{
-"id": 941,
-"date": "2026-12-06T20:06:04+00:00",
-"headline": "Roman Kopylov stunned former champion Israel Adesanya in the UFC Saudi Arabia main event.",
-"body": [
-"Kopylov won by unanimous decision in the biggest victory of his UFC career. He accepted the five-round bout on just three days’ notice and outworked Adesanya with effective counters throughout the fight."
-]
-},
-{
-"id": 940,
-"date": "2026-12-06T19:49:06+00:00",
-"headline": "The 2026-27 college football bowl schedule arrives Sunday",
-"body": [
-"The full schedule will include game dates, locations, kickoff times and TV channels."
 ]
 }
 ],
