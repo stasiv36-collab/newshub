@@ -1,0 +1,9 @@
+.post .table-wrap { overflow-x: auto; margin: 1.25rem 0; }
+.post table { width: 100%; border-collapse: collapse; }
+.post caption { text-align: left; font-weight: 700; padding-bottom: .5rem; }
+.post th, .post td { border-bottom: 1px solid #66708566; text-align: left; padding: .55rem; }
+.post form { margin: 1rem 0; border: 1px solid #66708566; border-radius: .75rem; padding: 1rem; }
+.post form label { display: grid; gap: .3rem; padding-bottom: .7rem; }
+.post form input, .post form select { font: inherit; max-width: 100%; padding: .4rem; }
+.post form output { display: block; font-weight: 700; padding-top: .5rem; }
+.post .result-inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .4rem 1rem; }

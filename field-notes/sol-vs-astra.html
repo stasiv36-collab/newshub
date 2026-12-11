@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPT-6.2 Sol vs. Astra: what does an upgrade cost?</title>
+<meta name="description" content="The two models list the same context window. At the standard short-context rates below, Astra costs four times as much for the same number of input and output tokens.">
+<meta name="theme-color" content="#101828">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<link rel="canonical" href="https://stasiv36-collab.github.io/newshub/field-notes/sol-vs-astra.html">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="News Hub" href="https://stasiv36-collab.github.io/newshub/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="News Hub">
+<meta property="og:title" content="GPT-6.2 Sol vs. Astra: what does an upgrade cost?">
+<meta property="og:description" content="The two models list the same context window. At the standard short-context rates below, Astra costs four times as much for the same number of input and output tokens.">
+<meta property="og:url" content="https://stasiv36-collab.github.io/newshub/field-notes/sol-vs-astra.html">
+<meta property="og:image" content="https://stasiv36-collab.github.io/newshub/img/ai_tech.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="GPT-6.2 Sol vs. Astra: what does an upgrade cost?">
+<meta name="twitter:description" content="The two models list the same context window. At the standard short-context rates below, Astra costs four times as much for the same number of input and output tokens.">
+<meta name="twitter:image" content="https://stasiv36-collab.github.io/newshub/img/ai_tech.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="pilot.css">
+</head>
+<body>
+<main>
+<a class="top" href="../"><img src="../img/logo.png" alt="" width="36" height="36">NEWS HUB</a><article class="post">
+<p class="meta">News Hub Field Notes · 11 December 2026</p>
+<h1>GPT-6.2 Sol vs. Astra: what does an upgrade cost?</h1>
+<p>The two models list the same context window. At the standard short-context rates below, Astra costs four times as much for the same number of input and output tokens.</p>
+<h2>Compare the same workload</h2>
+<div class="table-wrap"><table><caption>Standard short-context API rates per million tokens</caption>
+<thead><tr><th scope="col">Model</th><th scope="col">Input</th><th scope="col">Output</th></tr></thead>
+<tbody><tr><th scope="row">GPT-6.2 Sol</th><td>$2</td><td>$10</td></tr>
+<tr><th scope="row">GPT-6.2 Astra</th><td>$8</td><td>$40</td></tr></tbody></table></div>
+<form id="cost-calculator">
+<label>Input tokens per request <input name="input" type="number" min="0" max="272000" step="1" value="100000" required></label>
+<label>Output tokens per request <input name="output" type="number" min="0" max="128000" step="1" value="10000" required></label>
+<output aria-live="polite">Sol: $0.30 · Astra: $1.20 per request.</output>
+</form>
+<p>The estimate assumes uncached inputs and excludes tool charges, long-context rates and discounts. Both model pages list a 1.05 million token context window. Measure billed tokens and elapsed time on the tasks you actually run.</p>
+<h2>How to decide which model earns its cost</h2>
+<p>Take five representative jobs and a way to score them, such as project tests for a code change. Run the same tasks on Sol and Astra. Track the cost per accepted output, including reruns and fixes. In the example above, a workload where three Sol attempts cost $0.90 still costs less than one $1.20 Astra attempt. A fourth Sol attempt removes the price gap. If the outputs differ in length, calculate each model’s actual cost before comparing.</p>
+<p class="meta">Sources: <a href="https://developers.openai.com/api/docs/models/gpt-6.2-sol">Sol model page</a> · <a href="https://developers.openai.com/api/docs/models/gpt-6.2-astra">Astra model page</a> · <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">OpenAI release notes</a>. Rates checked 11 Dec 2026.</p>
+<div class="actions">
+<a class="btn" id="join-channel" href="https://t.me/+yCgGJoHGbrwxODdi" data-mastodon="https://t.me/+NcoeDl7xRiozYzY6" data-pinterest="https://t.me/+UfJPPXnqYBlkZjky" data-community="https://t.me/+GTFeMozIzlU5Y2Qy">Follow AI &amp; Tech on Telegram</a>
+</div>
+</article>
+<script src="pilot.js" defer></script>
+<footer>
+  <p>Questions and advertising: <a href="https://t.me/Jinonews" rel="noopener">@Jinonews</a>
+  · <a href="https://t.me/addlist/ehNrG6b5dYVhZmYy" rel="noopener">All news channels in one tap</a></p>
+</footer>
+</main>
+</body>
+</html>

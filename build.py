@@ -376,6 +376,13 @@ def build_hub(archive: dict) -> str:
 <article class="card hub"><img src="img/hub.png" alt="" width="72" height="72"><div class="body">
 <h2>Jino Media — all our channels</h2><p>Every News Hub channel in one place. Join in one tap.</p>
 <a class="btn" href="https://t.me/{HUB}" rel="noopener">Open in Telegram</a></div></article>
+<section aria-labelledby="field-notes">
+  <h2 class="section" id="field-notes">News Hub Field Notes</h2>
+  <ul>
+    <li><a href="field-notes/sol-vs-astra.html">GPT-6.2 Sol vs. Astra cost calculator</a></li>
+    <li><a href="field-notes/nfl-week-14.html">NFL Week 14 playoff scenario checker</a></li>
+  </ul>
+</section>
 {news}"""
     site = {"@context": "https://schema.org", "@type": "WebSite", "name": "News Hub", "url": BASE}
     return page(path="", title="News Hub — Breaking News on Telegram",
